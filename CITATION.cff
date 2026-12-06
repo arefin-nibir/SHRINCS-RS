@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "SHRINCS-RS: reuse-shaped hash-based signatures for blockchains (code and data)"
+type: software
+authors:
+  - family-names: Nibir
+    given-names: Shams Ul Arefin
+version: 1.0.0
+date-released: 2026-12-06
+license: MIT
+repository-code: "https://github.com/arefin-nibir/SHRINCS-RS"
+abstract: >-
+  Code and data for reuse-shaped Merkle trees for the SHRINCS stateful hash-based
+  signature scheme: per-key reuse measurement on Bitcoin and Ethereum (BigQuery
+  queries and aggregated histograms), the SHRINCS size model with Huffman,
+  block and data-free Elias-delta tree shapes, the scripts that generate every
+  table and figure of the accompanying paper, and native C benchmarks for key
+  generation and a log-space block signer.
+keywords:
+  - post-quantum cryptography
+  - hash-based signatures
+  - SHRINCS
+  - Merkle trees
+  - key reuse
+  - Bitcoin
+  - Ethereum
