@@ -1,11 +1,14 @@
-"""Build the IEEE TDSC (IEEE Computer Society Transactions) version of the paper from paper/main.tex.
+"""Build the IEEE TDSC version of the paper from paper/main.tex, following the IEEE templates that the IEEE
+Template Selector gives for TDSC (bare_jrnl_new_sample4.tex and the IEEE Transactions Word template).
 
     python scripts/make_paper_ieee.py
 
 Outputs
-  paper/main_ieee.tex          IEEEtran (journal, compsoc) LaTeX source, same body as main.tex
-  paper/paper_ieee.docx        Word version, print layout: two-column IEEE layout, native Word (OMML) equations,
-                               numbered IEEE references (pandoc + citeproc + ieee.csl)
+  paper/main_ieee.tex          IEEEtran [lettersize,journal] LaTeX source, same body as main.tex
+  paper/paper_ieee.docx        Word version in the IEEE Transactions template layout (two 3.5-in columns, Roman
+                               section and table numbers, unnumbered first-page footnote), native Word (OMML)
+                               equations, numbered IEEE references (pandoc + citeproc + ieee.csl)
+  paper/paper_ieee_submission.docx  same content in TDSC's review format (single column, double-spaced, 12 pt)
   paper_ieee_overleaf.zip      LaTeX bundle for Overleaf (needs IEEEtran.cls / IEEEtran.bst, included)
 
 main.tex stays the single source: every change to the body there flows into both outputs.
@@ -46,17 +49,31 @@ function is always non-increasing, a universal Elias-delta tree needs no data
 at all, has a provable bound for every reuse distribution and stays within
 3\% of trained trees. All shapes run on the draft's unmodified verifier."""
 
-KEYWORDS = ("Blockchains, post-quantum cryptography, digital signatures, hash-based signatures, "
-            "Merkle trees, key reuse, Huffman coding, Bitcoin, Ethereum")
+# IEEE template: keywords in alphabetical order.
+KEYWORDS = ("Bitcoin, blockchains, digital signatures, Ethereum, hash-based signatures, Huffman coding, key reuse, "
+            "Merkle trees, post-quantum cryptography")
 
-AUTHOR_NOTE = (r"\todo{Author name} is with \todo{Department, Institution, City, Postal code, Country}. "
-               r"E-mail: \todo{email}.")
+# IEEE template: the unnumbered first-page footnote carries funding, corresponding author and affiliations
+# (the submission date in it is filled in by IEEE).
+FUNDING_NOTE = (r"This work was supported by \todo{funding source and grant number, or: This research did not "
+                r"receive any specific grant from funding agencies}. (Corresponding author: \todo{Author name}.)")
+AUTHOR_NOTE = (r"\todo{Author name} is with \todo{Department, Institution, City, Postal code, Country} "
+               r"(e-mail: \todo{email}).")
 
-ACK = (r"\todo{Funding statement, or: This research did not receive any specific grant.} "
-       r"\todo{IEEE requires disclosure of AI-generated content in the acknowledgments: name the AI tool, "
+# IEEE template: acknowledgments of people and the AI-use disclosure; funding goes in the first footnote.
+ACK = (r"\todo{IEEE requires disclosure of AI-generated content in the acknowledgment: name the AI tool, "
        r"the sections in which it was used and how, e.g.\ ``The authors used Claude (Anthropic) to assist with "
        r"[code / analysis scripts / drafting and editing of Sections ...]; the authors reviewed and verified all "
        r"content and take full responsibility for it.''}")
+
+
+def roman(n: int) -> str:
+    out = ""
+    for v, s in ((10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I")):
+        while n >= v:
+            out += s
+            n -= v
+    return out
 
 BIO = r"\todo{Biography (at most about 100 words): degrees, current position, research interests.}"
 
@@ -122,11 +139,10 @@ def ieee_body() -> str:
     body = re.sub(r"\\begin\{figure\}.*?\\end\{figure\}", fig, body, flags=re.S)
 
     def tab(m):
-        block = m.group(0)
-        spec = re.search(r"\\begin\{tabular\}\{([^}]*)\}", block).group(1)
-        if ncols(spec) > 5:
-            block = block.replace(r"\begin{table}", r"\begin{table*}").replace(r"\end{table}", r"\end{table*}")
-        return block
+        # every table spans both columns: the narrow ones have long row labels that overflow a 3.5-in column;
+        # table text in \footnotesize, the IEEEtran default for tables
+        block = m.group(0).replace(r"\centering\small", r"\centering\footnotesize")
+        return block.replace(r"\begin{table}", r"\begin{table*}").replace(r"\end{table}", r"\end{table*}")
 
     body = re.sub(r"\\begin\{table\}.*?\\end\{table\}", tab, body, flags=re.S)
 
@@ -140,8 +156,7 @@ def ieee_body() -> str:
                         "WOTS+C signature ($2 + 512$ bytes) and $d$ authentication-path hashes of 16 bytes. This "
                         "reproduces the draft's")
     body = body.replace("\\section{Introduction}\n\\label{sec:intro}\n\nBitcoin and",
-                        "\\IEEEraisesectionheading{\\section{Introduction}\\label{sec:intro}}\n\n"
-                        "\\IEEEPARstart{B}{itcoin} and")
+                        "\\section{Introduction}\n\\label{sec:intro}\n\n\\IEEEPARstart{B}{itcoin} and")
     # Data availability becomes an unnumbered section before the acknowledgments
     body = body.replace(r"\section*{Data and code availability}", r"\section*{Data Availability}")
     return body.strip() + "\n"
@@ -150,16 +165,21 @@ def ieee_body() -> str:
 # --------------------------------------------------------------------------------------------- LaTeX out
 def write_latex(body: str) -> Path:
     numbers = "\n".join(rf"\input{{{f}}}" for f in NUMBER_FILES)
-    tex = rf"""\documentclass[10pt,journal,compsoc]{{IEEEtran}}
-% IEEE Transactions on Dependable and Secure Computing (IEEE Computer Society journal format).
+    tex = rf"""\documentclass[lettersize,journal]{{IEEEtran}}
+% IEEE Transactions on Dependable and Secure Computing: IEEE journal template (bare_jrnl_new_sample4.tex,
+% IEEEtran.cls v1.8b) as distributed by the IEEE Template Selector for this journal.
 % Generated from main.tex by scripts/make_paper_ieee.py -- edit main.tex, not this file.
-\usepackage{{amsmath,amssymb}}
-\usepackage{{booktabs}}
-\usepackage{{graphicx}}
-\usepackage{{xcolor}}
+\usepackage{{amsmath,amsfonts,amssymb}}
+\usepackage{{array}}
+\usepackage{{textcomp}}
+\usepackage{{stfloats}}
 \usepackage{{url}}
-\usepackage[hidelinks]{{hyperref}}
+\usepackage{{graphicx}}
+\usepackage{{cite}}
+\usepackage{{booktabs}}
+\usepackage{{xcolor}}
 \usepackage[capitalise,noabbrev]{{cleveref}}
+\hyphenation{{SHRINCS Ethe-re-um Bit-coin}}
 \crefname{{section}}{{Section}}{{Sections}}
 \crefname{{subsection}}{{Section}}{{Sections}}
 \crefname{{figure}}{{Fig.}}{{Figs.}}
@@ -179,37 +199,31 @@ def write_latex(body: str) -> Path:
 
 \newcommand{{\RS}}{{SHRINCS-RS}}
 \newcommand{{\todo}}[1]{{\textcolor{{red}}{{[TODO: #1]}}}}
+\makeatletter\newcommand{{\tabinput}}[1]{{\@@input #1 }}\makeatother  % expandable \input for table bodies
 
 \begin{{document}}
 
 \title{{{TITLE.replace(": ", ":\\\\ ")}}}
 
 \author{{\todo{{Author name}}%
-\IEEEcompsocitemizethanks{{\IEEEcompsocthanksitem {AUTHOR_NOTE}}}%
-\thanks{{Manuscript received \todo{{date}}; revised \todo{{date}}.}}}}
+\thanks{{{FUNDING_NOTE}}}%
+\thanks{{{AUTHOR_NOTE}}}}}
 
 \markboth{{IEEE Transactions on Dependable and Secure Computing}}%
 {{\todo{{Author surname}}: Reuse-Shaped Hash-Based Signatures for Blockchains}}
 
-\IEEEtitleabstractindextext{{%
+\maketitle
+
 \begin{{abstract}}
 {ABSTRACT}
 \end{{abstract}}
 
 \begin{{IEEEkeywords}}
-{KEYWORDS}
-\end{{IEEEkeywords}}}}
-
-\maketitle
-\IEEEdisplaynontitleabstractindextext
-\IEEEpeerreviewmaketitle
+{KEYWORDS}.
+\end{{IEEEkeywords}}
 
 {body}
-\ifCLASSOPTIONcompsoc
-  \section*{{Acknowledgments}}
-\else
-  \section*{{Acknowledgment}}
-\fi
+\section*{{Acknowledgment}}
 {ACK}
 
 \bibliographystyle{{IEEEtran}}
@@ -242,17 +256,17 @@ def number_labels(body: str) -> dict[str, tuple[str, str]]:
     tok = re.compile(r"\\(section|subsection)\{|\\begin\{(table\*?|figure\*?|equation|theorem|proposition|lemma|"
                      r"definition)\}|\\label\{([^}]*)\}")
     for m in tok.finditer(body):
-        if m.group(1) == "section":
+        if m.group(1) == "section":       # IEEE: sections I, II, ...; subsections III-A, III-B, ...
             cnt["section"] += 1
             sub = 0
-            last = ("section", str(cnt["section"]))
+            last = ("section", roman(cnt["section"]))
         elif m.group(1) == "subsection":
             sub += 1
-            last = ("subsection", f"{cnt['section']}.{sub}")
+            last = ("subsection", f"{roman(cnt['section'])}-{chr(64 + sub)}")
         elif m.group(2):
             k = m.group(2).rstrip("*")
             cnt[k] += 1
-            last = (k, str(cnt[k]))
+            last = (k, roman(cnt[k]) if k == "table" else str(cnt[k]))   # IEEE: tables in Roman numerals
         else:
             labels[m.group(3)] = last
     return labels
@@ -284,25 +298,24 @@ def pandoc_body(body: str) -> str:
     body = re.sub(r"\\[cC]ref\{([^}]*)\}", refs, body)
 
     # tables inline
-    body = re.sub(r"\\input\{(tables/[^}]*)\}", lambda m: (PAPER / (m.group(1) if m.group(1).endswith(".tex")
+    body = re.sub(r"\\(?:tab)?input\{(tables/[^}]*)\}", lambda m: (PAPER / (m.group(1) if m.group(1).endswith(".tex")
                                                                     else m.group(1) + ".tex")).read_text(
         encoding="utf-8"), body)
-    body = body.replace(r"\IEEEraisesectionheading{\section{Introduction}\label{sec:intro}}", r"\section{Introduction}")
     body = body.replace(r"\IEEEPARstart{B}{itcoin}", "Bitcoin")
     body = re.sub(r"\\cmidrule(\([a-z]*\))?\{[^}]*\}", "", body)
     body = body.replace("$-$", "\u2212").replace("$+$", "+")
 
-    # section numbers in the heading text (IEEE CS: "1 INTRODUCTION", "1.1 Subsection")
+    # section numbers in the heading text (IEEE: "I. Introduction" in small caps, "A. Subsection" in italics)
     sec, sub = 0, 0
     out, pos = [], 0
     for m in re.finditer(r"\\(section|subsection)\{", body):
         out.append(body[pos:m.end()])
         if m.group(1) == "section":
             sec, sub = sec + 1, 0
-            out.append(f"{sec}\u2002")
+            out.append(f"{roman(sec)}. ")
         else:
             sub += 1
-            out.append(f"{sec}.{sub}\u2002")
+            out.append(f"{chr(64 + sub)}. ")
         pos = m.end()
     out.append(body[pos:])
     body = "".join(out)
@@ -319,7 +332,7 @@ def pandoc_body(body: str) -> str:
         cap = block[i + 1:j]
         if env.startswith("table"):
             tnum += 1
-            cap = f"TABLE~{tnum}@@BR@@{cap}"
+            cap = f"TABLE~{roman(tnum)}@@BR@@{cap}"
         else:
             fnum += 1
             cap = f"Fig.~{fnum}.~{cap}"
@@ -381,11 +394,13 @@ def write_pandoc_source(body: str) -> Path:
 
 @@KEYWORDS@@
 
-@@AUTHORNOTE@@
+@@FNANCHOR@@\footnote{{{FUNDING_NOTE}
+
+{AUTHOR_NOTE}}}
 
 {pandoc_body(body)}
 
-\section*{{Acknowledgments}}
+\section*{{Acknowledgment}}
 {ACK}
 
 \end{{document}}
@@ -430,12 +445,13 @@ def style_docx(raw: Path, out: Path) -> None:
     doc = Document(str(raw))
     body = doc.element.body
     M = "http://schemas.openxmlformats.org/officeDocument/2006/math"
-    COL, GAP, WIDE = (6.5, 0.25, 6.5) if REVIEW else (3.5, 0.25, 7.25)
+    # IEEE Transactions Word template: two 3.5-in columns, 0.2-in gap, margins 0.7 in (top/bottom), 0.65 in (sides)
+    COL, GAP, WIDE = (6.5, 0.25, 6.5) if REVIEW else (3.5, 0.2, 7.2)
 
     def font(style_or_run, size=None, bold=None, italic=None, name="Times New Roman"):
         if REVIEW and size in (9, 10, 11):
             size = 12
-        if REVIEW and size == 22:
+        if REVIEW and size in (22, 24):
             size = 18
         f = style_or_run.font
         f.name = name
@@ -467,22 +483,30 @@ def style_docx(raw: Path, out: Path) -> None:
             pf.space_before = pf.space_after = Pt(0)
             pf.line_spacing = Pt(24) if REVIEW else 1.0
             pf.alignment = WD_ALIGN_PARAGRAPH.LEFT if REVIEW else WD_ALIGN_PARAGRAPH.JUSTIFY
-            pf.first_line_indent = Inches(0.5 if REVIEW else 0.17)
+            pf.first_line_indent = Inches(0.5 if REVIEW else 0.14)   # template "Text": 202 twips
     st["Compact"].paragraph_format.first_line_indent = Inches(0)
-    for name, size, bold, italic in (("Heading 1", 10, True, False), ("Heading 2", 10, False, True),
+    # template: Heading 1 small caps centered (12 pt before, 4 pt after); Heading 2 italic (6 pt / 3 pt)
+    for name, size, bold, italic in (("Heading 1", 10, False, False), ("Heading 2", 10, False, True),
                                      ("Heading 3", 10, False, True), ("Heading 4", 10, False, True)):
         s = st[name]
         font(s, size, bold, italic)
         pf = s.paragraph_format
-        pf.space_before, pf.space_after = Pt(10 if name == "Heading 1" else 6), Pt(3)
-        pf.alignment = WD_ALIGN_PARAGRAPH.LEFT
+        pf.space_before, pf.space_after = (Pt(12), Pt(4)) if name == "Heading 1" else (Pt(6), Pt(3))
+        pf.alignment = WD_ALIGN_PARAGRAPH.CENTER if name == "Heading 1" else WD_ALIGN_PARAGRAPH.LEFT
         pf.first_line_indent = Inches(0)
         pf.keep_with_next = True
         if name == "Heading 1":
-            s.font.all_caps = True
-    font(st["Title"], 22)
+            s.font.small_caps = True
+            s.font.all_caps = False
+    font(st["Title"], 24)
     st["Title"].paragraph_format.alignment = WD_ALIGN_PARAGRAPH.CENTER
     st["Title"].paragraph_format.space_after = Pt(8)
+    if "Footnote Text" in [s.name for s in st]:
+        fn = st["Footnote Text"]
+        font(fn, 8)
+        fn.paragraph_format.first_line_indent = Inches(0.14)
+        fn.paragraph_format.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
+        fn.paragraph_format.line_spacing = 1.0
     for s in st:
         if s.name in ("Title",):
             pPr = s.element.get_or_add_pPr()
@@ -553,20 +577,17 @@ def style_docx(raw: Path, out: Path) -> None:
         sec.top_margin = sec.bottom_margin = sec.left_margin = sec.right_margin = Inches(1.0)
         sec.header_distance = sec.footer_distance = Inches(0.5)
     else:
-        sec.top_margin, sec.bottom_margin = Inches(0.75), Inches(1.0)
-        sec.left_margin = sec.right_margin = Inches(0.625)
-    sec.header_distance, sec.footer_distance = Inches(0.4), Inches(0.4)
+        sec.top_margin = sec.bottom_margin = Inches(0.7)
+        sec.left_margin = sec.right_margin = Inches(0.65)
+        sec.header_distance, sec.footer_distance = Inches(0.3), Inches(0.3)
     final_sp = body.find(qn("w:sectPr"))
 
-    # header line (journal name) and page numbers
+    # header as in the IEEE template: page number at the right (the template's "manuscript ID" line is left
+    # out: TDSC assigns the ID in ScholarOne after upload)
     hdr = sec.header.paragraphs[0]
     hdr.text = ""
-    r = hdr.add_run("IEEE TRANSACTIONS ON DEPENDABLE AND SECURE COMPUTING")
-    font(r, 8)
-    hdr.alignment = WD_ALIGN_PARAGRAPH.LEFT
-    ftr = sec.footer.paragraphs[0]
-    ftr.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    run = ftr.add_run()
+    hdr.alignment = WD_ALIGN_PARAGRAPH.RIGHT
+    run = hdr.add_run()
     for tag, txt in (("begin", None), (None, "PAGE"), ("end", None)):
         if tag:
             e = OxmlElement("w:fldChar")
@@ -593,8 +614,8 @@ def style_docx(raw: Path, out: Path) -> None:
             for rr in p.runs[1:]:
                 font(rr, 9, True)
             p.paragraph_format.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
-            p.paragraph_format.first_line_indent = Inches(0)
-            p.paragraph_format.left_indent = p.paragraph_format.right_indent = Inches(0.5)
+            p.paragraph_format.first_line_indent = Inches(0.14)
+            p.paragraph_format.space_before = Pt(1)
             break
     for p in list(doc.paragraphs):
         t = ptext(p)
@@ -604,31 +625,47 @@ def style_docx(raw: Path, out: Path) -> None:
             font(lead, 9, True, True)
             r = p.add_run(KEYWORDS + ".")
             font(r, 9, True)
-            p.paragraph_format.first_line_indent = Inches(0)
-            p.paragraph_format.left_indent = p.paragraph_format.right_indent = Inches(0.5)
-            p.paragraph_format.space_before, p.paragraph_format.space_after = Pt(6), Pt(14)
-            p.alignment = WD_ALIGN_PARAGRAPH.LEFT
+            p.paragraph_format.first_line_indent = Inches(0.14)
+            p.paragraph_format.space_before, p.paragraph_format.space_after = Pt(6), Pt(12)
+            p.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
             # end of the one-column front matter, in its own empty paragraph
             brk = OxmlElement("w:p")
             p._p.addnext(brk)
             ppr = OxmlElement("w:pPr")
             brk.append(ppr)
             ppr.append(sect_pr(1, final_sp))
-        elif t.strip() == "@@AUTHORNOTE@@":
-            set_text_marker(p, "@@AUTHORNOTE@@")
-            note = ("\u2022 [TODO: Author name] is with [TODO: Department, Institution, City, Postal code, Country]. "
-                    "E-mail: [TODO: email].\nManuscript received [TODO: date]; revised [TODO: date].")
-            r = p.add_run(note)
-            font(r, 8)
+        elif t.strip() == "@@FNANCHOR@@":
+            # IEEE template: the first footnote is unnumbered (custom empty mark); the anchor paragraph is
+            # invisible and the footnote's own number is removed
+            set_text_marker(p, "@@FNANCHOR@@")
+            for ref in p._p.iter(qn("w:footnoteReference")):
+                ref.set(qn("w:customMarkFollows"), "1")
+                fn_id = ref.get(qn("w:id"))
             p.paragraph_format.first_line_indent = Inches(0)
-            p.alignment = WD_ALIGN_PARAGRAPH.LEFT
-            p.paragraph_format.space_after = Pt(8)
-            pPr = p._p.get_or_add_pPr()
-            bdr = OxmlElement("w:pBdr")
-            b = OxmlElement("w:bottom")
-            b.set(qn("w:val"), "single"), b.set(qn("w:sz"), "4"), b.set(qn("w:space"), "4"), b.set(qn("w:color"), "000000")
-            bdr.append(b)
-            pPr.append(bdr)
+            p.paragraph_format.space_before = p.paragraph_format.space_after = Pt(0)
+            ppr = p._p.get_or_add_pPr()
+            rp = OxmlElement("w:rPr")
+            sz = OxmlElement("w:sz")
+            sz.set(qn("w:val"), "2")
+            rp.append(sz)
+            ppr.append(rp)
+            from lxml import etree
+            fpart = next(pt for pt in doc.part.package.parts if str(pt.partname) == "/word/footnotes.xml")
+            xml_part = hasattr(fpart, "_element")
+            froot = fpart._element if xml_part else etree.fromstring(fpart.blob)
+            W = "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
+            for fnote in froot.findall(f"{{{W}}}footnote"):
+                if fnote.get(f"{{{W}}}id") != fn_id:
+                    continue
+                for r in list(fnote.iter(f"{{{W}}}r")):
+                    if r.find(f"{{{W}}}footnoteRef") is not None:
+                        nxt = r.getnext()
+                        r.getparent().remove(r)
+                        if nxt is not None and nxt.tag == f"{{{W}}}r" and \
+                                "".join(x.text or "" for x in nxt.iter(f"{{{W}}}t")).strip() == "":
+                            nxt.getparent().remove(nxt)
+            if not xml_part:
+                fpart._blob = etree.tostring(froot, xml_declaration=True, encoding="UTF-8", standalone=True)
 
     # ---- headings: drop pandoc's bookmarks' effect, numbering already in text
     for p in doc.paragraphs:
@@ -722,6 +759,8 @@ def style_docx(raw: Path, out: Path) -> None:
             p.paragraph_format.keep_together = True
             p.paragraph_format.space_before = Pt(6)
             p.paragraph_format.space_after = Pt(3)
+            for r in p.runs:                     # template "Table Title": 8 pt small caps, centered
+                r.font.small_caps = True
         elif t.startswith("Fig.\u00a0") or t.startswith("Fig. "):
             p.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
             p.paragraph_format.space_after = Pt(8)
@@ -841,15 +880,17 @@ def style_docx(raw: Path, out: Path) -> None:
     typ.set(qn("w:val"), "continuous")
     final_sp.insert(0, typ)
 
-    # ---- references heading and biographies
-    h = doc.add_paragraph("Biographies", style="Heading 1")
+    # ---- biographies after the references, as in the IEEE template (no heading; photo 1 x 1.25 in)
+    spacer = doc.add_paragraph()
+    spacer.paragraph_format.space_before = Pt(12)
     p = doc.add_paragraph()
     p.paragraph_format.first_line_indent = Inches(0)
     r = p.add_run("[TODO: Author name] ")
-    font(r, 9, bold=True)
-    r = p.add_run("[TODO: Biography of at most about 100 words: degrees, current position, research interests. "
-                  "IEEE Transactions print a photograph next to each biography; supply one per author.]")
-    font(r, 9)
+    font(r, 8, bold=True)
+    r = p.add_run("[TODO: (Member, IEEE), if applicable] [TODO: Biography in the IEEE template's three-paragraph "
+                  "form: education; work experience; memberships and awards. Insert a 1 in × 1.25 in "
+                  "head-and-shoulders photograph at the left.]")
+    font(r, 8)
 
     for cap in body.iter(qn("w:tblCaption")):
         cap.set(qn("w:val"), cap.get(qn("w:val")).replace("@@BR@@", ". "))
