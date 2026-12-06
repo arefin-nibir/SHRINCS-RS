@@ -1,0 +1,1309 @@
+policy,uses,keys,winner,winner_bytes_per_signature,p_loss
+reveal,1.0,132369.0,SHRINCS-L1 (draft),356.0,0.0
+reveal,2.0,17070.0,SHRINCS-L1 (draft),364.0,0.0
+reveal,3.0,6479.0,SHRINCS-L1 (draft),372.0,0.0
+reveal,4.0,3661.0,SHRINCS-L1 (draft),380.0,0.0
+reveal,5.0,1777.0,SHRINCS-L1 (draft),388.0,0.0
+reveal,6.0,1227.0,SHRINCS-L1 (draft),396.0,0.0
+reveal,7.0,803.0,SHRINCS-L1 (draft),404.0,0.0
+reveal,8.0,650.0,SHRINCS-L1 (draft),412.0,0.0
+reveal,9.0,471.0,SHRINCS-L1 (draft),420.0,0.0
+reveal,10.0,376.0,SHRINCS-L1 (draft),428.0,0.0
+reveal,11.0,295.0,SHRINCS-L1 (draft),436.0,0.0
+reveal,12.0,288.0,SHRINCS-L1 (draft),444.0,0.0
+reveal,13.0,212.0,SHRINCS-L1 (draft),452.0,0.0
+reveal,14.0,157.0,SHRINCS-L1 (draft),460.0,0.0
+reveal,15.0,155.0,SHRINCS-L1 (draft),468.0,0.0
+reveal,16.0,109.0,SHRINCS-L1 (draft),476.0,0.0
+reveal,17.0,113.0,SHRINCS-L1 (draft),484.0,0.0
+reveal,18.0,114.0,SHRINCS-L1 (draft),492.0,0.0
+reveal,19.0,86.0,SHRINCS-L1 (draft),500.0,0.0
+reveal,20.0,72.0,SHRINCS-L1 (draft),508.0,0.0
+reveal,21.0,66.0,SHRINCS-L1 (draft),516.0,0.0
+reveal,22.0,54.0,SHRINCS-L1 (draft),524.0,0.0
+reveal,23.0,53.0,SHRINCS-L1 (draft),532.0,0.0
+reveal,24.0,54.0,SHRINCS-L1 (draft),540.0,0.0
+reveal,25.0,42.0,SHRINCS-L1 (draft),548.0,0.0
+reveal,26.0,45.0,SHRINCS-L1 (draft),556.0,0.0
+reveal,27.0,51.0,SHRINCS-L1 (draft),564.0,0.0
+reveal,28.0,41.0,SHRINCS-L1 (draft),572.0,0.0
+reveal,29.0,56.0,SHRINCS-L1 (draft),580.0,0.0
+reveal,30.0,48.0,SHRINCS-L1 (draft),588.0,0.0
+reveal,31.0,39.0,SHRINCS-L1 (draft),596.0,0.0
+reveal,32.0,36.0,SHRINCS-L1 (draft),604.0,0.0
+reveal,33.0,22.0,SHRINCS-L1 (draft),612.0,0.0
+reveal,34.0,30.0,SHRINCS-L1 (draft),620.0,0.0
+reveal,35.0,19.0,SHRINCS-L1 (draft),628.0,0.0
+reveal,36.0,37.0,SHRINCS-L1 (draft),636.0,0.0
+reveal,37.0,17.0,SHRINCS-L1 (draft),644.0,0.0
+reveal,38.0,26.0,SHRINCS-L1 (draft),652.0,0.0
+reveal,39.0,23.0,SHRINCS-L1 (draft),660.0,0.0
+reveal,40.0,28.0,SHRINCS-L1 (draft),668.0,0.0
+reveal,41.0,27.0,SHRINCS-L1 (draft),676.0,0.0
+reveal,42.0,25.0,SHRINCS-L1 (draft),684.0,0.0
+reveal,43.0,18.0,SHRINCS-L1 (draft),692.0,0.0
+reveal,44.0,17.0,SHRINCS-L1 (draft),700.0,0.0
+reveal,45.0,17.0,SHRINCS-L1 (draft),708.0,0.0
+reveal,46.0,15.0,SHRINCS-L1 (draft),716.0,0.0
+reveal,47.0,15.0,SHRINCS-L1 (draft),724.0,0.0
+reveal,48.0,11.0,SHRINCS-L1 (draft),732.0,0.0
+reveal,49.0,7.0,SHRINCS-L1 (draft),740.0,0.0
+reveal,50.0,9.0,SHRINCS-L1 (draft),748.0,0.0
+reveal,51.0,8.0,SHRINCS-L1 (draft),756.0,0.0
+reveal,52.0,17.0,SHRINCS-L1 (draft),764.0,0.0
+reveal,53.0,14.0,SHRINCS-L1 (draft),772.0,0.0
+reveal,54.0,17.0,SHRINCS-L1 (draft),780.0,0.0
+reveal,55.0,2.0,SHRINCS-L1 (draft),788.0,0.0
+reveal,56.0,13.0,SHRINCS-L1 (draft),796.0,0.0
+reveal,57.0,8.0,SHRINCS-L1 (draft),804.0,0.0
+reveal,58.0,10.0,SHRINCS-L1 (draft),812.0,0.0
+reveal,59.0,12.0,SHRINCS-L1 (draft),820.0,0.0
+reveal,60.0,6.0,SHRINCS-L1 (draft),828.0,0.0
+reveal,61.0,3.0,SHRINCS-L1 (draft),836.0,0.0
+reveal,62.0,7.0,SHRINCS-L1 (draft),844.0,0.0
+reveal,63.0,8.0,SHRINCS-L1 (draft),852.0,0.0
+reveal,64.0,4.0,SHRINCS-L1 (draft),860.0,0.0
+reveal,65.0,4.0,SHRINCS-L1 (draft),868.0,0.0
+reveal,66.0,6.0,SHRINCS-L1 (draft),876.0,0.0
+reveal,67.0,3.0,SHRINCS-L1 (draft),884.0,0.0
+reveal,68.0,10.0,SHRINCS-L1 (draft),892.0,0.0
+reveal,69.0,18.0,SHRINCS-L1 (draft),900.0,0.0
+reveal,70.0,14.0,SHRINCS-L1 (draft),908.0,0.0
+reveal,71.0,9.0,SHRINCS-L1 (draft),916.0,0.0
+reveal,72.0,6.0,SHRINCS-L1 (draft),924.0,0.0
+reveal,73.0,6.0,SHRINCS-L1 (draft),932.0,0.0
+reveal,74.0,8.0,SHRINCS-L1 (draft),940.0,0.0
+reveal,75.0,3.0,SHRINCS-L1 (draft),948.0,0.0
+reveal,76.0,6.0,SHRINCS-L1 (draft),956.0,0.0
+reveal,77.0,3.0,SHRINCS-L1 (draft),964.0,0.0
+reveal,78.0,2.0,SHRINCS-L1 (draft),972.0,0.0
+reveal,79.0,3.0,SHRINCS-L1 (draft),980.0,0.0
+reveal,81.0,4.0,SHRINCS-L1 (draft),996.0,0.0
+reveal,82.0,6.0,SHRINCS-L1 (draft),1004.0,0.0
+reveal,83.0,3.0,SHRINCS-L1 (draft),1012.0,0.0
+reveal,84.0,6.0,SHRINCS-L1 (draft),1020.0,0.0
+reveal,86.0,3.0,SHRINCS-L1 (draft),1036.0,0.0
+reveal,87.0,4.0,SHRINCS-L1 (draft),1044.0,0.0
+reveal,88.0,4.0,SHRINCS-L1 (draft),1052.0,0.0
+reveal,89.0,4.0,SHRINCS-L1 (draft),1060.0,0.0
+reveal,90.0,1.0,SHRINCS-L1 (draft),1068.0,0.0
+reveal,91.0,5.0,SHRINCS-L1 (draft),1076.0,0.0
+reveal,92.0,5.0,SHRINCS-L1 (draft),1084.0,0.0
+reveal,93.0,4.0,SHRINCS-L1 (draft),1092.0,0.0
+reveal,94.0,4.0,SHRINCS-L1 (draft),1100.0,0.0
+reveal,95.0,4.0,SHRINCS-L1 (draft),1108.0,0.0
+reveal,96.0,3.0,SHRINCS-L1 (draft),1116.0,0.0
+reveal,97.0,2.0,SHRINCS-L1 (draft),1124.0,0.0
+reveal,98.0,8.0,SHRINCS-L1 (draft),1132.0,0.0
+reveal,99.0,3.0,SHRINCS-L1 (draft),1140.0,0.0
+reveal,100.0,3.0,SHRINCS-L1 (draft),1148.0,0.0
+reveal,101.0,2.0,SHRINCS-L1 (draft),1156.0,0.0
+reveal,102.0,5.0,SHRINCS-L1 (draft),1164.0,0.0
+reveal,103.0,5.0,SHRINCS-L1 (draft),1172.0,0.0
+reveal,104.0,3.0,SHRINCS-L1 (draft),1180.0,0.0
+reveal,105.0,6.0,SHRINCS-L1 (draft),1188.0,0.0
+reveal,106.0,4.0,SHRINCS-L1 (draft),1196.0,0.0
+reveal,107.0,9.0,SHRINCS-L1 (draft),1204.0,0.0
+reveal,108.0,3.0,SHRINCS-L1 (draft),1212.0,0.0
+reveal,109.0,1.0,SHRINCS-L1 (draft),1220.0,0.0
+reveal,110.0,6.0,SHRINCS-L1 (draft),1228.0,0.0
+reveal,111.0,1.0,SHRINCS-L1 (draft),1236.0,0.0
+reveal,112.0,3.0,SHRINCS-L1 (draft),1244.0,0.0
+reveal,113.0,2.0,SHRINCS-L1 (draft),1252.0,0.0
+reveal,114.0,4.0,SHRINCS-L1 (draft),1260.0,0.0
+reveal,115.0,2.0,SHRINCS-L1 (draft),1268.0,0.0
+reveal,116.0,4.0,SHRINCS-L1 (draft),1276.0,0.0
+reveal,117.0,3.0,SHRINCS-L1 (draft),1284.0,0.0
+reveal,118.0,1.0,SHRINCS-L1 (draft),1292.0,0.0
+reveal,119.0,5.0,SHRINCS-L1 (draft),1300.0,0.0
+reveal,120.0,3.0,SHRINCS-L1 (draft),1308.0,0.0
+reveal,121.0,4.0,SHRINCS-L1 (draft),1316.0,0.0
+reveal,122.0,3.0,SHRINCS-L1 (draft),1324.0,0.0
+reveal,123.0,2.0,SHRINCS-L1 (draft),1332.0,0.0
+reveal,124.0,3.0,SHRINCS-L1 (draft),1340.0,0.0
+reveal,126.0,13.0,SHRINCS-L1 (draft),1356.0,0.0
+reveal,127.0,6.0,SHRINCS-L1 (draft),1364.0,0.0
+reveal,128.0,2.0,SHRINCS-L1 (draft),1372.0,0.0
+reveal,129.0,2.0,SHRINCS-L1 (draft),1380.0,0.0
+reveal,130.0,5.0,SHRINCS-L1 (draft),1388.0,0.0
+reveal,131.0,6.0,SHRINCS-L1 (draft),1396.0,0.0
+reveal,132.0,3.0,SHRINCS-L1 (draft),1404.0,0.0
+reveal,133.0,3.0,SHRINCS-L1 (draft),1412.0,0.0
+reveal,134.0,3.0,SHRINCS-L1 (draft),1420.0,0.0
+reveal,135.0,1.0,SHRINCS-L1 (draft),1428.0,0.0
+reveal,136.0,2.0,SHRINCS-L1 (draft),1436.0,0.0
+reveal,138.0,2.0,SHRINCS-L1 (draft),1452.0,0.0
+reveal,139.0,3.0,SHRINCS-L1 (draft),1460.0,0.0
+reveal,140.0,4.0,SHRINCS-L1 (draft),1468.0,0.0
+reveal,141.0,2.0,SHRINCS-L1 (draft),1476.0,0.0
+reveal,142.0,4.0,SHRINCS-L1 (draft),1484.0,0.0
+reveal,143.0,4.0,SHRINCS-L1 (draft),1492.0,0.0
+reveal,144.0,7.0,SHRINCS-L1 (draft),1500.0,0.0
+reveal,145.0,3.0,SHRINCS-L1 (draft),1508.0,0.0
+reveal,146.0,2.0,SHRINCS-L1 (draft),1516.0,0.0
+reveal,147.0,1.0,SHRINCS-L1 (draft),1524.0,0.0
+reveal,148.0,1.0,SHRINCS-L1 (draft),1532.0,0.0
+reveal,149.0,4.0,SHRINCS-L1 (draft),1540.0,0.0
+reveal,153.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,156.0,2.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,158.0,3.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,159.0,2.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,161.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,162.0,5.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,163.0,2.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,164.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,166.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,167.0,3.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,170.0,3.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,171.0,2.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,172.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,173.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,175.0,3.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,176.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,177.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,178.0,3.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,179.0,5.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,180.0,2.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,181.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,183.0,3.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,184.0,2.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,185.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,186.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,188.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,189.0,2.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,192.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,193.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,197.0,3.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,198.0,2.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,199.0,2.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,200.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,202.0,2.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,203.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,205.0,2.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,211.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,213.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,216.0,3.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,217.0,4.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,222.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,223.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,224.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,225.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,226.0,2.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,228.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,231.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,233.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,234.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,238.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,239.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,244.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,245.0,2.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,252.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,254.0,2.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,257.0,3.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,262.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,269.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,271.0,2.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,274.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,275.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,283.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,284.0,2.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,285.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,299.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,304.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,305.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,306.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,307.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,313.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,314.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,315.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,319.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,320.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,327.0,2.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,331.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,334.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,335.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,336.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,343.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,345.0,2.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,346.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,347.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,349.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,350.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,358.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,360.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,362.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,365.0,3.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,366.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,367.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,368.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,369.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,374.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,377.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,379.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,380.0,2.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,387.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,394.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,395.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,396.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,398.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,402.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,403.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,409.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,416.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,420.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,421.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,425.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,429.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,432.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,443.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,445.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,446.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,451.0,3.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,452.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,455.0,3.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,465.0,2.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,470.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,471.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,476.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,477.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,485.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,486.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,490.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,491.0,2.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,493.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,509.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,513.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,531.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,537.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,544.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,565.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,572.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,575.0,2.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,594.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,598.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,606.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,607.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,613.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,614.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,615.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,623.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,628.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,632.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,654.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,706.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,712.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,717.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,719.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,724.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,752.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,773.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,809.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,816.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,842.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,917.0,2.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,933.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,952.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,963.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,966.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,981.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,1007.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,1010.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,1022.0,1.0,XMSS-SHA2_10_192,1544.0,0.0
+reveal,1086.0,1.0,Falcon-512,1552.21,0.0
+reveal,1087.0,1.0,Falcon-512,1552.21,0.0
+reveal,1144.0,1.0,Falcon-512,1552.21,0.0
+reveal,1171.0,1.0,Falcon-512,1552.21,0.0
+reveal,1177.0,1.0,Falcon-512,1552.21,0.0
+reveal,1213.0,1.0,Falcon-512,1552.21,0.0
+reveal,1266.0,1.0,Falcon-512,1552.21,0.0
+reveal,1342.0,1.0,Falcon-512,1552.21,0.0
+reveal,1425.0,1.0,Falcon-512,1552.21,0.0
+reveal,1484.0,1.0,Falcon-512,1552.21,0.0
+reveal,1492.0,1.0,Falcon-512,1552.21,0.0
+reveal,1500.0,1.0,Falcon-512,1552.21,0.0
+reveal,1610.0,1.0,Falcon-512,1552.21,0.0
+reveal,1649.0,1.0,Falcon-512,1552.21,0.0
+reveal,1722.0,1.0,Falcon-512,1552.21,0.0
+reveal,1920.0,1.0,Falcon-512,1552.21,0.0
+reveal,7754.091,11.0,Falcon-512,1552.21,0.0
+register,1.0,132369.0,SHRINCS-L1 (draft),356.0,0.0
+register,2.0,17070.0,SHRINCS-L1 (draft),348.0,0.0
+register,3.0,6479.0,SHRINCS-L1 (draft),350.67,0.0
+register,4.0,3661.0,SHRINCS-L1 (draft),348.0,0.0
+register,5.0,1777.0,SHRINCS-L1 (draft),349.6,0.0
+register,6.0,1227.0,SHRINCS-L1 (draft),348.0,0.0
+register,7.0,803.0,SHRINCS-L1 (draft),349.14,0.0
+register,8.0,650.0,SHRINCS-L1 (draft),348.0,0.0
+register,9.0,471.0,SHRINCS-L1 (draft),348.89,0.0
+register,10.0,376.0,SHRINCS-L1 (draft),348.0,0.0
+register,11.0,295.0,SHRINCS-L1 (draft),348.73,0.0
+register,12.0,288.0,SHRINCS-L1 (draft),348.0,0.0
+register,13.0,212.0,SHRINCS-L1 (draft),348.62,0.0
+register,14.0,157.0,SHRINCS-L1 (draft),348.0,0.0
+register,15.0,155.0,SHRINCS-L1 (draft),348.53,0.0
+register,16.0,109.0,SHRINCS-L1 (draft),348.0,0.0
+register,17.0,113.0,SHRINCS-L1 (draft),348.47,0.0
+register,18.0,114.0,SHRINCS-L1 (draft),348.0,0.0
+register,19.0,86.0,SHRINCS-L1 (draft),348.42,0.0
+register,20.0,72.0,SHRINCS-L1 (draft),348.0,0.0
+register,21.0,66.0,SHRINCS-L1 (draft),348.38,0.0
+register,22.0,54.0,SHRINCS-L1 (draft),348.0,0.0
+register,23.0,53.0,SHRINCS-L1 (draft),348.35,0.0
+register,24.0,54.0,SHRINCS-L1 (draft),348.0,0.0
+register,25.0,42.0,SHRINCS-L1 (draft),348.32,0.0
+register,26.0,45.0,SHRINCS-L1 (draft),348.0,0.0
+register,27.0,51.0,SHRINCS-L1 (draft),348.3,0.0
+register,28.0,41.0,SHRINCS-L1 (draft),348.0,0.0
+register,29.0,56.0,SHRINCS-L1 (draft),348.28,0.0
+register,30.0,48.0,SHRINCS-L1 (draft),348.0,0.0
+register,31.0,39.0,SHRINCS-L1 (draft),348.26,0.0
+register,32.0,36.0,SHRINCS-L1 (draft),348.0,0.0
+register,33.0,22.0,SHRINCS-L1 (draft),348.24,0.0
+register,34.0,30.0,SHRINCS-L1 (draft),348.0,0.0
+register,35.0,19.0,SHRINCS-L1 (draft),348.23,0.0
+register,36.0,37.0,SHRINCS-L1 (draft),348.0,0.0
+register,37.0,17.0,SHRINCS-L1 (draft),348.22,0.0
+register,38.0,26.0,SHRINCS-L1 (draft),348.0,0.0
+register,39.0,23.0,SHRINCS-L1 (draft),348.21,0.0
+register,40.0,28.0,SHRINCS-L1 (draft),348.0,0.0
+register,41.0,27.0,SHRINCS-L1 (draft),348.2,0.0
+register,42.0,25.0,SHRINCS-L1 (draft),348.0,0.0
+register,43.0,18.0,SHRINCS-L1 (draft),348.19,0.0
+register,44.0,17.0,SHRINCS-L1 (draft),348.0,0.0
+register,45.0,17.0,SHRINCS-L1 (draft),348.18,0.0
+register,46.0,15.0,SHRINCS-L1 (draft),348.0,0.0
+register,47.0,15.0,SHRINCS-L1 (draft),348.17,0.0
+register,48.0,11.0,SHRINCS-L1 (draft),348.0,0.0
+register,49.0,7.0,SHRINCS-L1 (draft),348.16,0.0
+register,50.0,9.0,SHRINCS-L1 (draft),348.0,0.0
+register,51.0,8.0,SHRINCS-L1 (draft),348.16,0.0
+register,52.0,17.0,SHRINCS-L1 (draft),348.0,0.0
+register,53.0,14.0,SHRINCS-L1 (draft),348.15,0.0
+register,54.0,17.0,SHRINCS-L1 (draft),348.0,0.0
+register,55.0,2.0,SHRINCS-L1 (draft),348.15,0.0
+register,56.0,13.0,SHRINCS-L1 (draft),348.0,0.0
+register,57.0,8.0,SHRINCS-L1 (draft),348.14,0.0
+register,58.0,10.0,SHRINCS-L1 (draft),348.0,0.0
+register,59.0,12.0,SHRINCS-L1 (draft),348.14,0.0
+register,60.0,6.0,SHRINCS-L1 (draft),348.0,0.0
+register,61.0,3.0,SHRINCS-L1 (draft),348.13,0.0
+register,62.0,7.0,SHRINCS-L1 (draft),348.0,0.0
+register,63.0,8.0,SHRINCS-L1 (draft),348.13,0.0
+register,64.0,4.0,SHRINCS-L1 (draft),348.0,0.0
+register,65.0,4.0,SHRINCS-L1 (draft),348.12,0.0
+register,66.0,6.0,SHRINCS-L1 (draft),348.0,0.0
+register,67.0,3.0,SHRINCS-L1 (draft),348.12,0.0
+register,68.0,10.0,SHRINCS-L1 (draft),348.0,0.0
+register,69.0,18.0,SHRINCS-L1 (draft),348.12,0.0
+register,70.0,14.0,SHRINCS-L1 (draft),348.0,0.0
+register,71.0,9.0,SHRINCS-L1 (draft),348.11,0.0
+register,72.0,6.0,SHRINCS-L1 (draft),348.0,0.0
+register,73.0,6.0,SHRINCS-L1 (draft),348.11,0.0
+register,74.0,8.0,SHRINCS-L1 (draft),348.0,0.0
+register,75.0,3.0,SHRINCS-L1 (draft),348.11,0.0
+register,76.0,6.0,SHRINCS-L1 (draft),348.0,0.0
+register,77.0,3.0,SHRINCS-L1 (draft),348.1,0.0
+register,78.0,2.0,SHRINCS-L1 (draft),348.0,0.0
+register,79.0,3.0,SHRINCS-L1 (draft),348.1,0.0
+register,81.0,4.0,SHRINCS-L1 (draft),348.1,0.0
+register,82.0,6.0,SHRINCS-L1 (draft),348.0,0.0
+register,83.0,3.0,SHRINCS-L1 (draft),348.1,0.0
+register,84.0,6.0,SHRINCS-L1 (draft),348.0,0.0
+register,86.0,3.0,SHRINCS-L1 (draft),348.0,0.0
+register,87.0,4.0,SHRINCS-L1 (draft),348.09,0.0
+register,88.0,4.0,SHRINCS-L1 (draft),348.0,0.0
+register,89.0,4.0,SHRINCS-L1 (draft),348.09,0.0
+register,90.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,91.0,5.0,SHRINCS-L1 (draft),348.09,0.0
+register,92.0,5.0,SHRINCS-L1 (draft),348.0,0.0
+register,93.0,4.0,SHRINCS-L1 (draft),348.09,0.0
+register,94.0,4.0,SHRINCS-L1 (draft),348.0,0.0
+register,95.0,4.0,SHRINCS-L1 (draft),348.08,0.0
+register,96.0,3.0,SHRINCS-L1 (draft),348.0,0.0
+register,97.0,2.0,SHRINCS-L1 (draft),348.08,0.0
+register,98.0,8.0,SHRINCS-L1 (draft),348.0,0.0
+register,99.0,3.0,SHRINCS-L1 (draft),348.08,0.0
+register,100.0,3.0,SHRINCS-L1 (draft),348.0,0.0
+register,101.0,2.0,SHRINCS-L1 (draft),348.08,0.0
+register,102.0,5.0,SHRINCS-L1 (draft),348.0,0.0
+register,103.0,5.0,SHRINCS-L1 (draft),348.08,0.0
+register,104.0,3.0,SHRINCS-L1 (draft),348.0,0.0
+register,105.0,6.0,SHRINCS-L1 (draft),348.08,0.0
+register,106.0,4.0,SHRINCS-L1 (draft),348.0,0.0
+register,107.0,9.0,SHRINCS-L1 (draft),348.07,0.0
+register,108.0,3.0,SHRINCS-L1 (draft),348.0,0.0
+register,109.0,1.0,SHRINCS-L1 (draft),348.07,0.0
+register,110.0,6.0,SHRINCS-L1 (draft),348.0,0.0
+register,111.0,1.0,SHRINCS-L1 (draft),348.07,0.0
+register,112.0,3.0,SHRINCS-L1 (draft),348.0,0.0
+register,113.0,2.0,SHRINCS-L1 (draft),348.07,0.0
+register,114.0,4.0,SHRINCS-L1 (draft),348.0,0.0
+register,115.0,2.0,SHRINCS-L1 (draft),348.07,0.0
+register,116.0,4.0,SHRINCS-L1 (draft),348.0,0.0
+register,117.0,3.0,SHRINCS-L1 (draft),348.07,0.0
+register,118.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,119.0,5.0,SHRINCS-L1 (draft),348.07,0.0
+register,120.0,3.0,SHRINCS-L1 (draft),348.0,0.0
+register,121.0,4.0,SHRINCS-L1 (draft),348.07,0.0
+register,122.0,3.0,SHRINCS-L1 (draft),348.0,0.0
+register,123.0,2.0,SHRINCS-L1 (draft),348.07,0.0
+register,124.0,3.0,SHRINCS-L1 (draft),348.0,0.0
+register,126.0,13.0,SHRINCS-L1 (draft),348.0,0.0
+register,127.0,6.0,SHRINCS-L1 (draft),348.06,0.0
+register,128.0,2.0,SHRINCS-L1 (draft),348.0,0.0
+register,129.0,2.0,SHRINCS-L1 (draft),348.06,0.0
+register,130.0,5.0,SHRINCS-L1 (draft),348.0,0.0
+register,131.0,6.0,SHRINCS-L1 (draft),348.06,0.0
+register,132.0,3.0,SHRINCS-L1 (draft),348.0,0.0
+register,133.0,3.0,SHRINCS-L1 (draft),348.06,0.0
+register,134.0,3.0,SHRINCS-L1 (draft),348.0,0.0
+register,135.0,1.0,SHRINCS-L1 (draft),348.06,0.0
+register,136.0,2.0,SHRINCS-L1 (draft),348.0,0.0
+register,138.0,2.0,SHRINCS-L1 (draft),348.0,0.0
+register,139.0,3.0,SHRINCS-L1 (draft),348.06,0.0
+register,140.0,4.0,SHRINCS-L1 (draft),348.0,0.0
+register,141.0,2.0,SHRINCS-L1 (draft),348.06,0.0
+register,142.0,4.0,SHRINCS-L1 (draft),348.0,0.0
+register,143.0,4.0,SHRINCS-L1 (draft),348.06,0.0
+register,144.0,7.0,SHRINCS-L1 (draft),348.0,0.0
+register,145.0,3.0,SHRINCS-L1 (draft),348.06,0.0
+register,146.0,2.0,SHRINCS-L1 (draft),348.0,0.0
+register,147.0,1.0,SHRINCS-L1 (draft),348.05,0.0
+register,148.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,149.0,4.0,SHRINCS-L1 (draft),348.05,0.0
+register,153.0,1.0,SHRINCS-L1 (draft),348.05,0.0
+register,156.0,2.0,SHRINCS-L1 (draft),348.0,0.0
+register,158.0,3.0,SHRINCS-L1 (draft),348.0,0.0
+register,159.0,2.0,SHRINCS-L1 (draft),348.05,0.0
+register,161.0,1.0,SHRINCS-L1 (draft),348.05,0.0
+register,162.0,5.0,SHRINCS-L1 (draft),348.0,0.0
+register,163.0,2.0,SHRINCS-L1 (draft),348.05,0.0
+register,164.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,166.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,167.0,3.0,SHRINCS-L1 (draft),348.05,0.0
+register,170.0,3.0,SHRINCS-L1 (draft),348.0,0.0
+register,171.0,2.0,SHRINCS-L1 (draft),348.05,0.0
+register,172.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,173.0,1.0,SHRINCS-L1 (draft),348.05,0.0
+register,175.0,3.0,SHRINCS-L1 (draft),348.05,0.0
+register,176.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,177.0,1.0,SHRINCS-L1 (draft),348.05,0.0
+register,178.0,3.0,SHRINCS-L1 (draft),348.0,0.0
+register,179.0,5.0,SHRINCS-L1 (draft),348.04,0.0
+register,180.0,2.0,SHRINCS-L1 (draft),348.0,0.0
+register,181.0,1.0,SHRINCS-L1 (draft),348.04,0.0
+register,183.0,3.0,SHRINCS-L1 (draft),348.04,0.0
+register,184.0,2.0,SHRINCS-L1 (draft),348.0,0.0
+register,185.0,1.0,SHRINCS-L1 (draft),348.04,0.0
+register,186.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,188.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,189.0,2.0,SHRINCS-L1 (draft),348.04,0.0
+register,192.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,193.0,1.0,SHRINCS-L1 (draft),348.04,0.0
+register,197.0,3.0,SHRINCS-L1 (draft),348.04,0.0
+register,198.0,2.0,SHRINCS-L1 (draft),348.0,0.0
+register,199.0,2.0,SHRINCS-L1 (draft),348.04,0.0
+register,200.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,202.0,2.0,SHRINCS-L1 (draft),348.0,0.0
+register,203.0,1.0,SHRINCS-L1 (draft),348.04,0.0
+register,205.0,2.0,SHRINCS-L1 (draft),348.04,0.0
+register,211.0,1.0,SHRINCS-L1 (draft),348.04,0.0
+register,213.0,1.0,SHRINCS-L1 (draft),348.04,0.0
+register,216.0,3.0,SHRINCS-L1 (draft),348.0,0.0
+register,217.0,4.0,SHRINCS-L1 (draft),348.04,0.0
+register,222.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,223.0,1.0,SHRINCS-L1 (draft),348.04,0.0
+register,224.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,225.0,1.0,SHRINCS-L1 (draft),348.04,0.0
+register,226.0,2.0,SHRINCS-L1 (draft),348.0,0.0
+register,228.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,231.0,1.0,SHRINCS-L1 (draft),348.03,0.0
+register,233.0,1.0,SHRINCS-L1 (draft),348.03,0.0
+register,234.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,238.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,239.0,1.0,SHRINCS-L1 (draft),348.03,0.0
+register,244.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,245.0,2.0,SHRINCS-L1 (draft),348.03,0.0
+register,252.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,254.0,2.0,SHRINCS-L1 (draft),348.0,0.0
+register,257.0,3.0,SHRINCS-L1 (draft),348.03,0.0
+register,262.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,269.0,1.0,SHRINCS-L1 (draft),348.03,0.0
+register,271.0,2.0,SHRINCS-L1 (draft),348.03,0.0
+register,274.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,275.0,1.0,SHRINCS-L1 (draft),348.03,0.0
+register,283.0,1.0,SHRINCS-L1 (draft),348.03,0.0
+register,284.0,2.0,SHRINCS-L1 (draft),348.0,0.0
+register,285.0,1.0,SHRINCS-L1 (draft),348.03,0.0
+register,299.0,1.0,SHRINCS-L1 (draft),348.03,0.0
+register,304.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,305.0,1.0,SHRINCS-L1 (draft),348.03,0.0
+register,306.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,307.0,1.0,SHRINCS-L1 (draft),348.03,0.0
+register,313.0,1.0,SHRINCS-L1 (draft),348.03,0.0
+register,314.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,315.0,1.0,SHRINCS-L1 (draft),348.03,0.0
+register,319.0,1.0,SHRINCS-L1 (draft),348.03,0.0
+register,320.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,327.0,2.0,SHRINCS-L1 (draft),348.02,0.0
+register,331.0,1.0,SHRINCS-L1 (draft),348.02,0.0
+register,334.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,335.0,1.0,SHRINCS-L1 (draft),348.02,0.0
+register,336.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,343.0,1.0,SHRINCS-L1 (draft),348.02,0.0
+register,345.0,2.0,SHRINCS-L1 (draft),348.02,0.0
+register,346.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,347.0,1.0,SHRINCS-L1 (draft),348.02,0.0
+register,349.0,1.0,SHRINCS-L1 (draft),348.02,0.0
+register,350.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,358.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,360.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,362.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,365.0,3.0,SHRINCS-L1 (draft),348.02,0.0
+register,366.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,367.0,1.0,SHRINCS-L1 (draft),348.02,0.0
+register,368.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,369.0,1.0,SHRINCS-L1 (draft),348.02,0.0
+register,374.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,377.0,1.0,SHRINCS-L1 (draft),348.02,0.0
+register,379.0,1.0,SHRINCS-L1 (draft),348.02,0.0
+register,380.0,2.0,SHRINCS-L1 (draft),348.0,0.0
+register,387.0,1.0,SHRINCS-L1 (draft),348.02,0.0
+register,394.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,395.0,1.0,SHRINCS-L1 (draft),348.02,0.0
+register,396.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,398.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,402.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,403.0,1.0,SHRINCS-L1 (draft),348.02,0.0
+register,409.0,1.0,SHRINCS-L1 (draft),348.02,0.0
+register,416.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,420.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,421.0,1.0,SHRINCS-L1 (draft),348.02,0.0
+register,425.0,1.0,SHRINCS-L1 (draft),348.02,0.0
+register,429.0,1.0,SHRINCS-L1 (draft),348.02,0.0
+register,432.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,443.0,1.0,SHRINCS-L1 (draft),348.02,0.0
+register,445.0,1.0,SHRINCS-L1 (draft),348.02,0.0
+register,446.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,451.0,3.0,SHRINCS-L1 (draft),348.02,0.0
+register,452.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,455.0,3.0,SHRINCS-L1 (draft),348.02,0.0
+register,465.0,2.0,SHRINCS-L1 (draft),348.02,0.0
+register,470.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,471.0,1.0,SHRINCS-L1 (draft),348.02,0.0
+register,476.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,477.0,1.0,SHRINCS-L1 (draft),348.02,0.0
+register,485.0,1.0,SHRINCS-L1 (draft),348.02,0.0
+register,486.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,490.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,491.0,2.0,SHRINCS-L1 (draft),348.02,0.0
+register,493.0,1.0,SHRINCS-L1 (draft),348.02,0.0
+register,509.0,1.0,SHRINCS-L1 (draft),348.02,0.0
+register,513.0,1.0,SHRINCS-L1 (draft),348.02,0.0
+register,531.0,1.0,SHRINCS-L1 (draft),348.02,0.0
+register,537.0,1.0,SHRINCS-L1 (draft),348.01,0.0
+register,544.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,565.0,1.0,SHRINCS-L1 (draft),348.01,0.0
+register,572.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,575.0,2.0,SHRINCS-L1 (draft),348.01,0.0
+register,594.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,598.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,606.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,607.0,1.0,SHRINCS-L1 (draft),348.01,0.0
+register,613.0,1.0,SHRINCS-L1 (draft),348.01,0.0
+register,614.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,615.0,1.0,SHRINCS-L1 (draft),348.01,0.0
+register,623.0,1.0,SHRINCS-L1 (draft),348.01,0.0
+register,628.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,632.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,654.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,706.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,712.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,717.0,1.0,SHRINCS-L1 (draft),348.01,0.0
+register,719.0,1.0,SHRINCS-L1 (draft),348.01,0.0
+register,724.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,752.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,773.0,1.0,SHRINCS-L1 (draft),348.01,0.0
+register,809.0,1.0,SHRINCS-L1 (draft),348.01,0.0
+register,816.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,842.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,917.0,2.0,SHRINCS-L1 (draft),348.01,0.0
+register,933.0,1.0,SHRINCS-L1 (draft),348.01,0.0
+register,952.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,963.0,1.0,SHRINCS-L1 (draft),348.01,0.0
+register,966.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,981.0,1.0,SHRINCS-L1 (draft),348.01,0.0
+register,1007.0,1.0,SHRINCS-L1 (draft),348.01,0.0
+register,1010.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,1022.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,1086.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,1087.0,1.0,SHRINCS-L1 (draft),348.01,0.0
+register,1144.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,1171.0,1.0,SHRINCS-L1 (draft),348.01,0.0
+register,1177.0,1.0,SHRINCS-L1 (draft),348.01,0.0
+register,1213.0,1.0,SHRINCS-L1 (draft),348.01,0.0
+register,1266.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,1342.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,1425.0,1.0,SHRINCS-L1 (draft),348.01,0.0
+register,1484.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,1492.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,1500.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,1610.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,1649.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,1722.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,1920.0,1.0,SHRINCS-L1 (draft),348.0,0.0
+register,7754.091,11.0,SHRINCS-L1 (draft),348.0,0.0
+reveal,1.0,132369.0,SHRINCS-L1 (draft),629.4,0.05
+reveal,2.0,17070.0,SHRINCS-L1 (draft),637.0,0.05
+reveal,3.0,6479.0,SHRINCS-L1 (draft),644.6,0.05
+reveal,4.0,3661.0,SHRINCS-L1 (draft),652.2,0.05
+reveal,5.0,1777.0,SHRINCS-L1 (draft),659.8,0.05
+reveal,6.0,1227.0,SHRINCS-L1 (draft),667.4,0.05
+reveal,7.0,803.0,SHRINCS-L1 (draft),675.0,0.05
+reveal,8.0,650.0,SHRINCS-L1 (draft),682.6,0.05
+reveal,9.0,471.0,SHRINCS-L1 (draft),690.2,0.05
+reveal,10.0,376.0,SHRINCS-L1 (draft),697.8,0.05
+reveal,11.0,295.0,SHRINCS-L1 (draft),705.4,0.05
+reveal,12.0,288.0,SHRINCS-L1 (draft),713.0,0.05
+reveal,13.0,212.0,SHRINCS-L1 (draft),720.6,0.05
+reveal,14.0,157.0,SHRINCS-L1 (draft),728.2,0.05
+reveal,15.0,155.0,SHRINCS-L1 (draft),735.8,0.05
+reveal,16.0,109.0,SHRINCS-L1 (draft),743.4,0.05
+reveal,17.0,113.0,SHRINCS-L1 (draft),751.0,0.05
+reveal,18.0,114.0,SHRINCS-L1 (draft),758.6,0.05
+reveal,19.0,86.0,SHRINCS-L1 (draft),766.2,0.05
+reveal,20.0,72.0,SHRINCS-L1 (draft),773.8,0.05
+reveal,21.0,66.0,SHRINCS-L1 (draft),781.4,0.05
+reveal,22.0,54.0,SHRINCS-L1 (draft),789.0,0.05
+reveal,23.0,53.0,SHRINCS-L1 (draft),796.6,0.05
+reveal,24.0,54.0,SHRINCS-L1 (draft),804.2,0.05
+reveal,25.0,42.0,SHRINCS-L1 (draft),811.8,0.05
+reveal,26.0,45.0,SHRINCS-L1 (draft),819.4,0.05
+reveal,27.0,51.0,SHRINCS-L1 (draft),827.0,0.05
+reveal,28.0,41.0,SHRINCS-L1 (draft),834.6,0.05
+reveal,29.0,56.0,SHRINCS-L1 (draft),842.2,0.05
+reveal,30.0,48.0,SHRINCS-L1 (draft),849.8,0.05
+reveal,31.0,39.0,SHRINCS-L1 (draft),857.4,0.05
+reveal,32.0,36.0,SHRINCS-L1 (draft),865.0,0.05
+reveal,33.0,22.0,SHRINCS-L1 (draft),872.6,0.05
+reveal,34.0,30.0,SHRINCS-L1 (draft),880.2,0.05
+reveal,35.0,19.0,SHRINCS-L1 (draft),887.8,0.05
+reveal,36.0,37.0,SHRINCS-L1 (draft),895.4,0.05
+reveal,37.0,17.0,SHRINCS-L1 (draft),903.0,0.05
+reveal,38.0,26.0,SHRINCS-L1 (draft),910.6,0.05
+reveal,39.0,23.0,SHRINCS-L1 (draft),918.2,0.05
+reveal,40.0,28.0,SHRINCS-L1 (draft),925.8,0.05
+reveal,41.0,27.0,SHRINCS-L1 (draft),933.4,0.05
+reveal,42.0,25.0,SHRINCS-L1 (draft),941.0,0.05
+reveal,43.0,18.0,SHRINCS-L1 (draft),948.6,0.05
+reveal,44.0,17.0,SHRINCS-L1 (draft),956.2,0.05
+reveal,45.0,17.0,SHRINCS-L1 (draft),963.8,0.05
+reveal,46.0,15.0,SHRINCS-L1 (draft),971.4,0.05
+reveal,47.0,15.0,SHRINCS-L1 (draft),979.0,0.05
+reveal,48.0,11.0,SHRINCS-L1 (draft),986.6,0.05
+reveal,49.0,7.0,SHRINCS-L1 (draft),994.2,0.05
+reveal,50.0,9.0,SHRINCS-L1 (draft),1001.8,0.05
+reveal,51.0,8.0,SHRINCS-L1 (draft),1009.4,0.05
+reveal,52.0,17.0,SHRINCS-L1 (draft),1017.0,0.05
+reveal,53.0,14.0,SHRINCS-L1 (draft),1024.6,0.05
+reveal,54.0,17.0,SHRINCS-L1 (draft),1032.2,0.05
+reveal,55.0,2.0,SHRINCS-L1 (draft),1039.8,0.05
+reveal,56.0,13.0,SHRINCS-L1 (draft),1047.4,0.05
+reveal,57.0,8.0,SHRINCS-L1 (draft),1055.0,0.05
+reveal,58.0,10.0,SHRINCS-L1 (draft),1062.6,0.05
+reveal,59.0,12.0,SHRINCS-L1 (draft),1070.2,0.05
+reveal,60.0,6.0,SHRINCS-L1 (draft),1077.8,0.05
+reveal,61.0,3.0,SHRINCS-L1 (draft),1085.4,0.05
+reveal,62.0,7.0,SHRINCS-L1 (draft),1093.0,0.05
+reveal,63.0,8.0,SHRINCS-L1 (draft),1100.6,0.05
+reveal,64.0,4.0,SHRINCS-L1 (draft),1108.2,0.05
+reveal,65.0,4.0,SHRINCS-L1 (draft),1115.8,0.05
+reveal,66.0,6.0,SHRINCS-L1 (draft),1123.4,0.05
+reveal,67.0,3.0,SHRINCS-L1 (draft),1131.0,0.05
+reveal,68.0,10.0,SHRINCS-L1 (draft),1138.6,0.05
+reveal,69.0,18.0,SHRINCS-L1 (draft),1146.2,0.05
+reveal,70.0,14.0,SHRINCS-L1 (draft),1153.8,0.05
+reveal,71.0,9.0,SHRINCS-L1 (draft),1161.4,0.05
+reveal,72.0,6.0,SHRINCS-L1 (draft),1169.0,0.05
+reveal,73.0,6.0,SHRINCS-L1 (draft),1176.6,0.05
+reveal,74.0,8.0,SHRINCS-L1 (draft),1184.2,0.05
+reveal,75.0,3.0,SHRINCS-L1 (draft),1191.8,0.05
+reveal,76.0,6.0,SHRINCS-L1 (draft),1199.4,0.05
+reveal,77.0,3.0,SHRINCS-L1 (draft),1207.0,0.05
+reveal,78.0,2.0,SHRINCS-L1 (draft),1214.6,0.05
+reveal,79.0,3.0,SHRINCS-L1 (draft),1222.2,0.05
+reveal,81.0,4.0,SHRINCS-L1 (draft),1237.4,0.05
+reveal,82.0,6.0,SHRINCS-L1 (draft),1245.0,0.05
+reveal,83.0,3.0,SHRINCS-L1 (draft),1252.6,0.05
+reveal,84.0,6.0,SHRINCS-L1 (draft),1260.2,0.05
+reveal,86.0,3.0,SHRINCS-L1 (draft),1275.4,0.05
+reveal,87.0,4.0,SHRINCS-L1 (draft),1283.0,0.05
+reveal,88.0,4.0,SHRINCS-L1 (draft),1290.6,0.05
+reveal,89.0,4.0,SHRINCS-L1 (draft),1298.2,0.05
+reveal,90.0,1.0,SHRINCS-L1 (draft),1305.8,0.05
+reveal,91.0,5.0,SHRINCS-L1 (draft),1313.4,0.05
+reveal,92.0,5.0,SHRINCS-L1 (draft),1321.0,0.05
+reveal,93.0,4.0,SHRINCS-L1 (draft),1328.6,0.05
+reveal,94.0,4.0,SHRINCS-L1 (draft),1336.2,0.05
+reveal,95.0,4.0,SHRINCS-L1 (draft),1343.8,0.05
+reveal,96.0,3.0,SHRINCS-L1 (draft),1351.4,0.05
+reveal,97.0,2.0,SHRINCS-L1 (draft),1359.0,0.05
+reveal,98.0,8.0,SHRINCS-L1 (draft),1366.6,0.05
+reveal,99.0,3.0,SHRINCS-L1 (draft),1374.2,0.05
+reveal,100.0,3.0,SHRINCS-L1 (draft),1381.8,0.05
+reveal,101.0,2.0,SHRINCS-L1 (draft),1389.4,0.05
+reveal,102.0,5.0,SHRINCS-L1 (draft),1397.0,0.05
+reveal,103.0,5.0,SHRINCS-L1 (draft),1404.6,0.05
+reveal,104.0,3.0,SHRINCS-L1 (draft),1412.2,0.05
+reveal,105.0,6.0,SHRINCS-L1 (draft),1419.8,0.05
+reveal,106.0,4.0,SHRINCS-L1 (draft),1427.4,0.05
+reveal,107.0,9.0,SHRINCS-L1 (draft),1435.0,0.05
+reveal,108.0,3.0,SHRINCS-L1 (draft),1442.6,0.05
+reveal,109.0,1.0,SHRINCS-L1 (draft),1450.2,0.05
+reveal,110.0,6.0,SHRINCS-L1 (draft),1457.8,0.05
+reveal,111.0,1.0,SHRINCS-L1 (draft),1465.4,0.05
+reveal,112.0,3.0,SHRINCS-L1 (draft),1473.0,0.05
+reveal,113.0,2.0,SHRINCS-L1 (draft),1480.6,0.05
+reveal,114.0,4.0,SHRINCS-L1 (draft),1488.2,0.05
+reveal,115.0,2.0,SHRINCS-L1 (draft),1495.8,0.05
+reveal,116.0,4.0,SHRINCS-L1 (draft),1503.4,0.05
+reveal,117.0,3.0,SHRINCS-L1 (draft),1511.0,0.05
+reveal,118.0,1.0,SHRINCS-L1 (draft),1518.6,0.05
+reveal,119.0,5.0,SHRINCS-L1 (draft),1526.2,0.05
+reveal,120.0,3.0,SHRINCS-L1 (draft),1533.8,0.05
+reveal,121.0,4.0,SHRINCS-L1 (draft),1541.4,0.05
+reveal,122.0,3.0,SHRINCS-L1 (draft),1549.0,0.05
+reveal,123.0,2.0,Falcon-512,1552.21,0.05
+reveal,124.0,3.0,Falcon-512,1552.21,0.05
+reveal,126.0,13.0,Falcon-512,1552.21,0.05
+reveal,127.0,6.0,Falcon-512,1552.21,0.05
+reveal,128.0,2.0,Falcon-512,1552.21,0.05
+reveal,129.0,2.0,Falcon-512,1552.21,0.05
+reveal,130.0,5.0,Falcon-512,1552.21,0.05
+reveal,131.0,6.0,Falcon-512,1552.21,0.05
+reveal,132.0,3.0,Falcon-512,1552.21,0.05
+reveal,133.0,3.0,Falcon-512,1552.21,0.05
+reveal,134.0,3.0,Falcon-512,1552.21,0.05
+reveal,135.0,1.0,Falcon-512,1552.21,0.05
+reveal,136.0,2.0,Falcon-512,1552.21,0.05
+reveal,138.0,2.0,Falcon-512,1552.21,0.05
+reveal,139.0,3.0,Falcon-512,1552.21,0.05
+reveal,140.0,4.0,Falcon-512,1552.21,0.05
+reveal,141.0,2.0,Falcon-512,1552.21,0.05
+reveal,142.0,4.0,Falcon-512,1552.21,0.05
+reveal,143.0,4.0,Falcon-512,1552.21,0.05
+reveal,144.0,7.0,Falcon-512,1552.21,0.05
+reveal,145.0,3.0,Falcon-512,1552.21,0.05
+reveal,146.0,2.0,Falcon-512,1552.21,0.05
+reveal,147.0,1.0,Falcon-512,1552.21,0.05
+reveal,148.0,1.0,Falcon-512,1552.21,0.05
+reveal,149.0,4.0,Falcon-512,1552.21,0.05
+reveal,153.0,1.0,Falcon-512,1552.21,0.05
+reveal,156.0,2.0,Falcon-512,1552.21,0.05
+reveal,158.0,3.0,Falcon-512,1552.21,0.05
+reveal,159.0,2.0,Falcon-512,1552.21,0.05
+reveal,161.0,1.0,Falcon-512,1552.21,0.05
+reveal,162.0,5.0,Falcon-512,1552.21,0.05
+reveal,163.0,2.0,Falcon-512,1552.21,0.05
+reveal,164.0,1.0,Falcon-512,1552.21,0.05
+reveal,166.0,1.0,Falcon-512,1552.21,0.05
+reveal,167.0,3.0,Falcon-512,1552.21,0.05
+reveal,170.0,3.0,Falcon-512,1552.21,0.05
+reveal,171.0,2.0,Falcon-512,1552.21,0.05
+reveal,172.0,1.0,Falcon-512,1552.21,0.05
+reveal,173.0,1.0,Falcon-512,1552.21,0.05
+reveal,175.0,3.0,Falcon-512,1552.21,0.05
+reveal,176.0,1.0,Falcon-512,1552.21,0.05
+reveal,177.0,1.0,Falcon-512,1552.21,0.05
+reveal,178.0,3.0,Falcon-512,1552.21,0.05
+reveal,179.0,5.0,Falcon-512,1552.21,0.05
+reveal,180.0,2.0,Falcon-512,1552.21,0.05
+reveal,181.0,1.0,Falcon-512,1552.21,0.05
+reveal,183.0,3.0,Falcon-512,1552.21,0.05
+reveal,184.0,2.0,Falcon-512,1552.21,0.05
+reveal,185.0,1.0,Falcon-512,1552.21,0.05
+reveal,186.0,1.0,Falcon-512,1552.21,0.05
+reveal,188.0,1.0,Falcon-512,1552.21,0.05
+reveal,189.0,2.0,Falcon-512,1552.21,0.05
+reveal,192.0,1.0,Falcon-512,1552.21,0.05
+reveal,193.0,1.0,Falcon-512,1552.21,0.05
+reveal,197.0,3.0,Falcon-512,1552.21,0.05
+reveal,198.0,2.0,Falcon-512,1552.21,0.05
+reveal,199.0,2.0,Falcon-512,1552.21,0.05
+reveal,200.0,1.0,Falcon-512,1552.21,0.05
+reveal,202.0,2.0,Falcon-512,1552.21,0.05
+reveal,203.0,1.0,Falcon-512,1552.21,0.05
+reveal,205.0,2.0,Falcon-512,1552.21,0.05
+reveal,211.0,1.0,Falcon-512,1552.21,0.05
+reveal,213.0,1.0,Falcon-512,1552.21,0.05
+reveal,216.0,3.0,Falcon-512,1552.21,0.05
+reveal,217.0,4.0,Falcon-512,1552.21,0.05
+reveal,222.0,1.0,Falcon-512,1552.21,0.05
+reveal,223.0,1.0,Falcon-512,1552.21,0.05
+reveal,224.0,1.0,Falcon-512,1552.21,0.05
+reveal,225.0,1.0,Falcon-512,1552.21,0.05
+reveal,226.0,2.0,Falcon-512,1552.21,0.05
+reveal,228.0,1.0,Falcon-512,1552.21,0.05
+reveal,231.0,1.0,Falcon-512,1552.21,0.05
+reveal,233.0,1.0,Falcon-512,1552.21,0.05
+reveal,234.0,1.0,Falcon-512,1552.21,0.05
+reveal,238.0,1.0,Falcon-512,1552.21,0.05
+reveal,239.0,1.0,Falcon-512,1552.21,0.05
+reveal,244.0,1.0,Falcon-512,1552.21,0.05
+reveal,245.0,2.0,Falcon-512,1552.21,0.05
+reveal,252.0,1.0,Falcon-512,1552.21,0.05
+reveal,254.0,2.0,Falcon-512,1552.21,0.05
+reveal,257.0,3.0,Falcon-512,1552.21,0.05
+reveal,262.0,1.0,Falcon-512,1552.21,0.05
+reveal,269.0,1.0,Falcon-512,1552.21,0.05
+reveal,271.0,2.0,Falcon-512,1552.21,0.05
+reveal,274.0,1.0,Falcon-512,1552.21,0.05
+reveal,275.0,1.0,Falcon-512,1552.21,0.05
+reveal,283.0,1.0,Falcon-512,1552.21,0.05
+reveal,284.0,2.0,Falcon-512,1552.21,0.05
+reveal,285.0,1.0,Falcon-512,1552.21,0.05
+reveal,299.0,1.0,Falcon-512,1552.21,0.05
+reveal,304.0,1.0,Falcon-512,1552.21,0.05
+reveal,305.0,1.0,Falcon-512,1552.21,0.05
+reveal,306.0,1.0,Falcon-512,1552.21,0.05
+reveal,307.0,1.0,Falcon-512,1552.21,0.05
+reveal,313.0,1.0,Falcon-512,1552.21,0.05
+reveal,314.0,1.0,Falcon-512,1552.21,0.05
+reveal,315.0,1.0,Falcon-512,1552.21,0.05
+reveal,319.0,1.0,Falcon-512,1552.21,0.05
+reveal,320.0,1.0,Falcon-512,1552.21,0.05
+reveal,327.0,2.0,Falcon-512,1552.21,0.05
+reveal,331.0,1.0,Falcon-512,1552.21,0.05
+reveal,334.0,1.0,Falcon-512,1552.21,0.05
+reveal,335.0,1.0,Falcon-512,1552.21,0.05
+reveal,336.0,1.0,Falcon-512,1552.21,0.05
+reveal,343.0,1.0,Falcon-512,1552.21,0.05
+reveal,345.0,2.0,Falcon-512,1552.21,0.05
+reveal,346.0,1.0,Falcon-512,1552.21,0.05
+reveal,347.0,1.0,Falcon-512,1552.21,0.05
+reveal,349.0,1.0,Falcon-512,1552.21,0.05
+reveal,350.0,1.0,Falcon-512,1552.21,0.05
+reveal,358.0,1.0,Falcon-512,1552.21,0.05
+reveal,360.0,1.0,Falcon-512,1552.21,0.05
+reveal,362.0,1.0,Falcon-512,1552.21,0.05
+reveal,365.0,3.0,Falcon-512,1552.21,0.05
+reveal,366.0,1.0,Falcon-512,1552.21,0.05
+reveal,367.0,1.0,Falcon-512,1552.21,0.05
+reveal,368.0,1.0,Falcon-512,1552.21,0.05
+reveal,369.0,1.0,Falcon-512,1552.21,0.05
+reveal,374.0,1.0,Falcon-512,1552.21,0.05
+reveal,377.0,1.0,Falcon-512,1552.21,0.05
+reveal,379.0,1.0,Falcon-512,1552.21,0.05
+reveal,380.0,2.0,Falcon-512,1552.21,0.05
+reveal,387.0,1.0,Falcon-512,1552.21,0.05
+reveal,394.0,1.0,Falcon-512,1552.21,0.05
+reveal,395.0,1.0,Falcon-512,1552.21,0.05
+reveal,396.0,1.0,Falcon-512,1552.21,0.05
+reveal,398.0,1.0,Falcon-512,1552.21,0.05
+reveal,402.0,1.0,Falcon-512,1552.21,0.05
+reveal,403.0,1.0,Falcon-512,1552.21,0.05
+reveal,409.0,1.0,Falcon-512,1552.21,0.05
+reveal,416.0,1.0,Falcon-512,1552.21,0.05
+reveal,420.0,1.0,Falcon-512,1552.21,0.05
+reveal,421.0,1.0,Falcon-512,1552.21,0.05
+reveal,425.0,1.0,Falcon-512,1552.21,0.05
+reveal,429.0,1.0,Falcon-512,1552.21,0.05
+reveal,432.0,1.0,Falcon-512,1552.21,0.05
+reveal,443.0,1.0,Falcon-512,1552.21,0.05
+reveal,445.0,1.0,Falcon-512,1552.21,0.05
+reveal,446.0,1.0,Falcon-512,1552.21,0.05
+reveal,451.0,3.0,Falcon-512,1552.21,0.05
+reveal,452.0,1.0,Falcon-512,1552.21,0.05
+reveal,455.0,3.0,Falcon-512,1552.21,0.05
+reveal,465.0,2.0,Falcon-512,1552.21,0.05
+reveal,470.0,1.0,Falcon-512,1552.21,0.05
+reveal,471.0,1.0,Falcon-512,1552.21,0.05
+reveal,476.0,1.0,Falcon-512,1552.21,0.05
+reveal,477.0,1.0,Falcon-512,1552.21,0.05
+reveal,485.0,1.0,Falcon-512,1552.21,0.05
+reveal,486.0,1.0,Falcon-512,1552.21,0.05
+reveal,490.0,1.0,Falcon-512,1552.21,0.05
+reveal,491.0,2.0,Falcon-512,1552.21,0.05
+reveal,493.0,1.0,Falcon-512,1552.21,0.05
+reveal,509.0,1.0,Falcon-512,1552.21,0.05
+reveal,513.0,1.0,Falcon-512,1552.21,0.05
+reveal,531.0,1.0,Falcon-512,1552.21,0.05
+reveal,537.0,1.0,Falcon-512,1552.21,0.05
+reveal,544.0,1.0,Falcon-512,1552.21,0.05
+reveal,565.0,1.0,Falcon-512,1552.21,0.05
+reveal,572.0,1.0,Falcon-512,1552.21,0.05
+reveal,575.0,2.0,Falcon-512,1552.21,0.05
+reveal,594.0,1.0,Falcon-512,1552.21,0.05
+reveal,598.0,1.0,Falcon-512,1552.21,0.05
+reveal,606.0,1.0,Falcon-512,1552.21,0.05
+reveal,607.0,1.0,Falcon-512,1552.21,0.05
+reveal,613.0,1.0,Falcon-512,1552.21,0.05
+reveal,614.0,1.0,Falcon-512,1552.21,0.05
+reveal,615.0,1.0,Falcon-512,1552.21,0.05
+reveal,623.0,1.0,Falcon-512,1552.21,0.05
+reveal,628.0,1.0,Falcon-512,1552.21,0.05
+reveal,632.0,1.0,Falcon-512,1552.21,0.05
+reveal,654.0,1.0,Falcon-512,1552.21,0.05
+reveal,706.0,1.0,Falcon-512,1552.21,0.05
+reveal,712.0,1.0,Falcon-512,1552.21,0.05
+reveal,717.0,1.0,Falcon-512,1552.21,0.05
+reveal,719.0,1.0,Falcon-512,1552.21,0.05
+reveal,724.0,1.0,Falcon-512,1552.21,0.05
+reveal,752.0,1.0,Falcon-512,1552.21,0.05
+reveal,773.0,1.0,Falcon-512,1552.21,0.05
+reveal,809.0,1.0,Falcon-512,1552.21,0.05
+reveal,816.0,1.0,Falcon-512,1552.21,0.05
+reveal,842.0,1.0,Falcon-512,1552.21,0.05
+reveal,917.0,2.0,Falcon-512,1552.21,0.05
+reveal,933.0,1.0,Falcon-512,1552.21,0.05
+reveal,952.0,1.0,Falcon-512,1552.21,0.05
+reveal,963.0,1.0,Falcon-512,1552.21,0.05
+reveal,966.0,1.0,Falcon-512,1552.21,0.05
+reveal,981.0,1.0,Falcon-512,1552.21,0.05
+reveal,1007.0,1.0,Falcon-512,1552.21,0.05
+reveal,1010.0,1.0,Falcon-512,1552.21,0.05
+reveal,1022.0,1.0,Falcon-512,1552.21,0.05
+reveal,1086.0,1.0,Falcon-512,1552.21,0.05
+reveal,1087.0,1.0,Falcon-512,1552.21,0.05
+reveal,1144.0,1.0,Falcon-512,1552.21,0.05
+reveal,1171.0,1.0,Falcon-512,1552.21,0.05
+reveal,1177.0,1.0,Falcon-512,1552.21,0.05
+reveal,1213.0,1.0,Falcon-512,1552.21,0.05
+reveal,1266.0,1.0,Falcon-512,1552.21,0.05
+reveal,1342.0,1.0,Falcon-512,1552.21,0.05
+reveal,1425.0,1.0,Falcon-512,1552.21,0.05
+reveal,1484.0,1.0,Falcon-512,1552.21,0.05
+reveal,1492.0,1.0,Falcon-512,1552.21,0.05
+reveal,1500.0,1.0,Falcon-512,1552.21,0.05
+reveal,1610.0,1.0,Falcon-512,1552.21,0.05
+reveal,1649.0,1.0,Falcon-512,1552.21,0.05
+reveal,1722.0,1.0,Falcon-512,1552.21,0.05
+reveal,1920.0,1.0,Falcon-512,1552.21,0.05
+reveal,7754.091,11.0,Falcon-512,1552.21,0.05
+register,1.0,132369.0,SHRINCS-L1 (draft),629.4,0.05
+register,2.0,17070.0,SHRINCS-L1 (draft),621.0,0.05
+register,3.0,6479.0,SHRINCS-L1 (draft),623.27,0.05
+register,4.0,3661.0,SHRINCS-L1 (draft),620.6,0.05
+register,5.0,1777.0,SHRINCS-L1 (draft),622.04,0.05
+register,6.0,1227.0,SHRINCS-L1 (draft),620.47,0.05
+register,7.0,803.0,SHRINCS-L1 (draft),621.51,0.05
+register,8.0,650.0,SHRINCS-L1 (draft),620.4,0.05
+register,9.0,471.0,SHRINCS-L1 (draft),621.22,0.05
+register,10.0,376.0,SHRINCS-L1 (draft),620.36,0.05
+register,11.0,295.0,SHRINCS-L1 (draft),621.04,0.05
+register,12.0,288.0,SHRINCS-L1 (draft),620.33,0.05
+register,13.0,212.0,SHRINCS-L1 (draft),620.91,0.05
+register,14.0,157.0,SHRINCS-L1 (draft),620.31,0.05
+register,15.0,155.0,SHRINCS-L1 (draft),620.81,0.05
+register,16.0,109.0,SHRINCS-L1 (draft),620.3,0.05
+register,17.0,113.0,SHRINCS-L1 (draft),620.74,0.05
+register,18.0,114.0,SHRINCS-L1 (draft),620.29,0.05
+register,19.0,86.0,SHRINCS-L1 (draft),620.68,0.05
+register,20.0,72.0,SHRINCS-L1 (draft),620.28,0.05
+register,21.0,66.0,SHRINCS-L1 (draft),620.64,0.05
+register,22.0,54.0,SHRINCS-L1 (draft),620.27,0.05
+register,23.0,53.0,SHRINCS-L1 (draft),620.6,0.05
+register,24.0,54.0,SHRINCS-L1 (draft),620.27,0.05
+register,25.0,42.0,SHRINCS-L1 (draft),620.57,0.05
+register,26.0,45.0,SHRINCS-L1 (draft),620.26,0.05
+register,27.0,51.0,SHRINCS-L1 (draft),620.54,0.05
+register,28.0,41.0,SHRINCS-L1 (draft),620.26,0.05
+register,29.0,56.0,SHRINCS-L1 (draft),620.52,0.05
+register,30.0,48.0,SHRINCS-L1 (draft),620.25,0.05
+register,31.0,39.0,SHRINCS-L1 (draft),620.5,0.05
+register,32.0,36.0,SHRINCS-L1 (draft),620.25,0.05
+register,33.0,22.0,SHRINCS-L1 (draft),620.48,0.05
+register,34.0,30.0,SHRINCS-L1 (draft),620.25,0.05
+register,35.0,19.0,SHRINCS-L1 (draft),620.46,0.05
+register,36.0,37.0,SHRINCS-L1 (draft),620.24,0.05
+register,37.0,17.0,SHRINCS-L1 (draft),620.45,0.05
+register,38.0,26.0,SHRINCS-L1 (draft),620.24,0.05
+register,39.0,23.0,SHRINCS-L1 (draft),620.44,0.05
+register,40.0,28.0,SHRINCS-L1 (draft),620.24,0.05
+register,41.0,27.0,SHRINCS-L1 (draft),620.42,0.05
+register,42.0,25.0,SHRINCS-L1 (draft),620.24,0.05
+register,43.0,18.0,SHRINCS-L1 (draft),620.41,0.05
+register,44.0,17.0,SHRINCS-L1 (draft),620.24,0.05
+register,45.0,17.0,SHRINCS-L1 (draft),620.4,0.05
+register,46.0,15.0,SHRINCS-L1 (draft),620.23,0.05
+register,47.0,15.0,SHRINCS-L1 (draft),620.4,0.05
+register,48.0,11.0,SHRINCS-L1 (draft),620.23,0.05
+register,49.0,7.0,SHRINCS-L1 (draft),620.39,0.05
+register,50.0,9.0,SHRINCS-L1 (draft),620.23,0.05
+register,51.0,8.0,SHRINCS-L1 (draft),620.38,0.05
+register,52.0,17.0,SHRINCS-L1 (draft),620.23,0.05
+register,53.0,14.0,SHRINCS-L1 (draft),620.37,0.05
+register,54.0,17.0,SHRINCS-L1 (draft),620.23,0.05
+register,55.0,2.0,SHRINCS-L1 (draft),620.37,0.05
+register,56.0,13.0,SHRINCS-L1 (draft),620.23,0.05
+register,57.0,8.0,SHRINCS-L1 (draft),620.36,0.05
+register,58.0,10.0,SHRINCS-L1 (draft),620.23,0.05
+register,59.0,12.0,SHRINCS-L1 (draft),620.36,0.05
+register,60.0,6.0,SHRINCS-L1 (draft),620.23,0.05
+register,61.0,3.0,SHRINCS-L1 (draft),620.35,0.05
+register,62.0,7.0,SHRINCS-L1 (draft),620.23,0.05
+register,63.0,8.0,SHRINCS-L1 (draft),620.35,0.05
+register,64.0,4.0,SHRINCS-L1 (draft),620.22,0.05
+register,65.0,4.0,SHRINCS-L1 (draft),620.34,0.05
+register,66.0,6.0,SHRINCS-L1 (draft),620.22,0.05
+register,67.0,3.0,SHRINCS-L1 (draft),620.34,0.05
+register,68.0,10.0,SHRINCS-L1 (draft),620.22,0.05
+register,69.0,18.0,SHRINCS-L1 (draft),620.33,0.05
+register,70.0,14.0,SHRINCS-L1 (draft),620.22,0.05
+register,71.0,9.0,SHRINCS-L1 (draft),620.33,0.05
+register,72.0,6.0,SHRINCS-L1 (draft),620.22,0.05
+register,73.0,6.0,SHRINCS-L1 (draft),620.33,0.05
+register,74.0,8.0,SHRINCS-L1 (draft),620.22,0.05
+register,75.0,3.0,SHRINCS-L1 (draft),620.32,0.05
+register,76.0,6.0,SHRINCS-L1 (draft),620.22,0.05
+register,77.0,3.0,SHRINCS-L1 (draft),620.32,0.05
+register,78.0,2.0,SHRINCS-L1 (draft),620.22,0.05
+register,79.0,3.0,SHRINCS-L1 (draft),620.32,0.05
+register,81.0,4.0,SHRINCS-L1 (draft),620.31,0.05
+register,82.0,6.0,SHRINCS-L1 (draft),620.22,0.05
+register,83.0,3.0,SHRINCS-L1 (draft),620.31,0.05
+register,84.0,6.0,SHRINCS-L1 (draft),620.22,0.05
+register,86.0,3.0,SHRINCS-L1 (draft),620.22,0.05
+register,87.0,4.0,SHRINCS-L1 (draft),620.31,0.05
+register,88.0,4.0,SHRINCS-L1 (draft),620.22,0.05
+register,89.0,4.0,SHRINCS-L1 (draft),620.3,0.05
+register,90.0,1.0,SHRINCS-L1 (draft),620.22,0.05
+register,91.0,5.0,SHRINCS-L1 (draft),620.3,0.05
+register,92.0,5.0,SHRINCS-L1 (draft),620.22,0.05
+register,93.0,4.0,SHRINCS-L1 (draft),620.3,0.05
+register,94.0,4.0,SHRINCS-L1 (draft),620.22,0.05
+register,95.0,4.0,SHRINCS-L1 (draft),620.3,0.05
+register,96.0,3.0,SHRINCS-L1 (draft),620.22,0.05
+register,97.0,2.0,SHRINCS-L1 (draft),620.29,0.05
+register,98.0,8.0,SHRINCS-L1 (draft),620.22,0.05
+register,99.0,3.0,SHRINCS-L1 (draft),620.29,0.05
+register,100.0,3.0,SHRINCS-L1 (draft),620.22,0.05
+register,101.0,2.0,SHRINCS-L1 (draft),620.29,0.05
+register,102.0,5.0,SHRINCS-L1 (draft),620.22,0.05
+register,103.0,5.0,SHRINCS-L1 (draft),620.29,0.05
+register,104.0,3.0,SHRINCS-L1 (draft),620.22,0.05
+register,105.0,6.0,SHRINCS-L1 (draft),620.29,0.05
+register,106.0,4.0,SHRINCS-L1 (draft),620.22,0.05
+register,107.0,9.0,SHRINCS-L1 (draft),620.29,0.05
+register,108.0,3.0,SHRINCS-L1 (draft),620.21,0.05
+register,109.0,1.0,SHRINCS-L1 (draft),620.28,0.05
+register,110.0,6.0,SHRINCS-L1 (draft),620.21,0.05
+register,111.0,1.0,SHRINCS-L1 (draft),620.28,0.05
+register,112.0,3.0,SHRINCS-L1 (draft),620.21,0.05
+register,113.0,2.0,SHRINCS-L1 (draft),620.28,0.05
+register,114.0,4.0,SHRINCS-L1 (draft),620.21,0.05
+register,115.0,2.0,SHRINCS-L1 (draft),620.28,0.05
+register,116.0,4.0,SHRINCS-L1 (draft),620.21,0.05
+register,117.0,3.0,SHRINCS-L1 (draft),620.28,0.05
+register,118.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,119.0,5.0,SHRINCS-L1 (draft),620.28,0.05
+register,120.0,3.0,SHRINCS-L1 (draft),620.21,0.05
+register,121.0,4.0,SHRINCS-L1 (draft),620.28,0.05
+register,122.0,3.0,SHRINCS-L1 (draft),620.21,0.05
+register,123.0,2.0,SHRINCS-L1 (draft),620.27,0.05
+register,124.0,3.0,SHRINCS-L1 (draft),620.21,0.05
+register,126.0,13.0,SHRINCS-L1 (draft),620.21,0.05
+register,127.0,6.0,SHRINCS-L1 (draft),620.27,0.05
+register,128.0,2.0,SHRINCS-L1 (draft),620.21,0.05
+register,129.0,2.0,SHRINCS-L1 (draft),620.27,0.05
+register,130.0,5.0,SHRINCS-L1 (draft),620.21,0.05
+register,131.0,6.0,SHRINCS-L1 (draft),620.27,0.05
+register,132.0,3.0,SHRINCS-L1 (draft),620.21,0.05
+register,133.0,3.0,SHRINCS-L1 (draft),620.27,0.05
+register,134.0,3.0,SHRINCS-L1 (draft),620.21,0.05
+register,135.0,1.0,SHRINCS-L1 (draft),620.27,0.05
+register,136.0,2.0,SHRINCS-L1 (draft),620.21,0.05
+register,138.0,2.0,SHRINCS-L1 (draft),620.21,0.05
+register,139.0,3.0,SHRINCS-L1 (draft),620.27,0.05
+register,140.0,4.0,SHRINCS-L1 (draft),620.21,0.05
+register,141.0,2.0,SHRINCS-L1 (draft),620.27,0.05
+register,142.0,4.0,SHRINCS-L1 (draft),620.21,0.05
+register,143.0,4.0,SHRINCS-L1 (draft),620.26,0.05
+register,144.0,7.0,SHRINCS-L1 (draft),620.21,0.05
+register,145.0,3.0,SHRINCS-L1 (draft),620.26,0.05
+register,146.0,2.0,SHRINCS-L1 (draft),620.21,0.05
+register,147.0,1.0,SHRINCS-L1 (draft),620.26,0.05
+register,148.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,149.0,4.0,SHRINCS-L1 (draft),620.26,0.05
+register,153.0,1.0,SHRINCS-L1 (draft),620.26,0.05
+register,156.0,2.0,SHRINCS-L1 (draft),620.21,0.05
+register,158.0,3.0,SHRINCS-L1 (draft),620.21,0.05
+register,159.0,2.0,SHRINCS-L1 (draft),620.26,0.05
+register,161.0,1.0,SHRINCS-L1 (draft),620.26,0.05
+register,162.0,5.0,SHRINCS-L1 (draft),620.21,0.05
+register,163.0,2.0,SHRINCS-L1 (draft),620.26,0.05
+register,164.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,166.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,167.0,3.0,SHRINCS-L1 (draft),620.26,0.05
+register,170.0,3.0,SHRINCS-L1 (draft),620.21,0.05
+register,171.0,2.0,SHRINCS-L1 (draft),620.25,0.05
+register,172.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,173.0,1.0,SHRINCS-L1 (draft),620.25,0.05
+register,175.0,3.0,SHRINCS-L1 (draft),620.25,0.05
+register,176.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,177.0,1.0,SHRINCS-L1 (draft),620.25,0.05
+register,178.0,3.0,SHRINCS-L1 (draft),620.21,0.05
+register,179.0,5.0,SHRINCS-L1 (draft),620.25,0.05
+register,180.0,2.0,SHRINCS-L1 (draft),620.21,0.05
+register,181.0,1.0,SHRINCS-L1 (draft),620.25,0.05
+register,183.0,3.0,SHRINCS-L1 (draft),620.25,0.05
+register,184.0,2.0,SHRINCS-L1 (draft),620.21,0.05
+register,185.0,1.0,SHRINCS-L1 (draft),620.25,0.05
+register,186.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,188.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,189.0,2.0,SHRINCS-L1 (draft),620.25,0.05
+register,192.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,193.0,1.0,SHRINCS-L1 (draft),620.25,0.05
+register,197.0,3.0,SHRINCS-L1 (draft),620.25,0.05
+register,198.0,2.0,SHRINCS-L1 (draft),620.21,0.05
+register,199.0,2.0,SHRINCS-L1 (draft),620.25,0.05
+register,200.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,202.0,2.0,SHRINCS-L1 (draft),620.21,0.05
+register,203.0,1.0,SHRINCS-L1 (draft),620.25,0.05
+register,205.0,2.0,SHRINCS-L1 (draft),620.24,0.05
+register,211.0,1.0,SHRINCS-L1 (draft),620.24,0.05
+register,213.0,1.0,SHRINCS-L1 (draft),620.24,0.05
+register,216.0,3.0,SHRINCS-L1 (draft),620.21,0.05
+register,217.0,4.0,SHRINCS-L1 (draft),620.24,0.05
+register,222.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,223.0,1.0,SHRINCS-L1 (draft),620.24,0.05
+register,224.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,225.0,1.0,SHRINCS-L1 (draft),620.24,0.05
+register,226.0,2.0,SHRINCS-L1 (draft),620.21,0.05
+register,228.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,231.0,1.0,SHRINCS-L1 (draft),620.24,0.05
+register,233.0,1.0,SHRINCS-L1 (draft),620.24,0.05
+register,234.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,238.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,239.0,1.0,SHRINCS-L1 (draft),620.24,0.05
+register,244.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,245.0,2.0,SHRINCS-L1 (draft),620.24,0.05
+register,252.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,254.0,2.0,SHRINCS-L1 (draft),620.21,0.05
+register,257.0,3.0,SHRINCS-L1 (draft),620.24,0.05
+register,262.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,269.0,1.0,SHRINCS-L1 (draft),620.23,0.05
+register,271.0,2.0,SHRINCS-L1 (draft),620.23,0.05
+register,274.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,275.0,1.0,SHRINCS-L1 (draft),620.23,0.05
+register,283.0,1.0,SHRINCS-L1 (draft),620.23,0.05
+register,284.0,2.0,SHRINCS-L1 (draft),620.21,0.05
+register,285.0,1.0,SHRINCS-L1 (draft),620.23,0.05
+register,299.0,1.0,SHRINCS-L1 (draft),620.23,0.05
+register,304.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,305.0,1.0,SHRINCS-L1 (draft),620.23,0.05
+register,306.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,307.0,1.0,SHRINCS-L1 (draft),620.23,0.05
+register,313.0,1.0,SHRINCS-L1 (draft),620.23,0.05
+register,314.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,315.0,1.0,SHRINCS-L1 (draft),620.23,0.05
+register,319.0,1.0,SHRINCS-L1 (draft),620.23,0.05
+register,320.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,327.0,2.0,SHRINCS-L1 (draft),620.23,0.05
+register,331.0,1.0,SHRINCS-L1 (draft),620.23,0.05
+register,334.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,335.0,1.0,SHRINCS-L1 (draft),620.23,0.05
+register,336.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,343.0,1.0,SHRINCS-L1 (draft),620.23,0.05
+register,345.0,2.0,SHRINCS-L1 (draft),620.23,0.05
+register,346.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,347.0,1.0,SHRINCS-L1 (draft),620.23,0.05
+register,349.0,1.0,SHRINCS-L1 (draft),620.23,0.05
+register,350.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,358.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,360.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,362.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,365.0,3.0,SHRINCS-L1 (draft),620.23,0.05
+register,366.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,367.0,1.0,SHRINCS-L1 (draft),620.23,0.05
+register,368.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,369.0,1.0,SHRINCS-L1 (draft),620.22,0.05
+register,374.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,377.0,1.0,SHRINCS-L1 (draft),620.22,0.05
+register,379.0,1.0,SHRINCS-L1 (draft),620.22,0.05
+register,380.0,2.0,SHRINCS-L1 (draft),620.2,0.05
+register,387.0,1.0,SHRINCS-L1 (draft),620.22,0.05
+register,394.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,395.0,1.0,SHRINCS-L1 (draft),620.22,0.05
+register,396.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,398.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,402.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,403.0,1.0,SHRINCS-L1 (draft),620.22,0.05
+register,409.0,1.0,SHRINCS-L1 (draft),620.22,0.05
+register,416.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,420.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,421.0,1.0,SHRINCS-L1 (draft),620.22,0.05
+register,425.0,1.0,SHRINCS-L1 (draft),620.22,0.05
+register,429.0,1.0,SHRINCS-L1 (draft),620.22,0.05
+register,432.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,443.0,1.0,SHRINCS-L1 (draft),620.22,0.05
+register,445.0,1.0,SHRINCS-L1 (draft),620.22,0.05
+register,446.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,451.0,3.0,SHRINCS-L1 (draft),620.22,0.05
+register,452.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,455.0,3.0,SHRINCS-L1 (draft),620.22,0.05
+register,465.0,2.0,SHRINCS-L1 (draft),620.22,0.05
+register,470.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,471.0,1.0,SHRINCS-L1 (draft),620.22,0.05
+register,476.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,477.0,1.0,SHRINCS-L1 (draft),620.22,0.05
+register,485.0,1.0,SHRINCS-L1 (draft),620.22,0.05
+register,486.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,490.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,491.0,2.0,SHRINCS-L1 (draft),620.22,0.05
+register,493.0,1.0,SHRINCS-L1 (draft),620.22,0.05
+register,509.0,1.0,SHRINCS-L1 (draft),620.22,0.05
+register,513.0,1.0,SHRINCS-L1 (draft),620.22,0.05
+register,531.0,1.0,SHRINCS-L1 (draft),620.22,0.05
+register,537.0,1.0,SHRINCS-L1 (draft),620.22,0.05
+register,544.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,565.0,1.0,SHRINCS-L1 (draft),620.22,0.05
+register,572.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,575.0,2.0,SHRINCS-L1 (draft),620.22,0.05
+register,594.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,598.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,606.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,607.0,1.0,SHRINCS-L1 (draft),620.22,0.05
+register,613.0,1.0,SHRINCS-L1 (draft),620.22,0.05
+register,614.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,615.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,623.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,628.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,632.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,654.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,706.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,712.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,717.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,719.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,724.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,752.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,773.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,809.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,816.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,842.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,917.0,2.0,SHRINCS-L1 (draft),620.21,0.05
+register,933.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,952.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,963.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,966.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,981.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,1007.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,1010.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,1022.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,1086.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,1087.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,1144.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,1171.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,1177.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,1213.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,1266.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,1342.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,1425.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,1484.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,1492.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,1500.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,1610.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,1649.0,1.0,SHRINCS-L1 (draft),620.21,0.05
+register,1722.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,1920.0,1.0,SHRINCS-L1 (draft),620.2,0.05
+register,7754.091,11.0,SHRINCS-L1 (draft),620.2,0.05

@@ -1,0 +1,7 @@
+model name	: AMD Ryzen 5 5625U with Radeon Graphics
+per_leaf_us,28.117
+keygen,log2_leaves=23,threads=12,seconds,35.981
+root_byte,219
+per_leaf_us,31.554
+keygen,log2_leaves=23,threads=1,seconds,240.357
+root_byte,219

@@ -1,0 +1,5 @@
+algorithm,signature_size,public_key_size,transaction_size,transactions_per_block,projected_tps,relative_tps,storage_per_100M_tx_gb
+ECDSA-P256,70.96,33,253.95999999999998,3937,393.7,1.0,25.4
+ML-DSA-44,2420.0,1312,3882.0,257,25.7,0.0653,388.2
+Falcon-512,654.93,897,1701.9299999999998,587,58.7,0.1491,170.19
+SPHINCS+-128f,17088.0,32,17270.0,57,5.7,0.0145,1727.0

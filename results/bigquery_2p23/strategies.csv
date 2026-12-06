@@ -1,0 +1,193 @@
+window,portfolio,p_loss,policy,strategy,schemes,bytes_per_signature,detail,rs_trained_on
+btc-1m,conservative,0.0,reveal,dual-leaf,SHRINCS-RS-2^23 [btc-1m] + ML-DSA-44,821.7,"stateful leaf for a key's first 8.38861e+06 uses, then stateless; no prediction needed",btc-1m
+btc-1m,conservative,0.0,reveal,single,SHRINCS-RS-2^23 [btc-1m],789.7,,btc-1m
+btc-1m,conservative,0.0,reveal,oracle,"SHRINCS-UXMSS, SHRINCS-RS-2^23 [btc-1m], SHRINCS-BXMSS-20",777.2,,btc-1m
+btc-1m,conservative,0.0,reveal,two-class,SHRINCS-UXMSS | SHRINCS-RS-2^23 [btc-1m],782.6,SHRINCS-UXMSS for keys used <= 12 times,btc-1m
+btc-1m,conservative,0.0,register,dual-leaf,SHRINCS-UXMSS + ML-DSA-44,583.7,stateful leaf rotated every 3 uses; stateless leaf only after state loss; no prediction needed,btc-1m
+btc-1m,conservative,0.0,register,single,SHRINCS-UXMSS,583.7,,btc-1m
+btc-1m,conservative,0.0,register,oracle,SHRINCS-UXMSS,583.7,,btc-1m
+btc-1m,conservative,0.0,register,two-class,SHRINCS-UXMSS,583.7,no split beats the best single scheme,btc-1m
+btc-1m,conservative,0.05,reveal,dual-leaf,SHRINCS-RS-2^23 [btc-1m] + Falcon-512,859.8,"stateful leaf for a key's first 8.38861e+06 uses, then stateless; no prediction needed",btc-1m
+btc-1m,conservative,0.05,reveal,single,SHRINCS-RS-2^23 [btc-1m],1041.4,,btc-1m
+btc-1m,conservative,0.05,reveal,oracle,"SHRINCS-UXMSS, SHRINCS-RS-2^23 [btc-1m], SHRINCS-BXMSS-20",1029.6,,btc-1m
+btc-1m,conservative,0.05,reveal,two-class,SHRINCS-UXMSS | SHRINCS-RS-2^23 [btc-1m],1034.7,SHRINCS-UXMSS for keys used <= 12 times,btc-1m
+btc-1m,conservative,0.05,register,dual-leaf,SHRINCS-UXMSS + Falcon-512,599.0,stateful leaf rotated every 3 uses; stateless leaf only after state loss; no prediction needed,btc-1m
+btc-1m,conservative,0.05,register,single,SHRINCS-UXMSS,844.0,,btc-1m
+btc-1m,conservative,0.05,register,oracle,"SHRINCS-UXMSS, Falcon-512",723.6,,btc-1m
+btc-1m,conservative,0.05,register,two-class,SHRINCS-UXMSS | Falcon-512,723.6,SHRINCS-UXMSS for keys used <= 4 times,btc-1m
+btc-3m,conservative,0.0,reveal,dual-leaf,SHRINCS-RS-2^23 [btc-1m] + ML-DSA-44,832.3,"stateful leaf for a key's first 8.38861e+06 uses, then stateless; no prediction needed",btc-1m
+btc-3m,conservative,0.0,reveal,single,SHRINCS-RS-2^23 [btc-1m],800.3,,btc-1m
+btc-3m,conservative,0.0,reveal,oracle,"SHRINCS-UXMSS, SHRINCS-RS-2^23 [btc-1m], SHRINCS-BXMSS-20",792.2,,btc-1m
+btc-3m,conservative,0.0,reveal,two-class,SHRINCS-UXMSS | SHRINCS-RS-2^23 [btc-1m],794.1,SHRINCS-UXMSS for keys used <= 12 times,btc-1m
+btc-3m,conservative,0.0,register,dual-leaf,SHRINCS-UXMSS + ML-DSA-44,583.7,stateful leaf rotated every 3 uses; stateless leaf only after state loss; no prediction needed,btc-1m
+btc-3m,conservative,0.0,register,single,SHRINCS-UXMSS,583.7,,btc-1m
+btc-3m,conservative,0.0,register,oracle,SHRINCS-UXMSS,583.7,,btc-1m
+btc-3m,conservative,0.0,register,two-class,SHRINCS-UXMSS,583.7,no split beats the best single scheme,btc-1m
+btc-3m,conservative,0.05,reveal,dual-leaf,SHRINCS-RS-2^23 [btc-1m] + Falcon-512,869.9,"stateful leaf for a key's first 8.38861e+06 uses, then stateless; no prediction needed",btc-1m
+btc-3m,conservative,0.05,reveal,single,SHRINCS-RS-2^23 [btc-1m],1051.5,,btc-1m
+btc-3m,conservative,0.05,reveal,oracle,"SHRINCS-UXMSS, SHRINCS-RS-2^23 [btc-1m], SHRINCS-BXMSS-20",1043.9,,btc-1m
+btc-3m,conservative,0.05,reveal,two-class,SHRINCS-UXMSS | SHRINCS-RS-2^23 [btc-1m],1045.6,SHRINCS-UXMSS for keys used <= 12 times,btc-1m
+btc-3m,conservative,0.05,register,dual-leaf,SHRINCS-UXMSS + Falcon-512,598.8,stateful leaf rotated every 3 uses; stateless leaf only after state loss; no prediction needed,btc-1m
+btc-3m,conservative,0.05,register,single,SHRINCS-UXMSS,844.0,,btc-1m
+btc-3m,conservative,0.05,register,oracle,"SHRINCS-UXMSS, Falcon-512",719.7,,btc-1m
+btc-3m,conservative,0.05,register,two-class,SHRINCS-UXMSS | Falcon-512,719.7,SHRINCS-UXMSS for keys used <= 4 times,btc-1m
+btc-12m,conservative,0.0,reveal,dual-leaf,SHRINCS-RS-2^23 [btc-1m] + ML-DSA-44,817.0,"stateful leaf for a key's first 8.38861e+06 uses, then stateless; no prediction needed",btc-1m
+btc-12m,conservative,0.0,reveal,single,SHRINCS-RS-2^23 [btc-1m],785.0,,btc-1m
+btc-12m,conservative,0.0,reveal,oracle,"SHRINCS-UXMSS, SHRINCS-RS-2^23 [btc-1m], SHRINCS-BXMSS-20",777.1,,btc-1m
+btc-12m,conservative,0.0,reveal,two-class,SHRINCS-UXMSS | SHRINCS-RS-2^23 [btc-1m],778.8,SHRINCS-UXMSS for keys used <= 12 times,btc-1m
+btc-12m,conservative,0.0,register,dual-leaf,SHRINCS-UXMSS + ML-DSA-44,584.1,stateful leaf rotated every 3 uses; stateless leaf only after state loss; no prediction needed,btc-1m
+btc-12m,conservative,0.0,register,single,SHRINCS-UXMSS,584.1,,btc-1m
+btc-12m,conservative,0.0,register,oracle,SHRINCS-UXMSS,584.1,,btc-1m
+btc-12m,conservative,0.0,register,two-class,SHRINCS-UXMSS,584.1,no split beats the best single scheme,btc-1m
+btc-12m,conservative,0.05,reveal,dual-leaf,SHRINCS-RS-2^23 [btc-1m] + Falcon-512,855.4,"stateful leaf for a key's first 8.38861e+06 uses, then stateless; no prediction needed",btc-1m
+btc-12m,conservative,0.05,reveal,single,SHRINCS-RS-2^23 [btc-1m],1037.0,,btc-1m
+btc-12m,conservative,0.05,reveal,oracle,"SHRINCS-UXMSS, SHRINCS-RS-2^23 [btc-1m], SHRINCS-BXMSS-20",1029.5,,btc-1m
+btc-12m,conservative,0.05,reveal,two-class,SHRINCS-UXMSS | SHRINCS-RS-2^23 [btc-1m],1031.1,SHRINCS-UXMSS for keys used <= 12 times,btc-1m
+btc-12m,conservative,0.05,register,dual-leaf,SHRINCS-UXMSS + Falcon-512,600.1,stateful leaf rotated every 3 uses; stateless leaf only after state loss; no prediction needed,btc-1m
+btc-12m,conservative,0.05,register,single,SHRINCS-UXMSS,844.4,,btc-1m
+btc-12m,conservative,0.05,register,oracle,"SHRINCS-UXMSS, Falcon-512",722.2,,btc-1m
+btc-12m,conservative,0.05,register,two-class,SHRINCS-UXMSS | Falcon-512,722.2,SHRINCS-UXMSS for keys used <= 4 times,btc-1m
+btc-1m,all,0.0,reveal,dual-leaf,SHRINCS-RS-2^23 [btc-1m] + ML-DSA-44,821.7,"stateful leaf for a key's first 8.38861e+06 uses, then stateless; no prediction needed",btc-1m
+btc-1m,all,0.0,reveal,single,SHRINCS-RS-2^23 [btc-1m],789.7,,btc-1m
+btc-1m,all,0.0,reveal,oracle,"SHRINCS-UXMSS, SHRINCS-RS-2^23 [btc-1m], SHRINCS-BXMSS-20",777.2,,btc-1m
+btc-1m,all,0.0,reveal,two-class,SHRINCS-UXMSS | SHRINCS-RS-2^23 [btc-1m],782.6,SHRINCS-UXMSS for keys used <= 12 times,btc-1m
+btc-1m,all,0.0,register,dual-leaf,SHRINCS-UXMSS + ML-DSA-44,583.7,stateful leaf rotated every 3 uses; stateless leaf only after state loss; no prediction needed,btc-1m
+btc-1m,all,0.0,register,single,SNOVA-24-5-4,513.0,,btc-1m
+btc-1m,all,0.0,register,oracle,"SHRINCS-UXMSS, SNOVA-24-5-4, MAYO-2, UOV-Ip-pkc",295.6,,btc-1m
+btc-1m,all,0.0,register,two-class,SHRINCS-UXMSS | UOV-Ip-pkc,342.9,SHRINCS-UXMSS for keys used <= 96 times,btc-1m
+btc-1m,all,0.05,reveal,dual-leaf,SHRINCS-RS-2^23 [btc-1m] + SNOVA-24-5-4,845.4,"stateful leaf for a key's first 8.38861e+06 uses, then stateless; no prediction needed",btc-1m
+btc-1m,all,0.05,reveal,single,SHRINCS-RS-2^23 [btc-1m],1041.4,,btc-1m
+btc-1m,all,0.05,reveal,oracle,"SHRINCS-UXMSS, SHRINCS-RS-2^23 [btc-1m], SHRINCS-BXMSS-20",1029.6,,btc-1m
+btc-1m,all,0.05,reveal,two-class,SHRINCS-UXMSS | SHRINCS-RS-2^23 [btc-1m],1034.7,SHRINCS-UXMSS for keys used <= 12 times,btc-1m
+btc-1m,all,0.05,register,dual-leaf,SHRINCS-UXMSS + Falcon-512,599.0,stateful leaf rotated every 3 uses; stateless leaf only after state loss; no prediction needed,btc-1m
+btc-1m,all,0.05,register,single,SNOVA-24-5-4,513.0,,btc-1m
+btc-1m,all,0.05,register,oracle,"SHRINCS-UXMSS, SNOVA-24-5-4, MAYO-2, UOV-Ip-pkc",359.1,,btc-1m
+btc-1m,all,0.05,register,two-class,SHRINCS-UXMSS | SNOVA-24-5-4,421.7,SHRINCS-UXMSS for keys used <= 1 times,btc-1m
+btc-3m,all,0.0,reveal,dual-leaf,SHRINCS-RS-2^23 [btc-1m] + ML-DSA-44,832.3,"stateful leaf for a key's first 8.38861e+06 uses, then stateless; no prediction needed",btc-1m
+btc-3m,all,0.0,reveal,single,SHRINCS-RS-2^23 [btc-1m],800.3,,btc-1m
+btc-3m,all,0.0,reveal,oracle,"SHRINCS-UXMSS, SHRINCS-RS-2^23 [btc-1m], SHRINCS-BXMSS-20",792.2,,btc-1m
+btc-3m,all,0.0,reveal,two-class,SHRINCS-UXMSS | SHRINCS-RS-2^23 [btc-1m],794.1,SHRINCS-UXMSS for keys used <= 12 times,btc-1m
+btc-3m,all,0.0,register,dual-leaf,SHRINCS-UXMSS + ML-DSA-44,583.7,stateful leaf rotated every 3 uses; stateless leaf only after state loss; no prediction needed,btc-1m
+btc-3m,all,0.0,register,single,SNOVA-24-5-4,508.4,,btc-1m
+btc-3m,all,0.0,register,oracle,"SHRINCS-UXMSS, SNOVA-24-5-4, MAYO-2, UOV-Ip-pkc",290.3,,btc-1m
+btc-3m,all,0.0,register,two-class,SHRINCS-UXMSS | MAYO-2,339.3,SHRINCS-UXMSS for keys used <= 12 times,btc-1m
+btc-3m,all,0.05,reveal,dual-leaf,SHRINCS-RS-2^23 [btc-1m] + SNOVA-24-5-4,855.5,"stateful leaf for a key's first 8.38861e+06 uses, then stateless; no prediction needed",btc-1m
+btc-3m,all,0.05,reveal,single,SHRINCS-RS-2^23 [btc-1m],1051.5,,btc-1m
+btc-3m,all,0.05,reveal,oracle,"SHRINCS-UXMSS, SHRINCS-RS-2^23 [btc-1m], SHRINCS-BXMSS-20",1043.9,,btc-1m
+btc-3m,all,0.05,reveal,two-class,SHRINCS-UXMSS | SHRINCS-RS-2^23 [btc-1m],1045.6,SHRINCS-UXMSS for keys used <= 12 times,btc-1m
+btc-3m,all,0.05,register,dual-leaf,SHRINCS-UXMSS + Falcon-512,598.8,stateful leaf rotated every 3 uses; stateless leaf only after state loss; no prediction needed,btc-1m
+btc-3m,all,0.05,register,single,SNOVA-24-5-4,508.4,,btc-1m
+btc-3m,all,0.05,register,oracle,"SHRINCS-UXMSS, SNOVA-24-5-4, MAYO-2, UOV-Ip-pkc",353.5,,btc-1m
+btc-3m,all,0.05,register,two-class,SHRINCS-UXMSS | SNOVA-24-5-4,415.9,SHRINCS-UXMSS for keys used <= 1 times,btc-1m
+btc-12m,all,0.0,reveal,dual-leaf,SHRINCS-RS-2^23 [btc-1m] + ML-DSA-44,817.0,"stateful leaf for a key's first 8.38861e+06 uses, then stateless; no prediction needed",btc-1m
+btc-12m,all,0.0,reveal,single,SHRINCS-RS-2^23 [btc-1m],785.0,,btc-1m
+btc-12m,all,0.0,reveal,oracle,"SHRINCS-UXMSS, SHRINCS-RS-2^23 [btc-1m], SHRINCS-BXMSS-20",777.1,,btc-1m
+btc-12m,all,0.0,reveal,two-class,SHRINCS-UXMSS | SHRINCS-RS-2^23 [btc-1m],778.8,SHRINCS-UXMSS for keys used <= 12 times,btc-1m
+btc-12m,all,0.0,register,dual-leaf,SHRINCS-UXMSS + ML-DSA-44,584.1,stateful leaf rotated every 3 uses; stateless leaf only after state loss; no prediction needed,btc-1m
+btc-12m,all,0.0,register,single,SNOVA-24-5-4,529.6,,btc-1m
+btc-12m,all,0.0,register,oracle,"SHRINCS-UXMSS, SNOVA-24-5-4, MAYO-2, UOV-Ip-pkc",300.7,,btc-1m
+btc-12m,all,0.0,register,two-class,SHRINCS-UXMSS | MAYO-2,342.2,SHRINCS-UXMSS for keys used <= 12 times,btc-1m
+btc-12m,all,0.05,reveal,dual-leaf,SHRINCS-RS-2^23 [btc-1m] + SNOVA-24-5-4,841.0,"stateful leaf for a key's first 8.38861e+06 uses, then stateless; no prediction needed",btc-1m
+btc-12m,all,0.05,reveal,single,SHRINCS-RS-2^23 [btc-1m],1037.0,,btc-1m
+btc-12m,all,0.05,reveal,oracle,"SHRINCS-UXMSS, SHRINCS-RS-2^23 [btc-1m], SHRINCS-BXMSS-20",1029.5,,btc-1m
+btc-12m,all,0.05,reveal,two-class,SHRINCS-UXMSS | SHRINCS-RS-2^23 [btc-1m],1031.1,SHRINCS-UXMSS for keys used <= 12 times,btc-1m
+btc-12m,all,0.05,register,dual-leaf,SHRINCS-UXMSS + Falcon-512,600.1,stateful leaf rotated every 3 uses; stateless leaf only after state loss; no prediction needed,btc-1m
+btc-12m,all,0.05,register,single,SNOVA-24-5-4,529.6,,btc-1m
+btc-12m,all,0.05,register,oracle,"SHRINCS-UXMSS, SNOVA-24-5-4, MAYO-2, UOV-Ip-pkc",370.0,,btc-1m
+btc-12m,all,0.05,register,two-class,SHRINCS-UXMSS | MAYO-2,425.5,SHRINCS-UXMSS for keys used <= 7 times,btc-1m
+eth-1m,conservative,0.0,reveal,dual-leaf,SHRINCS-RS-2^23 [eth-1m] + ML-DSA-44,790.9,"stateful leaf for a key's first 8.38861e+06 uses, then stateless; no prediction needed",eth-1m
+eth-1m,conservative,0.0,reveal,single,SHRINCS-RS-2^23 [eth-1m],758.9,,eth-1m
+eth-1m,conservative,0.0,reveal,oracle,"SHRINCS-UXMSS, SHRINCS-RS-2^23 [eth-1m], SHRINCS-BXMSS-20",749.5,,eth-1m
+eth-1m,conservative,0.0,reveal,two-class,SHRINCS-UXMSS | SHRINCS-RS-2^23 [eth-1m],751.2,SHRINCS-UXMSS for keys used <= 10 times,eth-1m
+eth-1m,conservative,0.0,register,dual-leaf,SHRINCS-UXMSS + ML-DSA-44,581.8,stateful leaf rotated every 3 uses; stateless leaf only after state loss; no prediction needed,eth-1m
+eth-1m,conservative,0.0,register,single,SHRINCS-UXMSS,581.8,,eth-1m
+eth-1m,conservative,0.0,register,oracle,SHRINCS-UXMSS,581.8,,eth-1m
+eth-1m,conservative,0.0,register,two-class,SHRINCS-UXMSS,581.8,no split beats the best single scheme,eth-1m
+eth-1m,conservative,0.05,reveal,dual-leaf,SHRINCS-RS-2^23 [eth-1m] + Falcon-512,830.6,"stateful leaf for a key's first 8.38861e+06 uses, then stateless; no prediction needed",eth-1m
+eth-1m,conservative,0.05,reveal,single,SHRINCS-RS-2^23 [eth-1m],1012.2,,eth-1m
+eth-1m,conservative,0.05,reveal,oracle,"SHRINCS-UXMSS, SHRINCS-RS-2^23 [eth-1m], SHRINCS-BXMSS-20",1003.3,,eth-1m
+eth-1m,conservative,0.05,reveal,two-class,SHRINCS-UXMSS | SHRINCS-RS-2^23 [eth-1m],1004.9,SHRINCS-UXMSS for keys used <= 10 times,eth-1m
+eth-1m,conservative,0.05,register,dual-leaf,SHRINCS-UXMSS + Falcon-512,592.6,stateful leaf rotated every 3 uses; stateless leaf only after state loss; no prediction needed,eth-1m
+eth-1m,conservative,0.05,register,single,Falcon-512,797.2,,eth-1m
+eth-1m,conservative,0.05,register,oracle,"SHRINCS-UXMSS, Falcon-512",710.7,,eth-1m
+eth-1m,conservative,0.05,register,two-class,SHRINCS-UXMSS | Falcon-512,710.7,SHRINCS-UXMSS for keys used <= 4 times,eth-1m
+eth-3m,conservative,0.0,reveal,dual-leaf,SHRINCS-RS-2^23 [eth-1m] + ML-DSA-44,804.0,"stateful leaf for a key's first 8.38861e+06 uses, then stateless; no prediction needed",eth-1m
+eth-3m,conservative,0.0,reveal,single,SHRINCS-RS-2^23 [eth-1m],772.0,,eth-1m
+eth-3m,conservative,0.0,reveal,oracle,"SHRINCS-UXMSS, SHRINCS-RS-2^23 [eth-1m], SHRINCS-BXMSS-20",761.1,,eth-1m
+eth-3m,conservative,0.0,reveal,two-class,SHRINCS-UXMSS | SHRINCS-RS-2^23 [eth-1m],765.6,SHRINCS-UXMSS for keys used <= 10 times,eth-1m
+eth-3m,conservative,0.0,register,dual-leaf,SHRINCS-UXMSS + ML-DSA-44,581.6,stateful leaf rotated every 3 uses; stateless leaf only after state loss; no prediction needed,eth-1m
+eth-3m,conservative,0.0,register,single,SHRINCS-UXMSS,581.6,,eth-1m
+eth-3m,conservative,0.0,register,oracle,SHRINCS-UXMSS,581.6,,eth-1m
+eth-3m,conservative,0.0,register,two-class,SHRINCS-UXMSS,581.6,no split beats the best single scheme,eth-1m
+eth-3m,conservative,0.05,reveal,dual-leaf,SHRINCS-RS-2^23 [eth-1m] + Falcon-512,843.0,"stateful leaf for a key's first 8.38861e+06 uses, then stateless; no prediction needed",eth-1m
+eth-3m,conservative,0.05,reveal,single,SHRINCS-RS-2^23 [eth-1m],1024.6,,eth-1m
+eth-3m,conservative,0.05,reveal,oracle,"SHRINCS-UXMSS, SHRINCS-RS-2^23 [eth-1m], SHRINCS-BXMSS-20",1014.3,,eth-1m
+eth-3m,conservative,0.05,reveal,two-class,SHRINCS-UXMSS | SHRINCS-RS-2^23 [eth-1m],1018.5,SHRINCS-UXMSS for keys used <= 10 times,eth-1m
+eth-3m,conservative,0.05,register,dual-leaf,SHRINCS-UXMSS + Falcon-512,591.5,stateful leaf rotated every 3 uses; stateless leaf only after state loss; no prediction needed,eth-1m
+eth-3m,conservative,0.05,register,single,Falcon-512,779.6,,eth-1m
+eth-3m,conservative,0.05,register,oracle,"SHRINCS-UXMSS, Falcon-512",702.5,,eth-1m
+eth-3m,conservative,0.05,register,two-class,SHRINCS-UXMSS | Falcon-512,702.5,SHRINCS-UXMSS for keys used <= 4 times,eth-1m
+eth-12m,conservative,0.0,reveal,dual-leaf,SHRINCS-RS-2^23 [eth-1m] + ML-DSA-44,809.2,"stateful leaf for a key's first 8.38861e+06 uses, then stateless; no prediction needed",eth-1m
+eth-12m,conservative,0.0,reveal,single,SHRINCS-RS-2^23 [eth-1m],777.2,,eth-1m
+eth-12m,conservative,0.0,reveal,oracle,"SHRINCS-UXMSS, SHRINCS-RS-2^23 [eth-1m], SHRINCS-BXMSS-20",766.6,,eth-1m
+eth-12m,conservative,0.0,reveal,two-class,SHRINCS-UXMSS | SHRINCS-RS-2^23 [eth-1m],771.1,SHRINCS-UXMSS for keys used <= 10 times,eth-1m
+eth-12m,conservative,0.0,register,dual-leaf,SHRINCS-UXMSS + ML-DSA-44,581.2,stateful leaf rotated every 3 uses; stateless leaf only after state loss; no prediction needed,eth-1m
+eth-12m,conservative,0.0,register,single,SHRINCS-UXMSS,581.2,,eth-1m
+eth-12m,conservative,0.0,register,oracle,SHRINCS-UXMSS,581.2,,eth-1m
+eth-12m,conservative,0.0,register,two-class,SHRINCS-UXMSS,581.2,no split beats the best single scheme,eth-1m
+eth-12m,conservative,0.05,reveal,dual-leaf,SHRINCS-RS-2^23 [eth-1m] + Falcon-512,848.0,"stateful leaf for a key's first 8.38861e+06 uses, then stateless; no prediction needed",eth-1m
+eth-12m,conservative,0.05,reveal,single,SHRINCS-RS-2^23 [eth-1m],1029.6,,eth-1m
+eth-12m,conservative,0.05,reveal,oracle,"SHRINCS-UXMSS, SHRINCS-RS-2^23 [eth-1m], SHRINCS-BXMSS-20",1019.6,,eth-1m
+eth-12m,conservative,0.05,reveal,two-class,SHRINCS-UXMSS | SHRINCS-RS-2^23 [eth-1m],1023.8,SHRINCS-UXMSS for keys used <= 10 times,eth-1m
+eth-12m,conservative,0.05,register,dual-leaf,SHRINCS-UXMSS + Falcon-512,590.3,stateful leaf rotated every 3 uses; stateless leaf only after state loss; no prediction needed,eth-1m
+eth-12m,conservative,0.05,register,single,Falcon-512,762.2,,eth-1m
+eth-12m,conservative,0.05,register,oracle,"SHRINCS-UXMSS, Falcon-512",700.6,,eth-1m
+eth-12m,conservative,0.05,register,two-class,SHRINCS-UXMSS | Falcon-512,700.6,SHRINCS-UXMSS for keys used <= 4 times,eth-1m
+eth-1m,all,0.0,reveal,dual-leaf,SHRINCS-RS-2^23 [eth-1m] + ML-DSA-44,790.9,"stateful leaf for a key's first 8.38861e+06 uses, then stateless; no prediction needed",eth-1m
+eth-1m,all,0.0,reveal,single,SHRINCS-RS-2^23 [eth-1m],758.9,,eth-1m
+eth-1m,all,0.0,reveal,oracle,"SHRINCS-UXMSS, SHRINCS-RS-2^23 [eth-1m], SHRINCS-BXMSS-20",749.5,,eth-1m
+eth-1m,all,0.0,reveal,two-class,SHRINCS-UXMSS | SHRINCS-RS-2^23 [eth-1m],751.2,SHRINCS-UXMSS for keys used <= 10 times,eth-1m
+eth-1m,all,0.0,register,dual-leaf,SHRINCS-UXMSS + ML-DSA-44,581.8,stateful leaf rotated every 3 uses; stateless leaf only after state loss; no prediction needed,eth-1m
+eth-1m,all,0.0,register,single,SNOVA-24-5-4,408.9,,eth-1m
+eth-1m,all,0.0,register,oracle,"SHRINCS-UXMSS, SNOVA-24-5-4, MAYO-2, UOV-Ip-pkc",277.5,,eth-1m
+eth-1m,all,0.0,register,two-class,SHRINCS-UXMSS | MAYO-2,332.0,SHRINCS-UXMSS for keys used <= 12 times,eth-1m
+eth-1m,all,0.05,reveal,dual-leaf,SHRINCS-RS-2^23 [eth-1m] + SNOVA-24-5-4,816.2,"stateful leaf for a key's first 8.38861e+06 uses, then stateless; no prediction needed",eth-1m
+eth-1m,all,0.05,reveal,single,SHRINCS-RS-2^23 [eth-1m],1012.2,,eth-1m
+eth-1m,all,0.05,reveal,oracle,"SHRINCS-UXMSS, SHRINCS-RS-2^23 [eth-1m], SHRINCS-BXMSS-20",1003.3,,eth-1m
+eth-1m,all,0.05,reveal,two-class,SHRINCS-UXMSS | SHRINCS-RS-2^23 [eth-1m],1004.9,SHRINCS-UXMSS for keys used <= 10 times,eth-1m
+eth-1m,all,0.05,register,dual-leaf,SHRINCS-UXMSS + Falcon-512,592.6,stateful leaf rotated every 3 uses; stateless leaf only after state loss; no prediction needed,eth-1m
+eth-1m,all,0.05,register,single,SNOVA-24-5-4,408.9,,eth-1m
+eth-1m,all,0.05,register,oracle,"SHRINCS-UXMSS, SNOVA-24-5-4, MAYO-2, UOV-Ip-pkc",312.5,,eth-1m
+eth-1m,all,0.05,register,two-class,SNOVA-24-5-4 | UOV-Ip-pkc,356.9,SNOVA-24-5-4 for keys used <= 354 times,eth-1m
+eth-3m,all,0.0,reveal,dual-leaf,SHRINCS-RS-2^23 [eth-1m] + ML-DSA-44,804.0,"stateful leaf for a key's first 8.38861e+06 uses, then stateless; no prediction needed",eth-1m
+eth-3m,all,0.0,reveal,single,SHRINCS-RS-2^23 [eth-1m],772.0,,eth-1m
+eth-3m,all,0.0,reveal,oracle,"SHRINCS-UXMSS, SHRINCS-RS-2^23 [eth-1m], SHRINCS-BXMSS-20",761.1,,eth-1m
+eth-3m,all,0.0,reveal,two-class,SHRINCS-UXMSS | SHRINCS-RS-2^23 [eth-1m],765.6,SHRINCS-UXMSS for keys used <= 10 times,eth-1m
+eth-3m,all,0.0,register,dual-leaf,SHRINCS-UXMSS + ML-DSA-44,581.6,stateful leaf rotated every 3 uses; stateless leaf only after state loss; no prediction needed,eth-1m
+eth-3m,all,0.0,register,single,SNOVA-24-5-4,388.9,,eth-1m
+eth-3m,all,0.0,register,oracle,"SHRINCS-UXMSS, SNOVA-24-5-4, MAYO-2, UOV-Ip-pkc",263.7,,eth-1m
+eth-3m,all,0.0,register,two-class,SHRINCS-UXMSS | MAYO-2,312.8,SHRINCS-UXMSS for keys used <= 12 times,eth-1m
+eth-3m,all,0.05,reveal,dual-leaf,SHRINCS-RS-2^23 [eth-1m] + SNOVA-24-5-4,828.6,"stateful leaf for a key's first 8.38861e+06 uses, then stateless; no prediction needed",eth-1m
+eth-3m,all,0.05,reveal,single,SHRINCS-RS-2^23 [eth-1m],1024.6,,eth-1m
+eth-3m,all,0.05,reveal,oracle,"SHRINCS-UXMSS, SHRINCS-RS-2^23 [eth-1m], SHRINCS-BXMSS-20",1014.3,,eth-1m
+eth-3m,all,0.05,reveal,two-class,SHRINCS-UXMSS | SHRINCS-RS-2^23 [eth-1m],1018.5,SHRINCS-UXMSS for keys used <= 10 times,eth-1m
+eth-3m,all,0.05,register,dual-leaf,SHRINCS-UXMSS + Falcon-512,591.5,stateful leaf rotated every 3 uses; stateless leaf only after state loss; no prediction needed,eth-1m
+eth-3m,all,0.05,register,single,SNOVA-24-5-4,388.9,,eth-1m
+eth-3m,all,0.05,register,oracle,"SHRINCS-UXMSS, SNOVA-24-5-4, MAYO-2, UOV-Ip-pkc",294.6,,eth-1m
+eth-3m,all,0.05,register,two-class,SNOVA-24-5-4 | UOV-Ip-pkc,337.4,SNOVA-24-5-4 for keys used <= 354 times,eth-1m
+eth-12m,all,0.0,reveal,dual-leaf,SHRINCS-RS-2^23 [eth-1m] + ML-DSA-44,809.2,"stateful leaf for a key's first 8.38861e+06 uses, then stateless; no prediction needed",eth-1m
+eth-12m,all,0.0,reveal,single,SHRINCS-RS-2^23 [eth-1m],777.2,,eth-1m
+eth-12m,all,0.0,reveal,oracle,"SHRINCS-UXMSS, SHRINCS-RS-2^23 [eth-1m], SHRINCS-BXMSS-20",766.6,,eth-1m
+eth-12m,all,0.0,reveal,two-class,SHRINCS-UXMSS | SHRINCS-RS-2^23 [eth-1m],771.1,SHRINCS-UXMSS for keys used <= 10 times,eth-1m
+eth-12m,all,0.0,register,dual-leaf,SHRINCS-UXMSS + ML-DSA-44,581.2,stateful leaf rotated every 3 uses; stateless leaf only after state loss; no prediction needed,eth-1m
+eth-12m,all,0.0,register,single,SNOVA-24-5-4,369.2,,eth-1m
+eth-12m,all,0.0,register,oracle,"SHRINCS-UXMSS, SNOVA-24-5-4, MAYO-2, UOV-Ip-pkc",261.5,,eth-1m
+eth-12m,all,0.0,register,two-class,SHRINCS-UXMSS | MAYO-2,311.0,SHRINCS-UXMSS for keys used <= 12 times,eth-1m
+eth-12m,all,0.05,reveal,dual-leaf,SHRINCS-RS-2^23 [eth-1m] + SNOVA-24-5-4,833.6,"stateful leaf for a key's first 8.38861e+06 uses, then stateless; no prediction needed",eth-1m
+eth-12m,all,0.05,reveal,single,SHRINCS-RS-2^23 [eth-1m],1029.6,,eth-1m
+eth-12m,all,0.05,reveal,oracle,"SHRINCS-UXMSS, SHRINCS-RS-2^23 [eth-1m], SHRINCS-BXMSS-20",1019.6,,eth-1m
+eth-12m,all,0.05,reveal,two-class,SHRINCS-UXMSS | SHRINCS-RS-2^23 [eth-1m],1023.8,SHRINCS-UXMSS for keys used <= 10 times,eth-1m
+eth-12m,all,0.05,register,dual-leaf,SHRINCS-UXMSS + Falcon-512,590.3,stateful leaf rotated every 3 uses; stateless leaf only after state loss; no prediction needed,eth-1m
+eth-12m,all,0.05,register,single,SNOVA-24-5-4,369.2,,eth-1m
+eth-12m,all,0.05,register,oracle,"SHRINCS-UXMSS, SNOVA-24-5-4, MAYO-2, UOV-Ip-pkc",287.2,,eth-1m
+eth-12m,all,0.05,register,two-class,SNOVA-24-5-4 | UOV-Ip-pkc,319.8,SNOVA-24-5-4 for keys used <= 354 times,eth-1m

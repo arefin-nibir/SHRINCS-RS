@@ -1,0 +1,17 @@
+histogram,histogram_source,p_loss,policy,strategy,schemes,bytes_per_signature,detail
+btc_reuse,trace:btc_reuse.csv,0.0,reveal,dual-leaf,SHRINCS-L1 (draft) + Falcon-512,804.74,"stateful leaf for a key's first 75 uses, then stateless; no prediction needed"
+btc_reuse,trace:btc_reuse.csv,0.0,reveal,single,Falcon-512,1552.21,
+btc_reuse,trace:btc_reuse.csv,0.0,reveal,oracle,"SHRINCS-L1 (draft), XMSS-SHA2_10_192, Falcon-512",780.29,
+btc_reuse,trace:btc_reuse.csv,0.0,reveal,two-class,SHRINCS-L1 (draft) | Falcon-512,780.61,SHRINCS-L1 (draft) for keys used <= 149 times
+btc_reuse,trace:btc_reuse.csv,0.0,register,dual-leaf,SHRINCS-L1 (draft) + Falcon-512,466.08,"stateful leaf for a key's first 21 uses, then stateless; no prediction needed"
+btc_reuse,trace:btc_reuse.csv,0.0,register,single,SHRINCS-L1 (draft),351.48,
+btc_reuse,trace:btc_reuse.csv,0.0,register,oracle,SHRINCS-L1 (draft),351.48,
+btc_reuse,trace:btc_reuse.csv,0.0,register,two-class,SHRINCS-L1 (draft),351.48,no split beats the best single scheme
+btc_reuse,trace:btc_reuse.csv,0.05,reveal,dual-leaf,SHRINCS-L1 (draft) + Falcon-512,843.71,"stateful leaf for a key's first 75 uses, then stateless; no prediction needed"
+btc_reuse,trace:btc_reuse.csv,0.05,reveal,single,Falcon-512,1552.21,
+btc_reuse,trace:btc_reuse.csv,0.05,reveal,oracle,"SHRINCS-L1 (draft), Falcon-512",961.14,
+btc_reuse,trace:btc_reuse.csv,0.05,reveal,two-class,SHRINCS-L1 (draft) | Falcon-512,961.14,SHRINCS-L1 (draft) for keys used <= 122 times
+btc_reuse,trace:btc_reuse.csv,0.05,register,dual-leaf,SHRINCS-L1 (draft) + Falcon-512,497.35,"stateful leaf for a key's first 21 uses, then stateless; no prediction needed"
+btc_reuse,trace:btc_reuse.csv,0.05,register,single,SHRINCS-L1 (draft),624.28,
+btc_reuse,trace:btc_reuse.csv,0.05,register,oracle,SHRINCS-L1 (draft),624.28,
+btc_reuse,trace:btc_reuse.csv,0.05,register,two-class,SHRINCS-L1 (draft),624.28,no split beats the best single scheme

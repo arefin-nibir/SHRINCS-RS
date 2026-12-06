@@ -1,0 +1,19 @@
+model name	: AMD Ryzen 5 5625U with Radeon Graphics
+mode,sha
+K,23
+kraft,0.955078
+keygen_s,35.688
+static_state_nodes,693
+static_state_bytes,11088
+signatures,20000
+auth_path_failures,0
+max_block_height,22
+budget_per_sig_leaves,h+-1
+max_leaf_computations_per_sig,21
+peak_dynamic_state_nodes,55
+peak_dynamic_state_bytes,880
+total_state_bytes,11968
+max_update_ms,4.9150
+mean_update_ms,0.4267
+p99_update_ms,0.7435
+p999_update_ms,0.8956

@@ -1,0 +1,14 @@
+{
+  "collected_utc": "2026-11-28T04:13:46+00:00",
+  "distinct_keys": 659540,
+  "chain": "ethereum",
+  "rpc": "https://ethereum-rpc.publicnode.com",
+  "blocks": [
+    26503620,
+    26510819
+  ],
+  "block_count": 7200,
+  "transactions": 2074788,
+  "nonce_zero_transactions": 234046,
+  "notes": "non-auth bytes = calldata + 45 B assumed envelope; reuse truncated to window"
+}

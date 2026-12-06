@@ -1,0 +1,17 @@
+histogram,histogram_source,p_loss,policy,strategy,schemes,bytes_per_signature,detail
+btc_reuse,trace:btc_reuse.csv,0.0,reveal,dual-leaf,SHRINCS-L1 (draft) + SNOVA-24-5-4,709.88,"stateful leaf for a key's first 57 uses, then stateless; no prediction needed"
+btc_reuse,trace:btc_reuse.csv,0.0,reveal,single,SNOVA-24-5-4,1264.0,
+btc_reuse,trace:btc_reuse.csv,0.0,reveal,oracle,"SHRINCS-L1 (draft), SNOVA-24-5-4",683.76,
+btc_reuse,trace:btc_reuse.csv,0.0,reveal,two-class,SHRINCS-L1 (draft) | SNOVA-24-5-4,683.76,SHRINCS-L1 (draft) for keys used <= 114 times
+btc_reuse,trace:btc_reuse.csv,0.0,register,dual-leaf,SHRINCS-L1 (draft) + MAYO-1,396.77,"stateful leaf for a key's first 9 uses, then stateless; no prediction needed"
+btc_reuse,trace:btc_reuse.csv,0.0,register,single,SHRINCS-L1 (draft),351.48,
+btc_reuse,trace:btc_reuse.csv,0.0,register,oracle,"SHRINCS-L1 (draft), SNOVA-24-5-4, MAYO-2, UOV-Ip-pkc",278.43,
+btc_reuse,trace:btc_reuse.csv,0.0,register,two-class,SHRINCS-L1 (draft) | UOV-Ip-pkc,284.21,SHRINCS-L1 (draft) for keys used <= 195 times
+btc_reuse,trace:btc_reuse.csv,0.05,reveal,dual-leaf,SHRINCS-L1 (draft) + SNOVA-24-5-4,739.19,"stateful leaf for a key's first 57 uses, then stateless; no prediction needed"
+btc_reuse,trace:btc_reuse.csv,0.05,reveal,single,SNOVA-24-5-4,1264.0,
+btc_reuse,trace:btc_reuse.csv,0.05,reveal,oracle,"SHRINCS-L1 (draft), SNOVA-24-5-4",862.9,
+btc_reuse,trace:btc_reuse.csv,0.05,reveal,two-class,SHRINCS-L1 (draft) | SNOVA-24-5-4,862.9,SHRINCS-L1 (draft) for keys used <= 82 times
+btc_reuse,trace:btc_reuse.csv,0.05,register,dual-leaf,SHRINCS-L1 (draft) + MAYO-1,434.17,"stateful leaf for a key's first 9 uses, then stateless; no prediction needed"
+btc_reuse,trace:btc_reuse.csv,0.05,register,single,SHRINCS-L1 (draft),624.28,
+btc_reuse,trace:btc_reuse.csv,0.05,register,oracle,"SHRINCS-L1 (draft), SNOVA-24-5-4, MAYO-2, UOV-Ip-pkc",430.75,
+btc_reuse,trace:btc_reuse.csv,0.05,register,two-class,SHRINCS-L1 (draft) | UOV-Ip-pkc,465.31,SHRINCS-L1 (draft) for keys used <= 88 times

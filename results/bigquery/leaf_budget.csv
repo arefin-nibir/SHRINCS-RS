@@ -1,0 +1,15 @@
+chain,train,test,leaves_log2,bxmss_B,reuse_shaped_B,saving
+btc,btc-1m,btc-3m,8,3317.1,3284.7,-0.0098
+btc,btc-1m,btc-3m,12,3126.9,3065.9,-0.0195
+btc,btc-1m,btc-3m,16,2736.2,2647.0,-0.0326
+btc,btc-1m,btc-3m,18,2329.4,2225.6,-0.0446
+btc,btc-1m,btc-3m,20,1668.4,1549.6,-0.0712
+btc,btc-1m,btc-3m,22,934.0,797.5,-0.1461
+btc,btc-1m,btc-3m,24,966.0,808.1,-0.1634
+eth,eth-1m,eth-3m,8,2977.9,2957.9,-0.0067
+eth,eth-1m,eth-3m,12,2331.5,2282.5,-0.021
+eth,eth-1m,eth-3m,16,1485.7,1401.5,-0.0567
+eth,eth-1m,eth-3m,18,1104.7,997.8,-0.0967
+eth,eth-1m,eth-3m,20,935.7,802.2,-0.1427
+eth,eth-1m,eth-3m,22,934.0,770.3,-0.1753
+eth,eth-1m,eth-3m,24,966.0,775.4,-0.1973

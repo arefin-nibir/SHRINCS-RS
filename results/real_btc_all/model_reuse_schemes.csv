@@ -1,0 +1,197 @@
+histogram,policy,p_loss,algorithm,kind,source,rotation_period,bytes_per_signature,infeasible_signature_share
+btc_reuse,reveal,0.0,XMSS-SHA2_10_192 + ML-DSA-44,dual-leaf,construction over [measured] and [measured],,2143.07,0.0
+btc_reuse,reveal,0.0,XMSS-SHA2_10_192 + Falcon-512,dual-leaf,construction over [measured] and [measured],,1578.13,0.0
+btc_reuse,reveal,0.0,XMSS-SHA2_10_192 + Falcon-padded-512,dual-leaf,construction over [measured] and [measured],,1580.92,0.0
+btc_reuse,reveal,0.0,XMSS-SHA2_10_192 + SPHINCS+-SHA2-128f,dual-leaf,construction over [measured] and [measured],,5612.91,0.0
+btc_reuse,reveal,0.0,XMSS-SHA2_10_192 + SPHINCS+-SHA2-128s,dual-leaf,construction over [measured] and [measured],,3220.2,0.0
+btc_reuse,reveal,0.0,XMSS-SHA2_10_192 + MAYO-1,dual-leaf,construction over [measured] and [measured],,1661.53,0.0
+btc_reuse,reveal,0.0,XMSS-SHA2_10_192 + MAYO-2,dual-leaf,construction over [measured] and [measured],,2497.11,0.0
+btc_reuse,reveal,0.0,XMSS-SHA2_10_192 + SNOVA-24-5-4,dual-leaf,construction over [measured] and [measured],,1296.0,0.0
+btc_reuse,reveal,0.0,XMSS-SHA2_10_192 + UOV-Ip-pkc,dual-leaf,construction over [measured] and [measured],,12502.81,0.0
+btc_reuse,reveal,0.0,XMSS-SHA2_10_256 + ML-DSA-44,dual-leaf,construction over [measured] and [measured],,2901.68,0.0
+btc_reuse,reveal,0.0,XMSS-SHA2_10_256 + Falcon-512,dual-leaf,construction over [measured] and [measured],,1584.21,0.0
+btc_reuse,reveal,0.0,XMSS-SHA2_10_256 + Falcon-padded-512,dual-leaf,construction over [measured] and [measured],,1595.0,0.0
+btc_reuse,reveal,0.0,XMSS-SHA2_10_256 + SPHINCS+-SHA2-128f,dual-leaf,construction over [measured] and [measured],,6371.51,0.0
+btc_reuse,reveal,0.0,XMSS-SHA2_10_256 + SPHINCS+-SHA2-128s,dual-leaf,construction over [measured] and [measured],,3978.81,0.0
+btc_reuse,reveal,0.0,XMSS-SHA2_10_256 + MAYO-1,dual-leaf,construction over [measured] and [measured],,1906.0,0.0
+btc_reuse,reveal,0.0,XMSS-SHA2_10_256 + MAYO-2,dual-leaf,construction over [measured] and [measured],,3255.71,0.0
+btc_reuse,reveal,0.0,XMSS-SHA2_10_256 + SNOVA-24-5-4,dual-leaf,construction over [measured] and [measured],,1296.0,0.0
+btc_reuse,reveal,0.0,XMSS-SHA2_10_256 + UOV-Ip-pkc,dual-leaf,construction over [measured] and [measured],,13261.41,0.0
+btc_reuse,reveal,0.0,LMS_SHA256_H5_W8 + ML-DSA-44,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,2203.71,0.0
+btc_reuse,reveal,0.0,LMS_SHA256_H5_W8 + Falcon-512,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,1455.36,0.0
+btc_reuse,reveal,0.0,LMS_SHA256_H5_W8 + Falcon-padded-512,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,1459.07,0.0
+btc_reuse,reveal,0.0,LMS_SHA256_H5_W8 + SPHINCS+-SHA2-128f,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,6800.0,0.0
+btc_reuse,reveal,0.0,LMS_SHA256_H5_W8 + SPHINCS+-SHA2-128s,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,3630.53,0.0
+btc_reuse,reveal,0.0,LMS_SHA256_H5_W8 + MAYO-1,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,1565.84,0.0
+btc_reuse,reveal,0.0,LMS_SHA256_H5_W8 + MAYO-2,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,2672.68,0.0
+btc_reuse,reveal,0.0,LMS_SHA256_H5_W8 + SNOVA-24-5-4,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,1296.0,0.0
+btc_reuse,reveal,0.0,LMS_SHA256_H5_W8 + UOV-Ip-pkc,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,15926.67,0.0
+btc_reuse,reveal,0.0,SHRINCS-L1 (draft) + ML-DSA-44,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,1488.32,0.0
+btc_reuse,reveal,0.0,SHRINCS-L1 (draft) + Falcon-512,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,804.74,0.0
+btc_reuse,reveal,0.0,SHRINCS-L1 (draft) + Falcon-padded-512,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,808.26,0.0
+btc_reuse,reveal,0.0,SHRINCS-L1 (draft) + SPHINCS+-SHA2-128f,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,2112.01,0.0
+btc_reuse,reveal,0.0,SHRINCS-L1 (draft) + SPHINCS+-SHA2-128s,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,2112.01,0.0
+btc_reuse,reveal,0.0,SHRINCS-L1 (draft) + MAYO-1,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,908.94,0.0
+btc_reuse,reveal,0.0,SHRINCS-L1 (draft) + MAYO-2,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,1898.24,0.0
+btc_reuse,reveal,0.0,SHRINCS-L1 (draft) + SNOVA-24-5-4,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,709.88,0.0
+btc_reuse,reveal,0.0,SHRINCS-L1 (draft) + UOV-Ip-pkc,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,2112.01,0.0
+btc_reuse,reveal,0.0,ML-DSA-44,stateless,measured,,3732.0,0.0
+btc_reuse,reveal,0.0,Falcon-512,stateless,measured,,1552.21,0.0
+btc_reuse,reveal,0.0,Falcon-padded-512,stateless,measured,,1563.0,0.0
+btc_reuse,reveal,0.0,SPHINCS+-SHA2-128f,stateless,measured,,17120.0,0.0
+btc_reuse,reveal,0.0,SPHINCS+-SHA2-128s,stateless,measured,,7888.0,0.0
+btc_reuse,reveal,0.0,MAYO-1,stateless,measured,,1874.0,0.0
+btc_reuse,reveal,0.0,MAYO-2,stateless,measured,,5098.0,0.0
+btc_reuse,reveal,0.0,SNOVA-24-5-4,stateless,measured,,1264.0,0.0
+btc_reuse,reveal,0.0,UOV-Ip-pkc,stateless,measured,,43704.0,0.0
+btc_reuse,reveal,0.0,XMSS-SHA2_10_192,stateful-fixed,measured,,,0.294035
+btc_reuse,reveal,0.0,XMSS-SHA2_10_256,stateful-fixed,measured,,,0.294035
+btc_reuse,reveal,0.0,LMS_SHA256_H5_W8,stateful-fixed,"spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only",,,0.362226
+btc_reuse,reveal,0.0,SHRINCS-L1 (draft),stateful-growing,published draft (Blockstream 2025; ePrint 2025/2203); unaudited,,2080.01,0.0
+btc_reuse,register,0.0,XMSS-SHA2_10_192 + ML-DSA-44,dual-leaf,construction over [measured] and [measured],,1757.86,0.0
+btc_reuse,register,0.0,XMSS-SHA2_10_192 + Falcon-512,dual-leaf,construction over [measured] and [measured],,1116.89,0.0
+btc_reuse,register,0.0,XMSS-SHA2_10_192 + Falcon-padded-512,dual-leaf,construction over [measured] and [measured],,1127.68,0.0
+btc_reuse,register,0.0,XMSS-SHA2_10_192 + SPHINCS+-SHA2-128f,dual-leaf,construction over [measured] and [measured],,5559.39,0.0
+btc_reuse,register,0.0,XMSS-SHA2_10_192 + SPHINCS+-SHA2-128s,dual-leaf,construction over [measured] and [measured],,3166.69,0.0
+btc_reuse,register,0.0,XMSS-SHA2_10_192 + MAYO-1,dual-leaf,construction over [measured] and [measured],,1170.11,0.0
+btc_reuse,register,0.0,XMSS-SHA2_10_192 + MAYO-2,dual-leaf,construction over [measured] and [measured],,2600.93,0.0
+btc_reuse,register,0.0,XMSS-SHA2_10_192 + SNOVA-24-5-4,dual-leaf,construction over [measured] and [measured],,767.57,0.0
+btc_reuse,register,0.0,XMSS-SHA2_10_192 + UOV-Ip-pkc,dual-leaf,construction over [measured] and [measured],,21352.51,0.0
+btc_reuse,register,0.0,XMSS-SHA2_10_256 + ML-DSA-44,dual-leaf,construction over [measured] and [measured],,3091.35,0.0
+btc_reuse,register,0.0,XMSS-SHA2_10_256 + Falcon-512,dual-leaf,construction over [measured] and [measured],,1124.67,0.0
+btc_reuse,register,0.0,XMSS-SHA2_10_256 + Falcon-padded-512,dual-leaf,construction over [measured] and [measured],,1135.46,0.0
+btc_reuse,register,0.0,XMSS-SHA2_10_256 + SPHINCS+-SHA2-128f,dual-leaf,construction over [measured] and [measured],,6313.92,0.0
+btc_reuse,register,0.0,XMSS-SHA2_10_256 + SPHINCS+-SHA2-128s,dual-leaf,construction over [measured] and [measured],,3921.22,0.0
+btc_reuse,register,0.0,XMSS-SHA2_10_256 + MAYO-1,dual-leaf,construction over [measured] and [measured],,1177.89,0.0
+btc_reuse,register,0.0,XMSS-SHA2_10_256 + MAYO-2,dual-leaf,construction over [measured] and [measured],,2608.71,0.0
+btc_reuse,register,0.0,XMSS-SHA2_10_256 + SNOVA-24-5-4,dual-leaf,construction over [measured] and [measured],,775.35,0.0
+btc_reuse,register,0.0,XMSS-SHA2_10_256 + UOV-Ip-pkc,dual-leaf,construction over [measured] and [measured],,21360.29,0.0
+btc_reuse,register,0.0,LMS_SHA256_H5_W8 + ML-DSA-44,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,1711.85,0.0
+btc_reuse,register,0.0,LMS_SHA256_H5_W8 + Falcon-512,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,1120.78,0.0
+btc_reuse,register,0.0,LMS_SHA256_H5_W8 + Falcon-padded-512,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,1131.57,0.0
+btc_reuse,register,0.0,LMS_SHA256_H5_W8 + SPHINCS+-SHA2-128f,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,6746.82,0.0
+btc_reuse,register,0.0,LMS_SHA256_H5_W8 + SPHINCS+-SHA2-128s,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,3577.35,0.0
+btc_reuse,register,0.0,LMS_SHA256_H5_W8 + MAYO-1,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,1174.0,0.0
+btc_reuse,register,0.0,LMS_SHA256_H5_W8 + MAYO-2,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,2604.82,0.0
+btc_reuse,register,0.0,LMS_SHA256_H5_W8 + SNOVA-24-5-4,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,771.46,0.0
+btc_reuse,register,0.0,LMS_SHA256_H5_W8 + UOV-Ip-pkc,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,21356.4,0.0
+btc_reuse,register,0.0,SHRINCS-L1 (draft) + ML-DSA-44,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,1044.47,0.0
+btc_reuse,register,0.0,SHRINCS-L1 (draft) + Falcon-512,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,466.08,0.0
+btc_reuse,register,0.0,SHRINCS-L1 (draft) + Falcon-padded-512,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,469.82,0.0
+btc_reuse,register,0.0,SHRINCS-L1 (draft) + SPHINCS+-SHA2-128f,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,2063.58,0.0
+btc_reuse,register,0.0,SHRINCS-L1 (draft) + SPHINCS+-SHA2-128s,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,2063.58,0.0
+btc_reuse,register,0.0,SHRINCS-L1 (draft) + MAYO-1,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,396.77,0.0
+btc_reuse,register,0.0,SHRINCS-L1 (draft) + MAYO-2,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,2591.2,0.0
+btc_reuse,register,0.0,SHRINCS-L1 (draft) + SNOVA-24-5-4,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,757.84,0.0
+btc_reuse,register,0.0,SHRINCS-L1 (draft) + UOV-Ip-pkc,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,21342.78,0.0
+btc_reuse,register,0.0,ML-DSA-44,stateless,measured,,3058.27,0.0
+btc_reuse,register,0.0,Falcon-512,stateless,measured,,1091.59,0.0
+btc_reuse,register,0.0,Falcon-padded-512,stateless,measured,,1102.38,0.0
+btc_reuse,register,0.0,SPHINCS+-SHA2-128f,stateless,measured,,17103.57,0.0
+btc_reuse,register,0.0,SPHINCS+-SHA2-128s,stateless,measured,,7871.57,0.0
+btc_reuse,register,0.0,MAYO-1,stateless,measured,,1144.81,0.0
+btc_reuse,register,0.0,MAYO-2,stateless,measured,,2575.63,0.0
+btc_reuse,register,0.0,SNOVA-24-5-4,stateless,measured,,742.27,0.0
+btc_reuse,register,0.0,UOV-Ip-pkc,stateless,measured,,21327.21,0.0
+btc_reuse,register,0.0,XMSS-SHA2_10_192,stateful-fixed,measured,,1517.31,0.0
+btc_reuse,register,0.0,XMSS-SHA2_10_256,stateful-fixed,measured,,2533.1,0.0
+btc_reuse,register,0.0,LMS_SHA256_H5_W8,stateful-fixed,"spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only",,1325.85,0.0
+btc_reuse,register,0.0,SHRINCS-L1 (draft),stateful-growing,published draft (Blockstream 2025; ePrint 2025/2203); unaudited,2,351.48,0.0
+btc_reuse,reveal,0.05,XMSS-SHA2_10_192 + ML-DSA-44,dual-leaf,construction over [measured] and [measured],,2224.12,0.0
+btc_reuse,reveal,0.05,XMSS-SHA2_10_192 + Falcon-512,dual-leaf,construction over [measured] and [measured],,1578.43,0.0
+btc_reuse,reveal,0.05,XMSS-SHA2_10_192 + Falcon-padded-512,dual-leaf,construction over [measured] and [measured],,1581.63,0.0
+btc_reuse,reveal,0.05,XMSS-SHA2_10_192 + SPHINCS+-SHA2-128f,dual-leaf,construction over [measured] and [measured],,6189.86,0.0
+btc_reuse,reveal,0.05,XMSS-SHA2_10_192 + SPHINCS+-SHA2-128s,dual-leaf,construction over [measured] and [measured],,3455.19,0.0
+btc_reuse,reveal,0.05,XMSS-SHA2_10_192 + MAYO-1,dual-leaf,construction over [measured] and [measured],,1673.75,0.0
+btc_reuse,reveal,0.05,XMSS-SHA2_10_192 + MAYO-2,dual-leaf,construction over [measured] and [measured],,2628.75,0.0
+btc_reuse,reveal,0.05,XMSS-SHA2_10_192 + SNOVA-24-5-4,dual-leaf,construction over [measured] and [measured],,1296.0,0.0
+btc_reuse,reveal,0.05,XMSS-SHA2_10_192 + UOV-Ip-pkc,dual-leaf,construction over [measured] and [measured],,14064.47,0.0
+btc_reuse,reveal,0.05,XMSS-SHA2_10_256 + ML-DSA-44,dual-leaf,construction over [measured] and [measured],,2944.8,0.0
+btc_reuse,reveal,0.05,XMSS-SHA2_10_256 + Falcon-512,dual-leaf,construction over [measured] and [measured],,1584.21,0.0
+btc_reuse,reveal,0.05,XMSS-SHA2_10_256 + Falcon-padded-512,dual-leaf,construction over [measured] and [measured],,1595.0,0.0
+btc_reuse,reveal,0.05,XMSS-SHA2_10_256 + SPHINCS+-SHA2-128f,dual-leaf,construction over [measured] and [measured],,6910.54,0.0
+btc_reuse,reveal,0.05,XMSS-SHA2_10_256 + SPHINCS+-SHA2-128s,dual-leaf,construction over [measured] and [measured],,4175.87,0.0
+btc_reuse,reveal,0.05,XMSS-SHA2_10_256 + MAYO-1,dual-leaf,construction over [measured] and [measured],,1906.0,0.0
+btc_reuse,reveal,0.05,XMSS-SHA2_10_256 + MAYO-2,dual-leaf,construction over [measured] and [measured],,3349.43,0.0
+btc_reuse,reveal,0.05,XMSS-SHA2_10_256 + SNOVA-24-5-4,dual-leaf,construction over [measured] and [measured],,1296.0,0.0
+btc_reuse,reveal,0.05,XMSS-SHA2_10_256 + UOV-Ip-pkc,dual-leaf,construction over [measured] and [measured],,14785.14,0.0
+btc_reuse,reveal,0.05,LMS_SHA256_H5_W8 + ML-DSA-44,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,2281.73,0.0
+btc_reuse,reveal,0.05,LMS_SHA256_H5_W8 + Falcon-512,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,1461.8,0.0
+btc_reuse,reveal,0.05,LMS_SHA256_H5_W8 + Falcon-padded-512,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,1465.86,0.0
+btc_reuse,reveal,0.05,LMS_SHA256_H5_W8 + SPHINCS+-SHA2-128f,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,7317.6,0.0
+btc_reuse,reveal,0.05,LMS_SHA256_H5_W8 + SPHINCS+-SHA2-128s,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,3845.0,0.0
+btc_reuse,reveal,0.05,LMS_SHA256_H5_W8 + MAYO-1,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,1582.84,0.0
+btc_reuse,reveal,0.05,LMS_SHA256_H5_W8 + MAYO-2,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,2795.55,0.0
+btc_reuse,reveal,0.05,LMS_SHA256_H5_W8 + SNOVA-24-5-4,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,1296.0,0.0
+btc_reuse,reveal,0.05,LMS_SHA256_H5_W8 + UOV-Ip-pkc,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,17317.13,0.0
+btc_reuse,reveal,0.05,SHRINCS-L1 (draft) + ML-DSA-44,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,1602.1,0.0
+btc_reuse,reveal,0.05,SHRINCS-L1 (draft) + Falcon-512,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,843.71,0.0
+btc_reuse,reveal,0.05,SHRINCS-L1 (draft) + Falcon-padded-512,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,847.6,0.0
+btc_reuse,reveal,0.05,SHRINCS-L1 (draft) + SPHINCS+-SHA2-128f,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,2864.01,0.0
+btc_reuse,reveal,0.05,SHRINCS-L1 (draft) + SPHINCS+-SHA2-128s,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,2402.41,0.0
+btc_reuse,reveal,0.05,SHRINCS-L1 (draft) + MAYO-1,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,958.8,0.0
+btc_reuse,reveal,0.05,SHRINCS-L1 (draft) + MAYO-2,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,2059.83,0.0
+btc_reuse,reveal,0.05,SHRINCS-L1 (draft) + SNOVA-24-5-4,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,739.19,0.0
+btc_reuse,reveal,0.05,SHRINCS-L1 (draft) + UOV-Ip-pkc,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,4193.21,0.0
+btc_reuse,reveal,0.05,ML-DSA-44,stateless,measured,,3732.0,0.0
+btc_reuse,reveal,0.05,Falcon-512,stateless,measured,,1552.21,0.0
+btc_reuse,reveal,0.05,Falcon-padded-512,stateless,measured,,1563.0,0.0
+btc_reuse,reveal,0.05,SPHINCS+-SHA2-128f,stateless,measured,,17120.0,0.0
+btc_reuse,reveal,0.05,SPHINCS+-SHA2-128s,stateless,measured,,7888.0,0.0
+btc_reuse,reveal,0.05,MAYO-1,stateless,measured,,1874.0,0.0
+btc_reuse,reveal,0.05,MAYO-2,stateless,measured,,5098.0,0.0
+btc_reuse,reveal,0.05,SNOVA-24-5-4,stateless,measured,,1264.0,0.0
+btc_reuse,reveal,0.05,UOV-Ip-pkc,stateless,measured,,43704.0,0.0
+btc_reuse,reveal,0.05,XMSS-SHA2_10_192,stateful-fixed,measured,,,0.294035
+btc_reuse,reveal,0.05,XMSS-SHA2_10_256,stateful-fixed,measured,,,0.294035
+btc_reuse,reveal,0.05,LMS_SHA256_H5_W8,stateful-fixed,"spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only",,,0.362226
+btc_reuse,reveal,0.05,SHRINCS-L1 (draft),stateful-growing,published draft (Blockstream 2025; ePrint 2025/2203); unaudited,,2267.21,0.0
+btc_reuse,register,0.05,XMSS-SHA2_10_192 + ML-DSA-44,dual-leaf,construction over [measured] and [measured],,1822.88,0.0
+btc_reuse,register,0.05,XMSS-SHA2_10_192 + Falcon-512,dual-leaf,construction over [measured] and [measured],,1115.62,0.0
+btc_reuse,register,0.05,XMSS-SHA2_10_192 + Falcon-padded-512,dual-leaf,construction over [measured] and [measured],,1126.41,0.0
+btc_reuse,register,0.05,XMSS-SHA2_10_192 + SPHINCS+-SHA2-128f,dual-leaf,construction over [measured] and [measured],,6136.6,0.0
+btc_reuse,register,0.05,XMSS-SHA2_10_192 + SPHINCS+-SHA2-128s,dual-leaf,construction over [measured] and [measured],,3401.93,0.0
+btc_reuse,register,0.05,XMSS-SHA2_10_192 + MAYO-1,dual-leaf,construction over [measured] and [measured],,1168.85,0.0
+btc_reuse,register,0.05,XMSS-SHA2_10_192 + MAYO-2,dual-leaf,construction over [measured] and [measured],,2599.66,0.0
+btc_reuse,register,0.05,XMSS-SHA2_10_192 + SNOVA-24-5-4,dual-leaf,construction over [measured] and [measured],,766.3,0.0
+btc_reuse,register,0.05,XMSS-SHA2_10_192 + UOV-Ip-pkc,dual-leaf,construction over [measured] and [measured],,21351.25,0.0
+btc_reuse,register,0.05,XMSS-SHA2_10_256 + ML-DSA-44,dual-leaf,construction over [measured] and [measured],,3089.7,0.0
+btc_reuse,register,0.05,XMSS-SHA2_10_256 + Falcon-512,dual-leaf,construction over [measured] and [measured],,1123.02,0.0
+btc_reuse,register,0.05,XMSS-SHA2_10_256 + Falcon-padded-512,dual-leaf,construction over [measured] and [measured],,1133.81,0.0
+btc_reuse,register,0.05,XMSS-SHA2_10_256 + SPHINCS+-SHA2-128f,dual-leaf,construction over [measured] and [measured],,6853.41,0.0
+btc_reuse,register,0.05,XMSS-SHA2_10_256 + SPHINCS+-SHA2-128s,dual-leaf,construction over [measured] and [measured],,4118.74,0.0
+btc_reuse,register,0.05,XMSS-SHA2_10_256 + MAYO-1,dual-leaf,construction over [measured] and [measured],,1176.24,0.0
+btc_reuse,register,0.05,XMSS-SHA2_10_256 + MAYO-2,dual-leaf,construction over [measured] and [measured],,2607.06,0.0
+btc_reuse,register,0.05,XMSS-SHA2_10_256 + SNOVA-24-5-4,dual-leaf,construction over [measured] and [measured],,773.7,0.0
+btc_reuse,register,0.05,XMSS-SHA2_10_256 + UOV-Ip-pkc,dual-leaf,construction over [measured] and [measured],,21358.64,0.0
+btc_reuse,register,0.05,LMS_SHA256_H5_W8 + ML-DSA-44,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,1779.17,0.0
+btc_reuse,register,0.05,LMS_SHA256_H5_W8 + Falcon-512,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,1119.32,0.0
+btc_reuse,register,0.05,LMS_SHA256_H5_W8 + Falcon-padded-512,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,1130.11,0.0
+btc_reuse,register,0.05,LMS_SHA256_H5_W8 + SPHINCS+-SHA2-128f,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,7264.66,0.0
+btc_reuse,register,0.05,LMS_SHA256_H5_W8 + SPHINCS+-SHA2-128s,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,3792.06,0.0
+btc_reuse,register,0.05,LMS_SHA256_H5_W8 + MAYO-1,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,1172.54,0.0
+btc_reuse,register,0.05,LMS_SHA256_H5_W8 + MAYO-2,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,2603.36,0.0
+btc_reuse,register,0.05,LMS_SHA256_H5_W8 + SNOVA-24-5-4,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,770.0,0.0
+btc_reuse,register,0.05,LMS_SHA256_H5_W8 + UOV-Ip-pkc,dual-leaf,"construction over [spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only] and [measured]",,21354.94,0.0
+btc_reuse,register,0.05,SHRINCS-L1 (draft) + ML-DSA-44,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,1145.16,0.0
+btc_reuse,register,0.05,SHRINCS-L1 (draft) + Falcon-512,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,497.35,0.0
+btc_reuse,register,0.05,SHRINCS-L1 (draft) + Falcon-padded-512,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,501.45,0.0
+btc_reuse,register,0.05,SHRINCS-L1 (draft) + SPHINCS+-SHA2-128f,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,2815.58,0.0
+btc_reuse,register,0.05,SHRINCS-L1 (draft) + SPHINCS+-SHA2-128s,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,2353.98,0.0
+btc_reuse,register,0.05,SHRINCS-L1 (draft) + MAYO-1,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,434.17,0.0
+btc_reuse,register,0.05,SHRINCS-L1 (draft) + MAYO-2,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,2590.42,0.0
+btc_reuse,register,0.05,SHRINCS-L1 (draft) + SNOVA-24-5-4,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,757.06,0.0
+btc_reuse,register,0.05,SHRINCS-L1 (draft) + UOV-Ip-pkc,dual-leaf,construction over [published draft (Blockstream 2025; ePrint 2025/2203); unaudited] and [measured],,21342.0,0.0
+btc_reuse,register,0.05,ML-DSA-44,stateless,measured,,3058.27,0.0
+btc_reuse,register,0.05,Falcon-512,stateless,measured,,1091.59,0.0
+btc_reuse,register,0.05,Falcon-padded-512,stateless,measured,,1102.38,0.0
+btc_reuse,register,0.05,SPHINCS+-SHA2-128f,stateless,measured,,17103.57,0.0
+btc_reuse,register,0.05,SPHINCS+-SHA2-128s,stateless,measured,,7871.57,0.0
+btc_reuse,register,0.05,MAYO-1,stateless,measured,,1144.81,0.0
+btc_reuse,register,0.05,MAYO-2,stateless,measured,,2575.63,0.0
+btc_reuse,register,0.05,SNOVA-24-5-4,stateless,measured,,742.27,0.0
+btc_reuse,register,0.05,UOV-Ip-pkc,stateless,measured,,21327.21,0.0
+btc_reuse,register,0.05,XMSS-SHA2_10_192,stateful-fixed,measured,,1836.29,0.0
+btc_reuse,register,0.05,XMSS-SHA2_10_256,stateful-fixed,measured,,2801.68,0.0
+btc_reuse,register,0.05,LMS_SHA256_H5_W8,stateful-fixed,"spec (RFC 8554, SP 800-208); untimed: liboqs LMS is verify-only",,1654.6,0.0
+btc_reuse,register,0.05,SHRINCS-L1 (draft),stateful-growing,published draft (Blockstream 2025; ePrint 2025/2203); unaudited,2,624.28,0.0

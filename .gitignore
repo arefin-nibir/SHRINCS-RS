@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.pyc
+*:Zone.Identifier
+
+# raw BigQuery downloads (copied into data/bigquery/ under their real names)
+job_*.csv
+# personal files, third-party documents, build artefacts
+*.png
+!paper/figures/*.png
+!results/charts/*.png
+*.pdf
+!paper/figures/*.pdf
+!results/charts/*.pdf
+journal/
+*.zip
+# manuscript drafts (not public before submission)
+paper/main.tex
+paper/main_ieee.tex
+paper/refs.bib
+paper/*.docx
+paper/ieee/
+~$*

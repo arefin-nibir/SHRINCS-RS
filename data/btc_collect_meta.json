@@ -1,0 +1,18 @@
+{
+  "collected_utc": "2026-11-28T03:12:58+00:00",
+  "distinct_keys": 456848,
+  "chain": "bitcoin",
+  "api": "https://blockstream.info/api",
+  "heights": [
+    977736,
+    977879
+  ],
+  "blocks": 144,
+  "transactions": 581104,
+  "workload_sample_txs": 418852,
+  "inputs_with_visible_key": 939073,
+  "inputs_total": 1144685,
+  "key_coverage": 0.8204,
+  "txids_verified": true,
+  "notes": "keys counted per public key (P2WPKH native/nested, P2PKH); taproot/script spends unidentified; reuse counts are truncated to the sampled window"
+}

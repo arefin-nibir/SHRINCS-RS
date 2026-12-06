@@ -1,0 +1,17 @@
+histogram,histogram_source,p_loss,policy,strategy,schemes,bytes_per_signature,detail
+eth_reuse,trace:eth_reuse.csv,0.0,reveal,dual-leaf,SHRINCS-L1 (draft) + Falcon-512,880.56,"stateful leaf for a key's first 75 uses, then stateless; no prediction needed"
+eth_reuse,trace:eth_reuse.csv,0.0,reveal,single,Falcon-512,1552.21,
+eth_reuse,trace:eth_reuse.csv,0.0,reveal,oracle,"SHRINCS-L1 (draft), XMSS-SHA2_10_192, Falcon-512",876.0,
+eth_reuse,trace:eth_reuse.csv,0.0,reveal,two-class,SHRINCS-L1 (draft) | Falcon-512,877.27,SHRINCS-L1 (draft) for keys used <= 149 times
+eth_reuse,trace:eth_reuse.csv,0.0,register,dual-leaf,SHRINCS-L1 (draft) + Falcon-512,501.34,"stateful leaf for a key's first 21 uses, then stateless; no prediction needed"
+eth_reuse,trace:eth_reuse.csv,0.0,register,single,SHRINCS-L1 (draft),350.22,
+eth_reuse,trace:eth_reuse.csv,0.0,register,oracle,SHRINCS-L1 (draft),350.22,
+eth_reuse,trace:eth_reuse.csv,0.0,register,two-class,SHRINCS-L1 (draft),350.22,no split beats the best single scheme
+eth_reuse,trace:eth_reuse.csv,0.05,reveal,dual-leaf,SHRINCS-L1 (draft) + Falcon-512,915.74,"stateful leaf for a key's first 75 uses, then stateless; no prediction needed"
+eth_reuse,trace:eth_reuse.csv,0.05,reveal,single,Falcon-512,1552.21,
+eth_reuse,trace:eth_reuse.csv,0.05,reveal,oracle,"SHRINCS-L1 (draft), Falcon-512",1044.97,
+eth_reuse,trace:eth_reuse.csv,0.05,reveal,two-class,SHRINCS-L1 (draft) | Falcon-512,1044.97,SHRINCS-L1 (draft) for keys used <= 122 times
+eth_reuse,trace:eth_reuse.csv,0.05,register,dual-leaf,SHRINCS-L1 (draft) + Falcon-512,523.6,"stateful leaf for a key's first 21 uses, then stateless; no prediction needed"
+eth_reuse,trace:eth_reuse.csv,0.05,register,single,SHRINCS-L1 (draft),622.83,
+eth_reuse,trace:eth_reuse.csv,0.05,register,oracle,SHRINCS-L1 (draft),622.83,
+eth_reuse,trace:eth_reuse.csv,0.05,register,two-class,SHRINCS-L1 (draft),622.83,no split beats the best single scheme

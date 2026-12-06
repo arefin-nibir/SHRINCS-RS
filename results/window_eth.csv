@@ -1,0 +1,25 @@
+blocks,portfolio,p_loss,policy,keys,signatures,sig_share_keys_over_1023_uses,best_single,best_single_B,shrincs_uxmss_B,shrincs_bxmss20_B,shrincs_rs_B,rs_train,dual_leaf,dual_leaf_B,dual_vs_single,two_class_B,two_class_rule,oracle_B
+1800,conservative,0.0,reveal,168155,517710,0.2078,SHRINCS-RS-2^20,720.5,2205.75,902.0,720.54,trace:eth_reuse.csv,SHRINCS-RS-2^20 + ML-DSA-44,752.5,0.0444,704.3,SHRINCS-UXMSS for keys used <= 13 times,704.3
+1800,conservative,0.0,register,168155,517710,0.2078,SHRINCS-UXMSS,584.3,584.27,869.59,622.22,trace:eth_reuse.csv,SHRINCS-UXMSS + ML-DSA-44,584.3,0.0,584.3,no split beats the best single scheme,584.3
+1800,conservative,0.05,reveal,168155,517710,0.2078,SHRINCS-RS-2^20,975.8,2386.71,1148.15,975.76,trace:eth_reuse.csv,SHRINCS-RS-2^20 + Falcon-512,794.1,-0.1862,960.3,SHRINCS-UXMSS for keys used <= 13 times,960.3
+1800,conservative,0.05,register,168155,517710,0.2078,SHRINCS-UXMSS,844.7,844.68,1115.74,880.74,trace:eth_reuse.csv,SHRINCS-UXMSS + Falcon-512,602.4,-0.2869,746.3,SHRINCS-UXMSS for keys used <= 4 times,746.3
+3600,conservative,0.0,reveal,386169,1126889,0.2204,SHRINCS-RS-2^20,719.2,2225.78,902.0,719.16,trace:eth_reuse.csv,SHRINCS-RS-2^20 + ML-DSA-44,751.2,0.0445,702.4,SHRINCS-UXMSS for keys used <= 13 times,702.4
+3600,conservative,0.0,register,386169,1126889,0.2204,SHRINCS-UXMSS,584.6,584.57,870.45,622.37,trace:eth_reuse.csv,SHRINCS-UXMSS + ML-DSA-44,584.6,0.0,584.6,no split beats the best single scheme,584.6
+3600,conservative,0.05,reveal,386169,1126889,0.2204,SHRINCS-RS-2^20,974.5,2405.74,1148.15,974.45,trace:eth_reuse.csv,SHRINCS-RS-2^20 + Falcon-512,792.8,-0.1864,958.6,SHRINCS-UXMSS for keys used <= 13 times,958.6
+3600,conservative,0.05,register,386169,1126889,0.2204,SHRINCS-UXMSS,845.0,845.02,1116.6,880.92,trace:eth_reuse.csv,SHRINCS-UXMSS + Falcon-512,603.5,-0.2858,749.1,SHRINCS-UXMSS for keys used <= 4 times,749.1
+7200,conservative,0.0,reveal,659540,2074788,0.2474,SHRINCS-RS-2^20,724.5,2350.9,902.0,724.48,trace:eth_reuse.csv,SHRINCS-RS-2^20 + ML-DSA-44,756.5,0.0442,708.4,SHRINCS-UXMSS for keys used <= 13 times,708.4
+7200,conservative,0.0,register,659540,2074788,0.2474,SHRINCS-UXMSS,584.2,584.18,869.26,622.17,trace:eth_reuse.csv,SHRINCS-UXMSS + ML-DSA-44,584.2,0.0,584.2,no split beats the best single scheme,584.2
+7200,conservative,0.05,reveal,659540,2074788,0.2474,SHRINCS-RS-2^20,979.5,2524.61,1148.15,979.51,trace:eth_reuse.csv,SHRINCS-RS-2^20 + Falcon-512,797.9,-0.1854,964.3,SHRINCS-UXMSS for keys used <= 13 times,964.3
+7200,conservative,0.05,register,659540,2074788,0.2474,SHRINCS-UXMSS,844.6,844.58,1115.41,880.67,trace:eth_reuse.csv,SHRINCS-UXMSS + Falcon-512,602.0,-0.2872,744.3,SHRINCS-UXMSS for keys used <= 4 times,744.3
+1800,all,0.0,reveal,168155,517710,0.2078,SHRINCS-RS-2^20,720.5,2205.75,902.0,720.54,trace:eth_reuse.csv,SHRINCS-RS-2^20 + ML-DSA-44,752.5,0.0444,704.3,SHRINCS-UXMSS for keys used <= 13 times,704.3
+1800,all,0.0,register,168155,517710,0.2078,SNOVA-24-5-4,578.0,584.27,869.59,622.22,trace:eth_reuse.csv,SHRINCS-UXMSS + ML-DSA-44,584.3,0.0108,395.4,SHRINCS-UXMSS for keys used <= 3 times,362.7
+1800,all,0.05,reveal,168155,517710,0.2078,SHRINCS-RS-2^20,975.8,2386.71,1148.15,975.76,trace:eth_reuse.csv,SHRINCS-RS-2^20 + SNOVA-24-5-4,779.7,-0.2009,960.3,SHRINCS-UXMSS for keys used <= 13 times,960.3
+1800,all,0.05,register,168155,517710,0.2078,SNOVA-24-5-4,578.0,844.68,1115.74,880.74,trace:eth_reuse.csv,SHRINCS-UXMSS + Falcon-512,602.4,0.0422,474.1,SHRINCS-UXMSS for keys used <= 1 times,441.4
+3600,all,0.0,reveal,386169,1126889,0.2204,SHRINCS-RS-2^20,719.2,2225.78,902.0,719.16,trace:eth_reuse.csv,SHRINCS-RS-2^20 + ML-DSA-44,751.2,0.0445,702.4,SHRINCS-UXMSS for keys used <= 13 times,702.4
+3600,all,0.0,register,386169,1126889,0.2204,SHRINCS-UXMSS,584.6,584.57,870.45,622.37,trace:eth_reuse.csv,SHRINCS-UXMSS + ML-DSA-44,584.6,0.0,400.5,SHRINCS-UXMSS for keys used <= 3 times,367.6
+3600,all,0.05,reveal,386169,1126889,0.2204,SHRINCS-RS-2^20,974.5,2405.74,1148.15,974.45,trace:eth_reuse.csv,SHRINCS-RS-2^20 + SNOVA-24-5-4,778.4,-0.2012,958.6,SHRINCS-UXMSS for keys used <= 13 times,958.6
+3600,all,0.05,register,386169,1126889,0.2204,SNOVA-24-5-4,596.2,845.02,1116.6,880.92,trace:eth_reuse.csv,SHRINCS-UXMSS + Falcon-512,603.5,0.0123,484.3,SHRINCS-UXMSS for keys used <= 1 times,451.5
+7200,all,0.0,reveal,659540,2074788,0.2474,SHRINCS-RS-2^20,724.5,2350.9,902.0,724.48,trace:eth_reuse.csv,SHRINCS-RS-2^20 + ML-DSA-44,756.5,0.0442,708.4,SHRINCS-UXMSS for keys used <= 13 times,708.4
+7200,all,0.0,register,659540,2074788,0.2474,SNOVA-24-5-4,571.0,584.18,869.26,622.17,trace:eth_reuse.csv,SHRINCS-UXMSS + ML-DSA-44,584.2,0.0231,392.1,SHRINCS-UXMSS for keys used <= 3 times,356.4
+7200,all,0.05,reveal,659540,2074788,0.2474,SHRINCS-RS-2^20,979.5,2524.61,1148.15,979.51,trace:eth_reuse.csv,SHRINCS-RS-2^20 + SNOVA-24-5-4,783.5,-0.2002,964.3,SHRINCS-UXMSS for keys used <= 13 times,964.3
+7200,all,0.05,register,659540,2074788,0.2474,SNOVA-24-5-4,571.0,844.58,1115.41,880.67,trace:eth_reuse.csv,SHRINCS-UXMSS + Falcon-512,602.0,0.0543,469.3,SHRINCS-UXMSS for keys used <= 1 times,433.6

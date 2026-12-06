@@ -1,0 +1,17 @@
+histogram,histogram_source,p_loss,policy,strategy,schemes,bytes_per_signature,detail
+eth_reuse,trace:eth_reuse.csv,0.0,reveal,dual-leaf,SHRINCS-L1 (draft) + SNOVA-24-5-4,778.7,"stateful leaf for a key's first 57 uses, then stateless; no prediction needed"
+eth_reuse,trace:eth_reuse.csv,0.0,reveal,single,SNOVA-24-5-4,1264.0,
+eth_reuse,trace:eth_reuse.csv,0.0,reveal,oracle,"SHRINCS-L1 (draft), SNOVA-24-5-4",768.83,
+eth_reuse,trace:eth_reuse.csv,0.0,reveal,two-class,SHRINCS-L1 (draft) | SNOVA-24-5-4,768.83,SHRINCS-L1 (draft) for keys used <= 114 times
+eth_reuse,trace:eth_reuse.csv,0.0,register,dual-leaf,SHRINCS-L1 (draft) + MAYO-1,416.52,"stateful leaf for a key's first 9 uses, then stateless; no prediction needed"
+eth_reuse,trace:eth_reuse.csv,0.0,register,single,SHRINCS-L1 (draft),350.22,
+eth_reuse,trace:eth_reuse.csv,0.0,register,oracle,"SHRINCS-L1 (draft), SNOVA-24-5-4, MAYO-2, UOV-Ip-pkc",269.52,
+eth_reuse,trace:eth_reuse.csv,0.0,register,two-class,SHRINCS-L1 (draft) | MAYO-2,284.13,SHRINCS-L1 (draft) for keys used <= 30 times
+eth_reuse,trace:eth_reuse.csv,0.05,reveal,dual-leaf,SHRINCS-L1 (draft) + SNOVA-24-5-4,804.57,"stateful leaf for a key's first 57 uses, then stateless; no prediction needed"
+eth_reuse,trace:eth_reuse.csv,0.05,reveal,single,SNOVA-24-5-4,1264.0,
+eth_reuse,trace:eth_reuse.csv,0.05,reveal,oracle,"SHRINCS-L1 (draft), SNOVA-24-5-4",929.84,
+eth_reuse,trace:eth_reuse.csv,0.05,reveal,two-class,SHRINCS-L1 (draft) | SNOVA-24-5-4,929.84,SHRINCS-L1 (draft) for keys used <= 84 times
+eth_reuse,trace:eth_reuse.csv,0.05,register,dual-leaf,SHRINCS-L1 (draft) + MAYO-1,441.45,"stateful leaf for a key's first 9 uses, then stateless; no prediction needed"
+eth_reuse,trace:eth_reuse.csv,0.05,register,single,SNOVA-24-5-4,578.0,
+eth_reuse,trace:eth_reuse.csv,0.05,register,oracle,"SHRINCS-L1 (draft), SNOVA-24-5-4, MAYO-2, UOV-Ip-pkc",374.23,
+eth_reuse,trace:eth_reuse.csv,0.05,register,two-class,SHRINCS-L1 (draft) | SNOVA-24-5-4,406.84,SHRINCS-L1 (draft) for keys used <= 2 times

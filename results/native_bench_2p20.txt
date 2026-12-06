@@ -1,0 +1,10 @@
+per_leaf_us,28.097
+keygen,log2_leaves=20,threads=12,seconds,4.148
+rebuild,leaves=1024,ms,28.926
+rebuild,leaves=1502,ms,42.575
+rebuild,leaves=4096,ms,113.747
+rebuild,leaves=5756,ms,160.217
+root_byte,6
+per_leaf_us,28.313
+keygen,log2_leaves=20,threads=1,seconds,30.777
+root_byte,6

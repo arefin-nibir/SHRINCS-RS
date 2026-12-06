@@ -1,0 +1,27 @@
+{
+  "timestamp_utc": "2026-11-28T02:25:59+00:00",
+  "python": "3.12.16",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "machine": "x86_64",
+  "processor": "x86_64",
+  "peak_rss_mb": 35.2,
+  "implementations": {
+    "ECDSA-secp256k1": "ECDSA-secp256k1 (secp256k1, SHA-256) via libsecp256k1 / coincurve 21.0.0",
+    "ML-DSA-44": "ML-DSA-44 (ML-DSA-44, FIPS 204) via liboqs 0.14.0",
+    "Falcon-512": "Falcon-512 (Falcon-512, Round-3 Falcon (FIPS 206 FN-DSA pending)) via liboqs 0.14.0",
+    "Falcon-padded-512": "Falcon-padded-512 (Falcon-padded-512, Round-3 Falcon (FIPS 206 FN-DSA pending)) via liboqs 0.14.0",
+    "SPHINCS+-SHA2-128f": "SPHINCS+-SHA2-128f (SPHINCS+-SHA2-128f-simple, Round-3 submission (pre-FIPS 205)) via liboqs 0.14.0",
+    "SPHINCS+-SHA2-128s": "SPHINCS+-SHA2-128s (SPHINCS+-SHA2-128s-simple, Round-3 submission (pre-FIPS 205)) via liboqs 0.14.0",
+    "MAYO-1": "MAYO-1 (MAYO-1, NIST additional signatures, Round 3 candidate) via liboqs 0.14.0",
+    "MAYO-2": "MAYO-2 (MAYO-2, NIST additional signatures, Round 3 candidate) via liboqs 0.14.0",
+    "SNOVA-24-5-4": "SNOVA-24-5-4 (SNOVA_24_5_4, NIST additional signatures, Round 3 candidate) via liboqs 0.14.0",
+    "UOV-Ip-pkc": "UOV-Ip-pkc (OV-Ip-pkc, NIST additional signatures, Round 3 candidate) via liboqs 0.14.0",
+    "XMSS-SHA2_10_192": "XMSS-SHA2_10_192 (XMSS-SHA2_10_192, NIST SP 800-208 (stateful, approved)) via liboqs 0.14.0",
+    "XMSS-SHA2_10_256": "XMSS-SHA2_10_256 (XMSS-SHA2_10_256, NIST SP 800-208 (stateful, approved)) via liboqs 0.14.0"
+  },
+  "benchmark_config": {
+    "trials": 100,
+    "warmup": 5,
+    "message": "Post Quantum Blockchain Research"
+  }
+}
