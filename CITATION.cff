@@ -9,6 +9,11 @@ version: 1.0.0
 date-released: 2026-12-06
 license: MIT
 repository-code: "https://github.com/arefin-nibir/SHRINCS-RS"
+doi: "10.5281/zenodo.24887069"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24887070"
+    description: "Version 1.0.0"
 abstract: >-
   Code and data for reuse-shaped Merkle trees for the SHRINCS stateful hash-based
   signature scheme: per-key reuse measurement on Bitcoin and Ethereum (BigQuery

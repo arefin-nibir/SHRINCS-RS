@@ -6,6 +6,8 @@ for which blockchain design and key-reuse pattern.
 
 ## SHRINCS-RS: reuse-shaped hash-based signatures
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24887069.svg)](https://doi.org/10.5281/zenodo.24887069)
+
 This repository also contains the code and data behind the paper
 *Toward Quantum-Safe Blockchain Networks: Reuse-Shaped Hash-Based Signatures
 Fitted to Real Key-Reuse Data*. SHRINCS-RS chooses the Merkle-tree shape of a
