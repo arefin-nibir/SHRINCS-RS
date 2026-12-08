@@ -55,16 +55,41 @@ KEYWORDS = ("Bitcoin, blockchains, digital signatures, Ethereum, hash-based sign
 
 # IEEE template: the unnumbered first-page footnote carries funding, corresponding author and affiliations
 # (the submission date in it is filled in by IEEE).
-FUNDING_NOTE = (r"This work was supported by \todo{funding source and grant number, or: This research did not "
-                r"receive any specific grant from funding agencies}. (Corresponding author: \todo{Author name}.)")
-AUTHOR_NOTE = (r"\todo{Author name} is with \todo{Department, Institution, City, Postal code, Country} "
-               r"(e-mail: \todo{email}).")
+# Author details (names, e-mail addresses, affiliation, funding, biographies, photograph) are personal data and live
+# in paper/ieee/authors.json, which is git-ignored; without it the build uses placeholders.
+def _load_authors() -> dict:
+    import json
+    p = IEEE / "authors.json"
+    if p.exists():
+        return json.loads(p.read_text(encoding="utf-8"))
+    return {"authors": [{"name": r"\todo{Author name}", "email": r"\todo{email}"}],
+            "affiliation": r"\todo{Department, Institution, City, Postal code, Country}",
+            "corresponding": r"\todo{Author name}", "running_head_surname": r"\todo{Author surname}",
+            "funding": r"\todo{Funding statement}", "photo": None, "bios": {}}
+
+
+_A = _load_authors()
+AUTHORS = tuple(a["name"] for a in _A["authors"])
+AUTHOR_LINE = (", ".join(AUTHORS[:-1]) + ", and " + AUTHORS[-1]) if len(AUTHORS) > 1 else AUTHORS[0]
+SURNAME = _A["running_head_surname"]
+FUNDING_NOTE = f"{_A['funding']} (Corresponding author: {_A['corresponding']}.)"
+AUTHOR_NOTE = (f"{AUTHOR_LINE} {'are' if len(AUTHORS) > 1 else 'is'} with {_A['affiliation']} (e-mail: "
+               + "; ".join(a["email"] for a in _A["authors"]) + ").")
 
 # IEEE template: acknowledgments of people and the AI-use disclosure; funding goes in the first footnote.
-ACK = (r"\todo{IEEE requires disclosure of AI-generated content in the acknowledgment: name the AI tool, "
-       r"the sections in which it was used and how, e.g.\ ``The authors used Claude (Anthropic) to assist with "
-       r"[code / analysis scripts / drafting and editing of Sections ...]; the authors reviewed and verified all "
-       r"content and take full responsibility for it.''}")
+ACK = ("The authors used Claude (Anthropic), a generative AI assistant, in preparing this work. It was used to "
+       "write and debug the analysis, benchmarking and document-generation code (the scripts in the public "
+       "repository), to help design and run the experiments, and to draft and revise the text of all sections, the "
+       "tables and the figures. All numerical results were produced by that code from public blockchain data; the "
+       "authors reviewed and verified the code, the results and the text, and take full responsibility for the "
+       "content of this article.")
+
+# Biographies (IEEE template: the name is printed in bold before the text; 1 x 1.25 in photograph)
+_PHOTOS = _A.get("photos") or ({AUTHORS[0]: _A["photo"]} if _A.get("photo") else {})
+# (name, biography text or None, 1 x 1.25 in portrait path or None); photographs stay local
+BIOS = tuple((name, _A["bios"].get(name), IEEE / _PHOTOS[name] if name in _PHOTOS else None) for name in AUTHORS)
+BIO_PHOTOS = [ph for _, _, ph in BIOS if ph]
+NO_BIO = "photograph and biography not available at the time of publication."
 
 
 def roman(n: int) -> str:
@@ -75,7 +100,6 @@ def roman(n: int) -> str:
             n -= v
     return out
 
-BIO = r"\todo{Biography (at most about 100 words): degrees, current position, research interests.}"
 
 # British -> American spelling (IEEE uses American English).
 SPELLING = [
@@ -165,6 +189,25 @@ def ieee_body() -> str:
 # --------------------------------------------------------------------------------------------- LaTeX out
 def write_latex(body: str) -> Path:
     numbers = "\n".join(rf"\input{{{f}}}" for f in NUMBER_FILES)
+    bio_blocks = []
+    def tex_escape(t: str) -> str:
+        for a, b in (("\\", r"\textbackslash{}"), ("%", r"\%"), ("&", r"\&"), ("#", r"\#"), ("_", r"\_"),
+                     ("$", r"\$"), ("–", "--")):
+            t = t.replace(a, b)
+        return t
+
+    for name, text, photo in BIOS:
+        text = tex_escape(text) if text else text
+        if text and photo:
+            bio_blocks.append(
+                "\\begin{IEEEbiography}[{\\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]"
+                f"{{{photo.stem}}}}}]{{{name}}}\n{text}\n\\end{{IEEEbiography}}\n")
+        elif text:
+            bio_blocks.append(f"\\begin{{IEEEbiographynophoto}}{{{name}}}\n{text}\n\\end{{IEEEbiographynophoto}}\n")
+        else:
+            bio_blocks.append(f"\\begin{{IEEEbiographynophoto}}{{{name}}}\n{NO_BIO[0].upper() + NO_BIO[1:]}\n"
+                              "\\end{IEEEbiographynophoto}\n")
+    bios = "\n".join(bio_blocks) + "\n\\vfill\n"   # as in the IEEE sample: biographies packed at the top
     tex = rf"""\documentclass[lettersize,journal]{{IEEEtran}}
 % IEEE Transactions on Dependable and Secure Computing: IEEE journal template (bare_jrnl_new_sample4.tex,
 % IEEEtran.cls v1.8b) as distributed by the IEEE Template Selector for this journal.
@@ -205,12 +248,12 @@ def write_latex(body: str) -> Path:
 
 \title{{{TITLE.replace(": ", ":\\\\ ")}}}
 
-\author{{\todo{{Author name}}%
+\author{{{AUTHOR_LINE.replace(" ", "~").replace(",~", ", ").replace("~and~", " and ")}%
 \thanks{{{FUNDING_NOTE}}}%
 \thanks{{{AUTHOR_NOTE}}}}}
 
 \markboth{{IEEE Transactions on Dependable and Secure Computing}}%
-{{\todo{{Author surname}}: Reuse-Shaped Hash-Based Signatures for Blockchains}}
+{{{SURNAME} \MakeLowercase{{\textit{{et al.}}}}: Reuse-Shaped Hash-Based Signatures for Blockchains}}
 
 \maketitle
 
@@ -229,10 +272,7 @@ def write_latex(body: str) -> Path:
 \bibliographystyle{{IEEEtran}}
 \bibliography{{refs}}
 
-\begin{{IEEEbiographynophoto}}{{\todo{{Author name}}}}
-{BIO}
-\end{{IEEEbiographynophoto}}
-
+{bios}
 \end{{document}}
 """
     out = PAPER / "main_ieee.tex"
@@ -386,7 +426,7 @@ def write_pandoc_source(body: str) -> Path:
 \newcommand{{\RS}}{{SHRINCS-RS}}
 \newcommand{{\todo}}[1]{{[TODO: #1]}}
 \title{{{TITLE}}}
-\author{{[TODO: Author name]}}
+\author{{{AUTHOR_LINE}}}
 \begin{{document}}
 \begin{{abstract}}
 {ABSTRACT}
@@ -505,7 +545,7 @@ def style_docx(raw: Path, out: Path) -> None:
         fn = st["Footnote Text"]
         font(fn, 8)
         fn.paragraph_format.first_line_indent = Inches(0.14)
-        fn.paragraph_format.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
+        fn.paragraph_format.alignment = WD_ALIGN_PARAGRAPH.LEFT   # long e-mail addresses justify badly
         fn.paragraph_format.line_spacing = 1.0
     for s in st:
         if s.name in ("Title",):
@@ -880,17 +920,66 @@ def style_docx(raw: Path, out: Path) -> None:
     typ.set(qn("w:val"), "continuous")
     final_sp.insert(0, typ)
 
-    # ---- biographies after the references, as in the IEEE template (no heading; photo 1 x 1.25 in)
+    # ---- biographies after the references, as in the IEEE template (no heading): a 1 x 1.25 in photograph at
+    # the left of the text (borderless two-cell table), the name in bold; authors without a biography get the
+    # template's "photograph and biography not available" line
     spacer = doc.add_paragraph()
     spacer.paragraph_format.space_before = Pt(12)
-    p = doc.add_paragraph()
-    p.paragraph_format.first_line_indent = Inches(0)
-    r = p.add_run("[TODO: Author name] ")
-    font(r, 8, bold=True)
-    r = p.add_run("[TODO: (Member, IEEE), if applicable] [TODO: Biography in the IEEE template's three-paragraph "
-                  "form: education; work experience; memberships and awards. Insert a 1 in × 1.25 in "
-                  "head-and-shoulders photograph at the left.]")
-    font(r, 8)
+    bio_size = 12 if REVIEW else 8
+    for name, text, photo in BIOS:
+        if text and not photo:
+            p = doc.add_paragraph()
+            p.paragraph_format.first_line_indent = Inches(0)
+            p.paragraph_format.space_after = Pt(8)
+            p.paragraph_format.line_spacing = Pt(24) if REVIEW else 1.0
+            p.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
+            r = p.add_run(name + " ")
+            font(r, bio_size, bold=True)
+            r = p.add_run(text)
+            font(r, bio_size)
+        elif text:
+            tbl = doc.add_table(rows=1, cols=2)
+            tbl.autofit = False
+            tblPr = tbl._tbl.tblPr
+            lay = OxmlElement("w:tblLayout")
+            lay.set(qn("w:type"), "fixed")
+            tblPr.append(lay)
+            for s_el in tblPr.findall(qn("w:tblStyle")):
+                tblPr.remove(s_el)
+            nb = OxmlElement("w:tblBorders")
+            for side in ("top", "left", "bottom", "right", "insideH", "insideV"):
+                e = OxmlElement(f"w:{side}")
+                e.set(qn("w:val"), "nil")
+                nb.append(e)
+            tblPr.append(nb)
+            pic_cell, txt_cell = tbl.rows[0].cells
+            pic_cell.width, txt_cell.width = Inches(1.1), Inches(COL - 1.1)
+            pp = pic_cell.paragraphs[0]
+            pp.paragraph_format.first_line_indent = Inches(0)
+            pp.paragraph_format.line_spacing = 1.0
+            pp.add_run().add_picture(str(photo), width=Inches(1.0), height=Inches(1.25))
+            tp = txt_cell.paragraphs[0]
+            tp.paragraph_format.first_line_indent = Inches(0)
+            tp.paragraph_format.line_spacing = Pt(24) if REVIEW else 1.0
+            tp.alignment = WD_ALIGN_PARAGRAPH.LEFT   # narrow cell beside the photo: justification leaves gaps
+            r = tp.add_run(name + " ")
+            font(r, bio_size, bold=True)
+            r = tp.add_run(text)
+            font(r, bio_size)
+            for c in (pic_cell, txt_cell):
+                tcPr = c._tc.get_or_add_tcPr()
+                va = OxmlElement("w:vAlign")
+                va.set(qn("w:val"), "top")
+                tcPr.append(va)
+            doc.add_paragraph().paragraph_format.space_after = Pt(6)
+        else:
+            p = doc.add_paragraph()
+            p.paragraph_format.first_line_indent = Inches(0)
+            p.paragraph_format.space_after = Pt(6)
+            r = p.add_run(name)
+            font(r, bio_size, bold=True)
+            r = p.add_run(", " + NO_BIO)
+            font(r, bio_size)
 
     for cap in body.iter(qn("w:tblCaption")):
         cap.set(qn("w:val"), cap.get(qn("w:val")).replace("@@BR@@", ". "))
@@ -932,6 +1021,8 @@ def main() -> int:
             f.write(p, f"tables/{p.name}")
         for p in sorted((PAPER / "figures").glob("*.pdf")):
             f.write(p, f"figures/{p.name}")
+        for ph in BIO_PHOTOS:
+            f.write(ph, ph.name)
         f.write(TEMPLATE / "IEEEtran.cls", "IEEEtran.cls")
         f.write(TEMPLATE / "bibtex" / "IEEEtran.bst", "IEEEtran.bst")
     print("wrote", z.relative_to(ROOT))
