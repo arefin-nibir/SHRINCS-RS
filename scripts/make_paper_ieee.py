@@ -106,7 +106,7 @@ SPELLING = [
     (r"authoris", "authoriz"), (r"generalis", "generaliz"), (r"minimis", "minimiz"), (r"normalis", "normaliz"),
     (r"optimis", "optimiz"), (r"standardis", "standardiz"), (r"randomiser", "randomizer"),
     (r"regulariser", "regularizer"), (r"behaviour", "behavior"), (r"favour", "favor"),
-    (r"modelling", "modeling"), (r"modelled", "modeled"),
+    (r"modelling", "modeling"), (r"modelled", "modeled"), (r"licence", "license"),
 ]
 
 
