@@ -17,6 +17,7 @@ journal/
 # manuscript drafts (not public before submission)
 paper/main.tex
 paper/main_ieee.tex
+paper/main_ieee_review.tex
 paper/refs.bib
 paper/*.docx
 paper/ieee/

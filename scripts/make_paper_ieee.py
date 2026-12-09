@@ -188,6 +188,8 @@ def ieee_body() -> str:
 
 # --------------------------------------------------------------------------------------------- LaTeX out
 def write_latex(body: str) -> Path:
+    # file paths may break at "/" (url package \path takes the raw characters)
+    body = re.sub(r"\\texttt\{(scripts/[^}]*)\}", lambda m: r"\path{" + m.group(1).replace(r"\_", "_") + "}", body)
     numbers = "\n".join(rf"\input{{{f}}}" for f in NUMBER_FILES)
     bio_blocks = []
     def tex_escape(t: str) -> str:
@@ -1011,21 +1013,32 @@ def main() -> int:
         src.unlink(missing_ok=True)
         print("wrote", out.relative_to(ROOT))
 
-    z = ROOT / "paper_ieee_overleaf.zip"
-    with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as f:
-        f.write(tex, "main_ieee.tex")
-        f.write(PAPER / "refs.bib", "refs.bib")
-        for n in NUMBER_FILES:
-            f.write(PAPER / n, n)
-        for p in sorted((PAPER / "tables").glob("*.tex")):
-            f.write(p, f"tables/{p.name}")
-        for p in sorted((PAPER / "figures").glob("*.pdf")):
-            f.write(p, f"figures/{p.name}")
-        for ph in BIO_PHOTOS:
-            f.write(ph, ph.name)
-        f.write(TEMPLATE / "IEEEtran.cls", "IEEEtran.cls")
-        f.write(TEMPLATE / "bibtex" / "IEEEtran.bst", "IEEEtran.bst")
-    print("wrote", z.relative_to(ROOT))
+    # review copy for TDSC (single column, double-spaced, 12 pt): IEEEtran's draft mode, same content
+    review_tex = PAPER / "main_ieee_review.tex"
+    src = tex.read_text(encoding="utf-8")
+    cls = r"\documentclass[lettersize,journal]{IEEEtran}"
+    assert src.count(cls) == 1
+    review_tex.write_text(src.replace(cls, r"\documentclass[lettersize,journal,onecolumn,draftclsnofoot,12pt]"
+                                           r"{IEEEtran}" + "\n% TDSC review format: single column, double-spaced, 12 pt"
+                                           + "\n\\AtBeginDocument{\\setlength{\\tabcolsep}{3.5pt}}"),
+                          encoding="utf-8")
+
+    for zname, main_tex in (("paper_ieee_overleaf.zip", tex), ("paper_ieee_overleaf_review.zip", review_tex)):
+        z = ROOT / zname
+        with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as f:
+            f.write(main_tex, main_tex.name)
+            f.write(PAPER / "refs.bib", "refs.bib")
+            for n in NUMBER_FILES:
+                f.write(PAPER / n, n)
+            for p in sorted((PAPER / "tables").glob("*.tex")):
+                f.write(p, f"tables/{p.name}")
+            for p in sorted((PAPER / "figures").glob("*.pdf")):
+                f.write(p, f"figures/{p.name}")
+            for ph in BIO_PHOTOS:
+                f.write(ph, ph.name)
+            f.write(TEMPLATE / "IEEEtran.cls", "IEEEtran.cls")
+            f.write(TEMPLATE / "bibtex" / "IEEEtran.bst", "IEEEtran.bst")
+        print("wrote", z.relative_to(ROOT))
     return 0
 
 
