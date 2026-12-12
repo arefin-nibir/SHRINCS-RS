@@ -11,6 +11,12 @@ from pqc_bench.config import BenchmarkConfig
 from pqc_bench.stats import TimingStats
 from pqc_bench.storage import read_rows
 
+try:
+    import coincurve  # noqa: F401  (optional: ECDSA/Schnorr baselines)
+    HAVE_COINCURVE = True
+except ImportError:
+    HAVE_COINCURVE = False
+
 
 class StatsTest(unittest.TestCase):
     def test_from_ns(self):
@@ -24,6 +30,7 @@ class StatsTest(unittest.TestCase):
 
 
 class BenchmarkTest(unittest.TestCase):
+    @unittest.skipUnless(HAVE_COINCURVE, "coincurve not installed")
     def test_ecdsa_result_shape(self):
         result = run_benchmark(algorithms.create("ecdsa-secp256k1"), BenchmarkConfig(trials=5, warmup=1))
         self.assertEqual(result.sign.samples, 5)
@@ -48,6 +55,7 @@ class CliEndToEndTest(unittest.TestCase):
         self.assertEqual(rc, 0)
         return Path(tmp)
 
+    @unittest.skipUnless(HAVE_COINCURVE, "coincurve not installed")
     def test_classical_only(self):
         with tempfile.TemporaryDirectory() as tmp:
             out = self._run(tmp, "ecdsa-secp256k1")

@@ -1,0 +1,10 @@
+reuse-shaped tree: 16384 leaves, depths 1..18, runs ((1, 1), (4, 1), (5, 1), (6, 1), (7, 2), (8, 3), (9, 5), (10, 10), (11, 26), (12, 56), (13, 125), (14, 413), (15, 6068), (16, 4792), (18, 4880))
+keygen: stateless root 1.7s, reuse-shaped stateful root 50.1s (16384 WOTS+C keys, 16383 node hashes), pk 48 B
+signed + verified 64 signatures with the unmodified shrincs_verify (6 ms per sign+3 verifies); lengths match stateful_size(depth)
+negative tests: 238 malformed signatures on 17 leaves (depths 1..18), all rejected: wrong root 17, other key 17, replayed on other message 17, R bit flip 17, WOTS+C bit flip 17, WOTS+C last-byte flip 17, truncated by 1 byte 17, extended by 1 byte 17, truncated by one path node 17, empty 17, auth-path bit flip 17, wrong height byte 17, wrong leaf index 17, index + 1 17
+
+signer/verifier cost (L = 16,384 leaves): keygen = 16,384 WOTS+C keys + 16,383 node hashes for any shape; uncached signing rebuilds 16,383 leaves for any shape; verify = WOTS+C + depth node hashes (mean leaf depth 16.1)
+brute-force check (WOTS+C keygens to rebuild one auth path, no cache):
+  reuse-shaped  first sig  16,383  mean    16,383  max  16,383
+  BXMSS-14      first sig  16,383  mean    16,383  max  16,383
+  with the tree cached (32767 nodes x 16 B = 512 KiB), signing is one WOTS+C signature for every shape

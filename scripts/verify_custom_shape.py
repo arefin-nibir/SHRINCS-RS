@@ -121,7 +121,10 @@ def reference_check(args, depths, positions) -> None:
     n_sign = args.sign or len(positions)
     pick = sorted(set(range(min(n_sign, 8))) | set(range(len(positions) - 1, -1, -max(1, len(positions) // n_sign))))
     pick = pick[:n_sign] if args.sign else range(len(positions))
-    ok = 0
+    ok = neg = 0
+    rejected: dict[str, int] = {}
+    pick = list(pick)
+    neg_pick = set(pick[:: max(1, len(pick) // 16)]) | {pick[0], pick[-1]}  # spread over all depths
     t0 = time.perf_counter()
     for q in pick:
         d, i = positions[q]
@@ -138,10 +141,54 @@ def reference_check(args, depths, positions) -> None:
         assert ref.shrincs_verify(msg, full, ctx, pk), f"leaf {q} rejected"
         assert not ref.shrincs_verify(msg + b"x", full, ctx, pk)  # tampered message
         assert not ref.shrincs_verify(msg, full, b"other", pk)  # wrong context
+        if q in neg_pick:
+            neg += negative_tests(ref, msg, full, ctx, pk, d, i, rejected)
         ok += 1
     t_sign = time.perf_counter() - t0
     print(f"signed + verified {ok} signatures with the unmodified shrincs_verify "
           f"({t_sign / ok * 1000:.0f} ms per sign+3 verifies); lengths match stateful_size(depth)")
+    print(f"negative tests: {neg} malformed signatures on {len(neg_pick)} leaves (depths "
+          f"{min(positions[q][0] for q in neg_pick)}..{max(positions[q][0] for q in neg_pick)}), all rejected: "
+          + ", ".join(f"{k} {v}" for k, v in rejected.items()))
+
+
+def negative_tests(ref, msg, full, ctx, pk, d, i, rejected) -> int:
+    """Malformed variants of a valid signature; every one must be rejected (returns how many were tried)."""
+    nidx = ref.ceildiv(min(d, 64), 8)
+    o_r, o_idx = 1, 1 + 16  # layout: height byte | R (16 B) | index | WOTS+C | auth path (16 B per level)
+    o_wots = o_idx + nidx
+    o_auth = len(full) - 16 * d
+
+    def flip(b: bytes, pos: int) -> bytes:
+        return b[:pos] + bytes([b[pos] ^ 0x01]) + b[pos + 1:]
+
+    cases = {
+        "wrong root": (msg, full, pk[:-16] + bytes(16)),
+        "other key": (msg, full, pk[:16] + pk[16:32] + flip(pk[32:], 0)),
+        "replayed on other message": (b"another spend", full, pk),
+        "R bit flip": (msg, flip(full, o_r), pk),
+        "WOTS+C bit flip": (msg, flip(full, o_wots + 5), pk),
+        "WOTS+C last-byte flip": (msg, flip(full, o_auth - 1), pk),
+        "truncated by 1 byte": (msg, full[:-1], pk),
+        "extended by 1 byte": (msg, full + b"\x00", pk),
+        "truncated by one path node": (msg, full[:-16], pk),
+        "empty": (msg, b"", pk),
+    }
+    if d > 0:
+        cases["auth-path bit flip"] = (msg, flip(full, o_auth + 16 * (d // 2)), pk)
+        cases["wrong height byte"] = (msg, bytes([full[0] ^ 0x01]) + full[1:], pk)
+        cases["wrong leaf index"] = (msg, full[:o_idx] + (i ^ 1).to_bytes(nidx) + full[o_wots:], pk)
+        if i + 1 < 2 ** min(d, 64) and (i + 1).bit_length() <= 8 * nidx:
+            cases["index + 1"] = (msg, full[:o_idx] + (i + 1).to_bytes(nidx) + full[o_wots:], pk)
+    for name, (m, s, p) in cases.items():
+        try:
+            accepted = ref.shrincs_verify(m, s, ctx, p)
+        except Exception:  # a crash on malformed input also counts as rejection, but is reported
+            accepted = False
+            name += " (exception)"
+        assert not accepted, f"malformed signature accepted: {name} (depth {d}, index {i})"
+        rejected[name] = rejected.get(name, 0) + 1
+    return len(cases)
 
 
 def signer_costs(depths, positions) -> None:
