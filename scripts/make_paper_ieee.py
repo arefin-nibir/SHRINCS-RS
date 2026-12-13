@@ -105,7 +105,7 @@ def roman(n: int) -> str:
 SPELLING = [
     (r"authoris", "authoriz"), (r"generalis", "generaliz"), (r"minimis", "minimiz"), (r"normalis", "normaliz"),
     (r"optimis", "optimiz"), (r"standardis", "standardiz"), (r"randomiser", "randomizer"),
-    (r"regulariser", "regularizer"), (r"behaviour", "behavior"), (r"favour", "favor"),
+    (r"regulariser", "regularizer"), (r"summaris", "summariz"), (r"behaviour", "behavior"), (r"favour", "favor"),
     (r"modelling", "modeling"), (r"modelled", "modeled"), (r"licence", "license"),
 ]
 
@@ -184,6 +184,89 @@ def ieee_body() -> str:
     # Data availability becomes an unnumbered section before the acknowledgments
     body = body.replace(r"\section*{Data and code availability}", r"\section*{Data Availability}")
     return body.strip() + "\n"
+
+
+# --------------------------------------------------------------------------------- supplementary material
+# TDSC includes 12 double-column pages (references and biographies included); secondary analyses go to a
+# separate, peer-reviewed supplement. main.tex marks them: %SUPP-BEGIN ... %SUPP-END blocks move to the
+# supplement, "%MAIN: " lines appear only in the main paper and "%SUPP: " lines only in the supplement.
+SUPP_KIND = {"section": "Section", "subsection": "Section", "table": "Table", "figure": "Fig."}
+
+
+def _uncomment(text: str, keep: str, drop: str) -> str:
+    text = re.sub(rf"^{drop} ?.*\n", "", text, flags=re.M)
+    return re.sub(rf"^{keep} ?", "", text, flags=re.M)
+
+
+def supp_labels(supp: str) -> dict[str, tuple[str, str]]:
+    labels, cnt, last = {}, {"section": 0, "table": 0, "figure": 0}, None
+    tok = re.compile(r"\\section\{|\\begin\{(table|figure)\*?\}|\\label\{([^}]*)\}")
+    for m in tok.finditer(supp):
+        if m.group(0) == r"\section{":
+            cnt["section"] += 1
+            last = ("section", f"S{cnt['section']}")
+        elif m.group(1):
+            cnt[m.group(1)] += 1
+            last = (m.group(1), f"S{cnt[m.group(1)]}")
+        else:
+            labels[m.group(2)] = last
+    return labels
+
+
+def _join(parts: list[str]) -> str:
+    return parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1]
+
+
+def split_supplement(body: str) -> tuple[str, str]:
+    blocks = re.findall(r"^%SUPP-BEGIN\n(.*?)^%SUPP-END\n", body, flags=re.S | re.M)
+    main = re.sub(r"^%SUPP-BEGIN\n.*?^%SUPP-END\n", "", body, flags=re.S | re.M)
+    main = _uncomment(main, "%MAIN:", "%SUPP:")
+    supp = _uncomment("\n".join(blocks), "%SUPP:", "%MAIN:")
+    supp = supp.replace(r"\subsection{", r"\section{")
+    s_lab = supp_labels(supp)
+    m_lab = number_labels(main)
+
+    def in_main(m):  # references from the main paper into the supplement
+        keys = [k.strip() for k in m.group(2).split(",")]
+        if not any(k in s_lab for k in keys):
+            return m.group(0)
+        assert all(k in s_lab for k in keys), keys
+        return "Supplementary " + _join([f"{SUPP_KIND[s_lab[k][0]]}~{s_lab[k][1]}" for k in keys])
+
+    def in_supp(m):  # references from the supplement into the main paper
+        keys = [k.strip() for k in m.group(2).split(",")]
+        if all(k in s_lab for k in keys):
+            return m.group(0)
+        assert not any(k in s_lab for k in keys), keys
+        return _join([ref_text(m_lab[k]) for k in keys])
+
+    main = re.sub(r"\\(cref|Cref)\{([^}]*)\}", in_main, main)
+    supp = re.sub(r"\\(cref|Cref)\{([^}]*)\}", in_supp, supp)
+    missing = [k for k in re.findall(r"\\[cC]ref\{([^}]*)\}", main) for k in k.split(",") if k.strip() not in m_lab]
+    assert not missing, f"unresolved references in the main paper: {missing}"
+    return main, supp.strip() + "\n"
+
+
+def write_supplement(main_tex: Path, supp: str) -> Path:
+    src = main_tex.read_text(encoding="utf-8")
+    preamble = src.split(r"\begin{document}", 1)[0].replace(
+        "% Generated from main.tex", "% Supplementary material. Generated from main.tex")
+    preamble += ("\\renewcommand{\\thesection}{S\\arabic{section}}\n"
+                 "\\renewcommand{\\thetable}{S\\arabic{table}}\n"
+                 "\\renewcommand{\\thefigure}{S\\arabic{figure}}\n")
+    supp = re.sub(r"\\texttt\{(scripts/[^}]*)\}", lambda m: r"\path{" + m.group(1).replace(r"\_", "_") + "}", supp)
+    authors = AUTHOR_LINE.replace(" ", "~").replace(",~", ", ").replace("~and~", " and ")
+    tex = (preamble + "\\begin{document}\n\n"
+           f"\\title{{Supplementary Material for\\\\ ``{TITLE}''}}\n\n\\author{{{authors}}}\n\n"
+           "\\markboth{IEEE Transactions on Dependable and Secure Computing}%\n"
+           f"{{{SURNAME} \\MakeLowercase{{\\textit{{et al.}}}}: Supplementary Material}}\n\n\\maketitle\n\n"
+           "This supplement reports the secondary analyses of the paper, which the paper summarizes in its "
+           "section ``Further analyses''. Sections, tables and figures numbered with the prefix~S belong to this "
+           "supplement; all other numbers refer to the main paper.\n\n"
+           + supp + "\n\\bibliographystyle{IEEEtran}\n\\bibliography{refs}\n\n\\end{document}\n")
+    out = PAPER / "supplement_ieee.tex"
+    out.write_text(tex, encoding="utf-8")
+    return out
 
 
 # --------------------------------------------------------------------------------------------- LaTeX out
@@ -991,14 +1074,16 @@ def style_docx(raw: Path, out: Path) -> None:
 # --------------------------------------------------------------------------------------------------- main
 def main() -> int:
     IEEE.mkdir(exist_ok=True)
-    body = ieee_body()
+    body, supp = split_supplement(ieee_body())
     tex = write_latex(body)
     print("wrote", tex.relative_to(ROOT))
+    supp_tex = write_supplement(tex, supp)
+    print("wrote", supp_tex.relative_to(ROOT))
 
     render_figures()
     import tempfile
     global REVIEW
-    for review, name in ((False, "paper_ieee.docx"), (True, "paper_ieee_submission.docx")):
+    for review, name in ((False, "paper_ieee.docx"),):
         REVIEW = review
         src = write_pandoc_source(body)
         raw = Path(tempfile.gettempdir()) / "paper_ieee_raw.docx"
@@ -1013,20 +1098,12 @@ def main() -> int:
         src.unlink(missing_ok=True)
         print("wrote", out.relative_to(ROOT))
 
-    # review copy for TDSC (single column, double-spaced, 12 pt): IEEEtran's draft mode, same content
-    review_tex = PAPER / "main_ieee_review.tex"
-    src = tex.read_text(encoding="utf-8")
-    cls = r"\documentclass[lettersize,journal]{IEEEtran}"
-    assert src.count(cls) == 1
-    review_tex.write_text(src.replace(cls, r"\documentclass[lettersize,journal,onecolumn,draftclsnofoot,12pt]"
-                                           r"{IEEEtran}" + "\n% TDSC review format: single column, double-spaced, 12 pt"
-                                           + "\n\\AtBeginDocument{\\setlength{\\tabcolsep}{3.5pt}}"),
-                          encoding="utf-8")
-
-    for zname, main_tex in (("paper_ieee_overleaf.zip", tex), ("paper_ieee_overleaf_review.zip", review_tex)):
+    # TDSC counts double-column pages (12 included, at most 18): the two-column layout is the submission format
+    for zname, main_tex in (("paper_ieee_overleaf.zip", tex),):
         z = ROOT / zname
         with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as f:
             f.write(main_tex, main_tex.name)
+            f.write(supp_tex, supp_tex.name)
             f.write(PAPER / "refs.bib", "refs.bib")
             for n in NUMBER_FILES:
                 f.write(PAPER / n, n)
