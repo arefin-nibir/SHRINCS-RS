@@ -273,6 +273,12 @@ def write_supplement(main_tex: Path, supp: str) -> Path:
 def write_latex(body: str) -> Path:
     # file paths may break at "/" (url package \path takes the raw characters)
     body = re.sub(r"\\texttt\{(scripts/[^}]*)\}", lambda m: r"\path{" + m.group(1).replace(r"\_", "_") + "}", body)
+    # IEEEtran letters \paragraph headings a), b), ...; a section with a single one gets no letter
+    parts = re.split(r"(\\(?:sub)?section\*?\{[^}]*\})", body)
+    for i in range(0, len(parts), 2):
+        if len(re.findall(r"\\paragraph\{", parts[i])) == 1:
+            parts[i] = parts[i].replace(r"\paragraph{", r"\paragraph*{")
+    body = "".join(parts)
     numbers = "\n".join(rf"\input{{{f}}}" for f in NUMBER_FILES)
     bio_blocks = []
     def tex_escape(t: str) -> str:
