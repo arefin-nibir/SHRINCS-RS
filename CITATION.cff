@@ -5,8 +5,18 @@ type: software
 authors:
   - family-names: Nibir
     given-names: Shams Ul Arefin
-version: 1.0.0
-date-released: 2026-12-06
+    affiliation: "Islamic University, Kushtia, Bangladesh"
+  - family-names: Anne
+    given-names: Ishrat Jahan
+    affiliation: "Islamic University, Kushtia, Bangladesh"
+  - family-names: Akhand
+    given-names: Samiya
+    affiliation: "Islamic University, Kushtia, Bangladesh"
+  - family-names: Rahman
+    given-names: Md Habibur
+    affiliation: "Islamic University, Kushtia, Bangladesh"
+version: 1.1.0
+date-released: 2026-12-15
 license: MIT
 repository-code: "https://github.com/arefin-nibir/SHRINCS-RS"
 doi: "10.5281/zenodo.24887069"
