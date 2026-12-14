@@ -27,7 +27,8 @@ ROOT = Path(__file__).resolve().parents[1]
 PAPER = ROOT / "paper"
 IEEE = PAPER / "ieee"
 TEMPLATE = ROOT / "journal" / "tdsc" / "IEEEtran"
-NUMBER_FILES = ("numbers.tex", "numbers_ext.tex", "numbers_rev.tex", "numbers_type.tex", "numbers_univ.tex", "numbers_bt.tex")
+NUMBER_FILES = ("numbers.tex", "numbers_ext.tex", "numbers_rev.tex", "numbers_type.tex", "numbers_univ.tex", "numbers_bt.tex",
+                "numbers_hbs.tex")
 
 TITLE = "Reuse-Shaped Merkle Trees for Stateful Hash-Based Signatures on Blockchains"
 

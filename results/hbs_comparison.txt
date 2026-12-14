@@ -1,0 +1,14 @@
+Bitcoin: 262.2 M signatures; SHRINCS-RS 784 B/sig
+  [45] stateless, q_s = 2^40: 4068 B/sig (5.19x SHRINCS-RS); signatures from keys above q_s: 0.0%
+  [45] stateless, q_s = 2^30: 3472 B/sig (4.43x SHRINCS-RS); signatures from keys above q_s: 0.0%
+  [45] stateless, q_s = 2^20: 2888 B/sig (3.68x SHRINCS-RS); signatures from keys above q_s: 19.8%
+  [46] WOTS-Tree, K = 1024: 586 B/sig (+33.9% for SHRINCS-RS); signatures beyond one address's K + 1: 41.6%
+  [46] WOTS-Tree, K = 65536: 725 B/sig (+8.2% for SHRINCS-RS); signatures beyond one address's K + 1: 28.4%
+  [46] WOTS-Tree, K = 2097152: 841 B/sig (-6.8% for SHRINCS-RS); signatures beyond one address's K + 1: 7.7%
+Ethereum: 748.6 M signatures; SHRINCS-RS 777 B/sig
+  [45] stateless, q_s = 2^40: 4068 B/sig (5.24x SHRINCS-RS); signatures from keys above q_s: 0.0%
+  [45] stateless, q_s = 2^30: 3472 B/sig (4.47x SHRINCS-RS); signatures from keys above q_s: 0.0%
+  [45] stateless, q_s = 2^20: 2888 B/sig (3.72x SHRINCS-RS); signatures from keys above q_s: 6.8%
+  [46] WOTS-Tree, K = 1024: 636 B/sig (+22.1% for SHRINCS-RS); signatures beyond one address's K + 1: 36.7%
+  [46] WOTS-Tree, K = 65536: 806 B/sig (-3.6% for SHRINCS-RS); signatures beyond one address's K + 1: 16.6%
+  [46] WOTS-Tree, K = 2097152: 947 B/sig (-18.0% for SHRINCS-RS); signatures beyond one address's K + 1: 1.3%
