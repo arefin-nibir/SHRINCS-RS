@@ -24,6 +24,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.24887070"
     description: "Version 1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25209210"
+    description: "Version 1.1.0"
 abstract: >-
   Code and data for reuse-shaped Merkle trees for the SHRINCS stateful hash-based
   signature scheme: per-key reuse measurement on Bitcoin and Ethereum (BigQuery
