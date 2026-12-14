@@ -9,8 +9,8 @@ for which blockchain design and key-reuse pattern.
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24887069.svg)](https://doi.org/10.5281/zenodo.24887069)
 
 This repository also contains the code and data behind the paper
-*Toward Quantum-Safe Blockchain Networks: Reuse-Shaped Hash-Based Signatures
-Fitted to Real Key-Reuse Data*. SHRINCS-RS chooses the Merkle-tree shape of a
+*Reuse-Shaped Merkle Trees for Stateful Hash-Based Signatures on Blockchains*.
+SHRINCS-RS chooses the Merkle-tree shape of a
 SHRINCS key (draft BIP) from measured key reuse: the optimal shape is a Huffman
 tree over the reuse survival function, a 24-number block shape loses under one
 byte against it, and a data-free Elias-delta tree needs no data at all.

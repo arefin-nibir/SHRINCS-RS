@@ -29,13 +29,13 @@ IEEE = PAPER / "ieee"
 TEMPLATE = ROOT / "journal" / "tdsc" / "IEEEtran"
 NUMBER_FILES = ("numbers.tex", "numbers_ext.tex", "numbers_rev.tex", "numbers_type.tex", "numbers_univ.tex", "numbers_bt.tex")
 
-TITLE = "Toward Quantum-Safe Blockchain Networks: Reuse-Shaped Hash-Based Signatures Fitted to Real Key-Reuse Data"
+TITLE = "Reuse-Shaped Merkle Trees for Stateful Hash-Based Signatures on Blockchains"
 
 # IEEE: one paragraph, at most 250 words, no equations, references or footnotes.
 ABSTRACT = r"""Post-quantum signatures are an order of magnitude larger than the
 elliptic-curve signatures blockchains use today, and every node stores every
-byte indefinitely. For stateful hash-based schemes such as SHRINCS, proposed
-for Bitcoin, a signature's size depends on the shape of the key's Merkle tree
+byte indefinitely. For stateful hash-based schemes such as SHRINCS (Shrunken
+SPHINCS), proposed for Bitcoin, a signature's size depends on the shape of the key's Merkle tree
 and on how often the key is reused. We measure key reuse over four years of
 Bitcoin and Ethereum data: most keys sign once, yet up to two-fifths of
 signatures come from keys used more than a thousand times. We show that the
@@ -47,7 +47,8 @@ Trained on the month before each of four disjoint test years, these trees save
 never refitted loses at most \btcBtAgingMax\% years later. Because the survival
 function is always non-increasing, a universal Elias-delta tree needs no data
 at all, has a provable bound for every reuse distribution and stays within
-3\% of trained trees. All shapes run on the draft's unmodified verifier."""
+3\% of trained trees. All shapes run on the unmodified reference verifier of the
+draft SHRINCS standard."""
 
 # IEEE template: keywords in alphabetical order.
 KEYWORDS = ("Bitcoin, blockchains, digital signatures, Ethereum, hash-based signatures, Huffman coding, key reuse, "
@@ -77,12 +78,13 @@ AUTHOR_NOTE = (f"{AUTHOR_LINE} {'are' if len(AUTHORS) > 1 else 'is'} with {_A['a
                + "; ".join(a["email"] for a in _A["authors"]) + ").")
 
 # IEEE template: acknowledgments of people and the AI-use disclosure; funding goes in the first footnote.
-ACK = ("The authors used Claude (Anthropic), a generative AI assistant, in preparing this work. It was used to "
-       "write and debug the analysis, benchmarking and document-generation code (the scripts in the public "
-       "repository), to help design and run the experiments, and to draft and revise the text of all sections, the "
-       "tables and the figures. All numerical results were produced by that code from public blockchain data; the "
-       "authors reviewed and verified the code, the results and the text, and take full responsibility for the "
-       "content of this article.")
+ACK = ("The authors used Claude (Anthropic), a generative AI assistant, through Claude Code with Claude Opus "
+       "models, and the level of use was substantial. In Sections III to V and the supplementary material it "
+       "wrote and debugged the analysis, benchmark and verification code and the BigQuery queries, and ran the "
+       "experiments under the authors' direction; in Section IV it drafted the proofs; and it drafted and "
+       "revised the text of all sections, the tables, the figures and the reference list. The authors defined "
+       "the research questions, collected the blockchain data, reviewed the code, checked the proofs and every "
+       "reported result, and take full responsibility for the content of this article.")
 
 # Biographies (IEEE template: the name is printed in bold before the text; 1 x 1.25 in photograph)
 _PHOTOS = _A.get("photos") or ({AUTHORS[0]: _A["photo"]} if _A.get("photo") else {})
@@ -344,7 +346,7 @@ def write_latex(body: str) -> Path:
 \thanks{{{AUTHOR_NOTE}}}}}
 
 \markboth{{IEEE Transactions on Dependable and Secure Computing}}%
-{{{SURNAME} \MakeLowercase{{\textit{{et al.}}}}: Reuse-Shaped Hash-Based Signatures for Blockchains}}
+{{{SURNAME} \MakeLowercase{{\textit{{et al.}}}}: Reuse-Shaped Merkle Trees for Hash-Based Signatures}}
 
 \maketitle
 

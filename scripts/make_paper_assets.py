@@ -378,7 +378,7 @@ def tables(datasets, budget, transfer, baselines, windows, bench, strategies):
     lines.append("\\quad vs.\\ Falcon-512 / vs.\\ BXMSS-23 & "
                  + " & ".join(f"{pct(rs[c] / float(base[c]['Falcon-512']) - 1)} / {pct(rs[c] / float(base[c]['SHRINCS-BXMSS-23']) - 1)}"
                               for c in CHAINS) + " \\\\")
-    lines.append("Per-key oracle over all schemes (upper bound) & " + " & ".join(fmt(orc[c]) for c in CHAINS) + " \\\\")
+    lines.append("Per-key oracle over all schemes (lower bound on cost) & " + " & ".join(fmt(orc[c]) for c in CHAINS) + " \\\\")
     write_tex("headline", "\n".join(lines) + "\n")
 
     # T: state loss
