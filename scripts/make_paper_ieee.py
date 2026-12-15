@@ -4,7 +4,7 @@ Template Selector gives for TDSC (bare_jrnl_new_sample4.tex and the IEEE Transac
     python scripts/make_paper_ieee.py
 
 Outputs
-  paper/main_ieee.tex          IEEEtran [lettersize,journal] LaTeX source, same body as main.tex
+  paper/main_ieee.tex          IEEEtran [letterpaper,journal] LaTeX source, same body as main.tex
   paper/paper_ieee.docx        Word version in the IEEE Transactions template layout (two 3.5-in columns, Roman
                                section and table numbers, unnumbered first-page footnote), native Word (OMML)
                                equations, numbered IEEE references (pandoc + citeproc + ieee.csl)
@@ -302,7 +302,7 @@ def write_latex(body: str) -> Path:
             bio_blocks.append(f"\\begin{{IEEEbiographynophoto}}{{{name}}}\n{NO_BIO[0].upper() + NO_BIO[1:]}\n"
                               "\\end{IEEEbiographynophoto}\n")
     bios = "\n".join(bio_blocks) + "\n\\vfill\n"   # as in the IEEE sample: biographies packed at the top
-    tex = rf"""\documentclass[lettersize,journal]{{IEEEtran}}
+    tex = rf"""\documentclass[letterpaper,journal]{{IEEEtran}}
 % IEEE Transactions on Dependable and Secure Computing: IEEE journal template (bare_jrnl_new_sample4.tex,
 % IEEEtran.cls v1.8b) as distributed by the IEEE Template Selector for this journal.
 % Generated from main.tex by scripts/make_paper_ieee.py -- edit main.tex, not this file.
