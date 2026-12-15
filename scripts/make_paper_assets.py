@@ -348,7 +348,7 @@ def tables(datasets, budget, transfer, baselines, windows, bench, strategies):
                      f"{fmt(float(r['public_key_size']) + float(r['signature_size_mean']))} & "
                      f"{fmt(float(r['sign_median_us']), 1)} & {fmt(float(r['verify_median_us']), 1)} \\\\")
     lines.append("\\midrule")
-    lines.append(f"SHRINCS stateful, depth $d$ & 1 & 48 & {stateful_size(1)}--{stateful_size(255)} & "
+    lines.append(f"SHRINCS stateful, depth $d$ & 1 & 48 & {stateful_size(1)}--{format(stateful_size(255), ",").replace(",", "{,}")} & "
                  f"$579+16d+\\lceil d/8\\rceil$ & -- & -- \\\\")
     lines.append(f"SHRINCS stateless fallback & 1 & 48 & {fmt(STATELESS_SIGNATURE)} & {fmt(STATELESS_SIGNATURE + 48)} & -- & -- \\\\")
     write_tex("schemes", "\n".join(lines) + "\n")
